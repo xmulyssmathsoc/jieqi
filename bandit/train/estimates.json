@@ -1,0 +1,662 @@
+[
+  {
+    "color": "red",
+    "context": "",
+    "screen": {
+      "auto": {
+        "arm": "auto",
+        "n": 24,
+        "wins": 16,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "b0c2": {
+        "arm": "b0c2",
+        "n": 24,
+        "wins": 15,
+        "delta": -1,
+        "advantage": -0.03333333333333333
+      },
+      "b2b6": {
+        "arm": "b2b6",
+        "n": 24,
+        "wins": 15,
+        "delta": -1,
+        "advantage": -0.03333333333333333
+      },
+      "a3a4": {
+        "arm": "a3a4",
+        "n": 24,
+        "wins": 14,
+        "delta": -2,
+        "advantage": -0.06666666666666667
+      },
+      "c3c4": {
+        "arm": "c3c4",
+        "n": 24,
+        "wins": 13,
+        "delta": -3,
+        "advantage": -0.1
+      },
+      "c0e2": {
+        "arm": "c0e2",
+        "n": 24,
+        "wins": 12,
+        "delta": -4,
+        "advantage": -0.13333333333333333
+      },
+      "e3e4": {
+        "arm": "e3e4",
+        "n": 24,
+        "wins": 12,
+        "delta": -4,
+        "advantage": -0.13333333333333333
+      },
+      "b2b9": {
+        "arm": "b2b9",
+        "n": 24,
+        "wins": 10,
+        "delta": -6,
+        "advantage": -0.2
+      },
+      "b2e2": {
+        "arm": "b2e2",
+        "n": 24,
+        "wins": 10,
+        "delta": -6,
+        "advantage": -0.2
+      }
+    },
+    "confirmation": {
+      "b0c2": {
+        "arm": "b0c2",
+        "n": 48,
+        "wins": 24,
+        "delta": 1,
+        "advantage": 0.018518518518518517
+      },
+      "b2b6": {
+        "arm": "b2b6",
+        "n": 48,
+        "wins": 24,
+        "delta": 1,
+        "advantage": 0.018518518518518517
+      },
+      "auto": {
+        "arm": "auto",
+        "n": 48,
+        "wins": 23,
+        "delta": 0,
+        "advantage": 0.0
+      }
+    },
+    "scores": {},
+    "chosen": null
+  },
+  {
+    "color": "black",
+    "context": "a3a4A",
+    "screen": {
+      "auto": {
+        "arm": "auto",
+        "n": 2,
+        "wins": 2,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "g6g5": {
+        "arm": "g6g5",
+        "n": 2,
+        "wins": 2,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "i6i5": {
+        "arm": "i6i5",
+        "n": 2,
+        "wins": 2,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 2,
+        "wins": 1,
+        "delta": -1,
+        "advantage": -0.125
+      },
+      "b7b0": {
+        "arm": "b7b0",
+        "n": 2,
+        "wins": 1,
+        "delta": -1,
+        "advantage": -0.125
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 2,
+        "wins": 1,
+        "delta": -1,
+        "advantage": -0.125
+      },
+      "b9c7": {
+        "arm": "b9c7",
+        "n": 2,
+        "wins": 0,
+        "delta": -2,
+        "advantage": -0.25
+      },
+      "c9a7": {
+        "arm": "c9a7",
+        "n": 2,
+        "wins": 0,
+        "delta": -2,
+        "advantage": -0.25
+      },
+      "e6e5": {
+        "arm": "e6e5",
+        "n": 2,
+        "wins": 0,
+        "delta": -2,
+        "advantage": -0.25
+      }
+    },
+    "confirmation": {
+      "auto": {
+        "arm": "auto",
+        "n": 5,
+        "wins": 4,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 5,
+        "wins": 2,
+        "delta": -2,
+        "advantage": -0.18181818181818182
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 5,
+        "wins": 1,
+        "delta": -3,
+        "advantage": -0.2727272727272727
+      }
+    },
+    "scores": {},
+    "chosen": null
+  },
+  {
+    "color": "black",
+    "context": "a3a4B",
+    "screen": {
+      "auto": {
+        "arm": "auto",
+        "n": 4,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "b7b0": {
+        "arm": "b7b0",
+        "n": 4,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 4,
+        "wins": 2,
+        "delta": -1,
+        "advantage": -0.1
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 4,
+        "wins": 2,
+        "delta": -1,
+        "advantage": -0.1
+      },
+      "i6i5": {
+        "arm": "i6i5",
+        "n": 4,
+        "wins": 2,
+        "delta": -1,
+        "advantage": -0.1
+      },
+      "c9a7": {
+        "arm": "c9a7",
+        "n": 4,
+        "wins": 1,
+        "delta": -2,
+        "advantage": -0.2
+      },
+      "e6e5": {
+        "arm": "e6e5",
+        "n": 4,
+        "wins": 1,
+        "delta": -2,
+        "advantage": -0.2
+      },
+      "g6g5": {
+        "arm": "g6g5",
+        "n": 4,
+        "wins": 1,
+        "delta": -2,
+        "advantage": -0.2
+      },
+      "b9c7": {
+        "arm": "b9c7",
+        "n": 4,
+        "wins": 0,
+        "delta": -3,
+        "advantage": -0.3
+      }
+    },
+    "confirmation": {
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 4,
+        "wins": 4,
+        "delta": 2,
+        "advantage": 0.2
+      },
+      "auto": {
+        "arm": "auto",
+        "n": 4,
+        "wins": 2,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 4,
+        "wins": 2,
+        "delta": 0,
+        "advantage": 0.0
+      }
+    },
+    "scores": {
+      "a6a5": 0.07338308457711443
+    },
+    "chosen": "a6a5"
+  },
+  {
+    "color": "black",
+    "context": "a3a4C",
+    "screen": {
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 6,
+        "wins": 4,
+        "delta": 4,
+        "advantage": 0.3333333333333333
+      },
+      "e6e5": {
+        "arm": "e6e5",
+        "n": 6,
+        "wins": 3,
+        "delta": 3,
+        "advantage": 0.25
+      },
+      "b7b0": {
+        "arm": "b7b0",
+        "n": 6,
+        "wins": 2,
+        "delta": 2,
+        "advantage": 0.16666666666666666
+      },
+      "b9c7": {
+        "arm": "b9c7",
+        "n": 6,
+        "wins": 2,
+        "delta": 2,
+        "advantage": 0.16666666666666666
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 6,
+        "wins": 2,
+        "delta": 2,
+        "advantage": 0.16666666666666666
+      },
+      "c9a7": {
+        "arm": "c9a7",
+        "n": 6,
+        "wins": 2,
+        "delta": 2,
+        "advantage": 0.16666666666666666
+      },
+      "g6g5": {
+        "arm": "g6g5",
+        "n": 6,
+        "wins": 2,
+        "delta": 2,
+        "advantage": 0.16666666666666666
+      },
+      "i6i5": {
+        "arm": "i6i5",
+        "n": 6,
+        "wins": 1,
+        "delta": 1,
+        "advantage": 0.08333333333333333
+      },
+      "auto": {
+        "arm": "auto",
+        "n": 6,
+        "wins": 0,
+        "delta": 0,
+        "advantage": 0.0
+      }
+    },
+    "confirmation": {
+      "auto": {
+        "arm": "auto",
+        "n": 6,
+        "wins": 4,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 6,
+        "wins": 3,
+        "delta": -1,
+        "advantage": -0.08333333333333333
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 6,
+        "wins": 2,
+        "delta": -2,
+        "advantage": -0.16666666666666666
+      }
+    },
+    "scores": {},
+    "chosen": null
+  },
+  {
+    "color": "black",
+    "context": "a3a4N",
+    "screen": {
+      "auto": {
+        "arm": "auto",
+        "n": 7,
+        "wins": 4,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 7,
+        "wins": 3,
+        "delta": -1,
+        "advantage": -0.07692307692307693
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 7,
+        "wins": 3,
+        "delta": -1,
+        "advantage": -0.07692307692307693
+      },
+      "c9a7": {
+        "arm": "c9a7",
+        "n": 7,
+        "wins": 3,
+        "delta": -1,
+        "advantage": -0.07692307692307693
+      },
+      "e6e5": {
+        "arm": "e6e5",
+        "n": 7,
+        "wins": 3,
+        "delta": -1,
+        "advantage": -0.07692307692307693
+      },
+      "b7b0": {
+        "arm": "b7b0",
+        "n": 7,
+        "wins": 2,
+        "delta": -2,
+        "advantage": -0.15384615384615385
+      },
+      "b9c7": {
+        "arm": "b9c7",
+        "n": 7,
+        "wins": 2,
+        "delta": -2,
+        "advantage": -0.15384615384615385
+      },
+      "i6i5": {
+        "arm": "i6i5",
+        "n": 7,
+        "wins": 2,
+        "delta": -2,
+        "advantage": -0.15384615384615385
+      },
+      "g6g5": {
+        "arm": "g6g5",
+        "n": 7,
+        "wins": 1,
+        "delta": -3,
+        "advantage": -0.23076923076923078
+      }
+    },
+    "confirmation": {
+      "auto": {
+        "arm": "auto",
+        "n": 12,
+        "wins": 6,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 12,
+        "wins": 4,
+        "delta": -2,
+        "advantage": -0.1111111111111111
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 12,
+        "wins": 3,
+        "delta": -3,
+        "advantage": -0.16666666666666666
+      }
+    },
+    "scores": {},
+    "chosen": null
+  },
+  {
+    "color": "black",
+    "context": "a3a4P",
+    "screen": {
+      "auto": {
+        "arm": "auto",
+        "n": 4,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 4,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "i6i5": {
+        "arm": "i6i5",
+        "n": 4,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c9a7": {
+        "arm": "c9a7",
+        "n": 4,
+        "wins": 2,
+        "delta": -1,
+        "advantage": -0.1
+      },
+      "e6e5": {
+        "arm": "e6e5",
+        "n": 4,
+        "wins": 2,
+        "delta": -1,
+        "advantage": -0.1
+      },
+      "g6g5": {
+        "arm": "g6g5",
+        "n": 4,
+        "wins": 2,
+        "delta": -1,
+        "advantage": -0.1
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 4,
+        "wins": 1,
+        "delta": -2,
+        "advantage": -0.2
+      },
+      "b9c7": {
+        "arm": "b9c7",
+        "n": 4,
+        "wins": 1,
+        "delta": -2,
+        "advantage": -0.2
+      },
+      "b7b0": {
+        "arm": "b7b0",
+        "n": 4,
+        "wins": 0,
+        "delta": -3,
+        "advantage": -0.3
+      }
+    },
+    "confirmation": {
+      "auto": {
+        "arm": "auto",
+        "n": 13,
+        "wins": 7,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 13,
+        "wins": 5,
+        "delta": -2,
+        "advantage": -0.10526315789473684
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 13,
+        "wins": 3,
+        "delta": -4,
+        "advantage": -0.21052631578947367
+      }
+    },
+    "scores": {},
+    "chosen": null
+  },
+  {
+    "color": "black",
+    "context": "a3a4R",
+    "screen": {
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 1,
+        "wins": 1,
+        "delta": 1,
+        "advantage": 0.14285714285714285
+      },
+      "b9c7": {
+        "arm": "b9c7",
+        "n": 1,
+        "wins": 1,
+        "delta": 1,
+        "advantage": 0.14285714285714285
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 1,
+        "wins": 1,
+        "delta": 1,
+        "advantage": 0.14285714285714285
+      },
+      "auto": {
+        "arm": "auto",
+        "n": 1,
+        "wins": 0,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "b7b0": {
+        "arm": "b7b0",
+        "n": 1,
+        "wins": 0,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c9a7": {
+        "arm": "c9a7",
+        "n": 1,
+        "wins": 0,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "e6e5": {
+        "arm": "e6e5",
+        "n": 1,
+        "wins": 0,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "g6g5": {
+        "arm": "g6g5",
+        "n": 1,
+        "wins": 0,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "i6i5": {
+        "arm": "i6i5",
+        "n": 1,
+        "wins": 0,
+        "delta": 0,
+        "advantage": 0.0
+      }
+    },
+    "confirmation": {
+      "auto": {
+        "arm": "auto",
+        "n": 8,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "a6a5": {
+        "arm": "a6a5",
+        "n": 8,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      },
+      "c6c5": {
+        "arm": "c6c5",
+        "n": 8,
+        "wins": 3,
+        "delta": 0,
+        "advantage": 0.0
+      }
+    },
+    "scores": {},
+    "chosen": null
+  }
+]

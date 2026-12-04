@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+exec python3 -m book.play --book bandit/policy.jsonl -- "$PWD/.cache/native-abj-policy/bin/abjchess-x86-64-avx512icl"

@@ -1,0 +1,54 @@
+# 十一月版 AB-JChess 搜索蒸馏
+
+这组模型以 AB-JChess 20261127 的 768 通道揭棋 NNUE 为教师。重放长时限公开对局后，从行棋者能看到的局面抽出 120,429 个样本，包含吃子、揭子和非吃子着之前的局面。按发牌种子分组，99,374 个训练样本用于通道选择和回归，21,055 个样本用于检验静态评估。语料的六组比赛均来自 jqe 发布的公开记录。[固定语料版本](https://github.com/devinokeefe/jieqi/tree/331a6e612a038c4a04cf980f7b9482910fd50078/results/formal)
+
+原版十一月引擎进一步搜索了其中随机抽取的 8,000 个局面，每局面一个线程、16 MiB 哈希表、16,384 个搜索节点预算。标签记录包括 FEN、建议着法、分数类型、最后一次迭代报告的节点数和深度。中位报告深度为 10，中位报告节点数为 13,155.5。模型使用 7,406 条普通分值记录中的训练子集微调，对 594 条杀棋分值保留原始记录。[教师记录](labels/teacher.jsonl) · [参数与文件指纹](labels/manifest.json)
+
+## 网络与验证
+
+每个输入通道由两个整数累加器通道相乘得到，红黑双方各提供一份激活。压缩时把相关系数高、仍能解释新信息的一组通道留在变换层。随后对 16 个局面区间分别重新拟合第一层 16 个神经元的全部权重和偏置，量化后仍使用原生整数推理。样本过少的区间会借用其它训练局面，在该区间用原网络重算目标。512 和 768 通道版本还根据原版引擎的搜索结果微调评估层中直接通向输出的神经元。
+
+实测评估器使用原生威胁特征和逐局面可见的暗子池。原始网络的独立前向计算在全部 120,429 个样本上逐点匹配引擎返回的整数评估。静态误差与实战胜率分别记录。[通道选择与打包源码](../../challengers/compression/)
+
+| 模型配置文件 | 完整网络 SHA-256 | 验证集对原始静态分值的平均绝对差 |
+|---|---|---:|
+| student-384-full.json | 4aa17cf16c3cf0c1a627c760697fd96b5f2df81654b1aee6bbb647138c40fb30 | 77.29 cp |
+| student-384-independent.json | 3d0fc45f9015a6b6f3dab0d9bac6c90a9883f646565e0547bdf8b91d6822bc6d | 178.02 cp |
+| student-512-search.json | 756b356f8fe0264129485cedb002f22700618197617abc050746a2ea7598e468 | 55.68 cp |
+| student-768-search.json | dc849e7d2aaa5c46d3a9d27f9a7034cc6497b01c169977eccb67050bc76ce15b | 56.05 cp |
+
+其中 768 通道网络对保留的十一月搜索标签的平均绝对差由 463.9 cp 降至 438.7 cp。512 通道网络从 468.8 cp 降至 456.8 cp。搜索标签包含战术局面，部分局面估值很大。
+
+## 还原网络
+
+从仓库根目录运行，使用 Python 3 和 NumPy。以下命令以 512 通道模型为例，其他版本替换 JSON 文件名即可。
+
+```sh
+python3 opponent/prepare.py
+mkdir -p .cache/distilled
+python3 challengers/compression/student.py \
+  .cache/AB-JChess-20261127/abjchess-20261127.nnue \
+  model/distill/student-512-search.json .cache/distilled/student-512-search.nnue
+```
+
+## 重训
+
+使用 GCC 的 C++20 支持、NumPy、SciPy、固定的 jqe 和 Maskfish Git 源码。以下命令从公开对局产生 512 通道模型。
+
+```sh
+export OPENBLAS_NUM_THREADS=1
+base=.cache/AB-JChess-20261127/abjchess-20261127.nnue
+engine=.cache/AB-JChess-20261127/abjchess-android-x86_64
+work=.cache/distill-work
+mkdir -p "$work"
+bash model/distill/build.sh /path/to/maskfish "$work/extractor"
+python3 model/distill/dataset.py --games /path/to/jqe/results/formal --base "$base" \
+  --extractor "$work/extractor" --out "$work"
+python3 model/distill/label.py --data "$work" --engine "$engine" --net "$base" --out "$work/labels"
+python3 challengers/compression/greedy.py "$work/full.npz" "$work/selected.json" --width 512 --threats
+python3 model/distill/fit.py --data "$work/full.npz" --net "$base" --profile "$work/selected.json" \
+  --labels "$work/labels/teacher.jsonl" --label-mix 0.20 \
+  --out "$work/student.json" --net-out "$work/student.nnue"
+```
+
+384 通道静态版本分别选 `--width 384 --threats` 和 `--width 384 --independent`，拟合时省略 `--labels`。768 通道使用已存的 `selected-768.json` 与 `--label-mix 0.45`。特征提取器对应 Maskfish 源码提交 `7b5fc71b8faa4a719245b220faf91e39060a8f44`。[Maskfish 源码](https://github.com/nguyenhungitc/maskfish/tree/7b5fc71b8faa4a719245b220faf91e39060a8f44)

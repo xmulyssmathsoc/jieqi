@@ -1,0 +1,776 @@
+{
+  "comparable": 96,
+  "observations": 96,
+  "policy_wins": 29,
+  "unmodified_wins": 49,
+  "pairs": [
+    {
+      "deal": 0,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 0,
+      "color": "black",
+      "context": "a3a4A",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 1,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 1,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 2,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 2,
+      "color": "black",
+      "context": "a3a4A",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 3,
+      "color": "red",
+      "context": "",
+      "chosen": "b2b6",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 3,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 4,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 4,
+      "color": "black",
+      "context": "a3a4C",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 5,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 5,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 6,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 6,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 7,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 7,
+      "color": "black",
+      "context": "a3a4B",
+      "chosen": "a6a5",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 8,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 8,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 9,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 9,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 10,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 10,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 11,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 11,
+      "color": "black",
+      "context": "a3a4B",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 12,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 12,
+      "color": "black",
+      "context": "a3a4C",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 13,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 13,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 14,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 14,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 15,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 15,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 16,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 16,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 17,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 17,
+      "color": "black",
+      "context": "a3a4A",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 18,
+      "color": "red",
+      "context": "",
+      "chosen": "b2b6",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 18,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 19,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 19,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 20,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 20,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 21,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 21,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 22,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 22,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 23,
+      "color": "red",
+      "context": "",
+      "chosen": "b2b6",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 23,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 24,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 24,
+      "color": "black",
+      "context": "a3a4A",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 25,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 25,
+      "color": "black",
+      "context": "a3a4C",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 26,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 26,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 27,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 27,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 28,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 28,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 29,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 29,
+      "color": "black",
+      "context": "a3a4C",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 30,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 30,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 31,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 31,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "c6c5",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 32,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 32,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 33,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 33,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 34,
+      "color": "red",
+      "context": "",
+      "chosen": "b2b6",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 34,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "a6a5",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 35,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 35,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 36,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 36,
+      "color": "black",
+      "context": "a3a4A",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 37,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 37,
+      "color": "black",
+      "context": "a3a4C",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 38,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 38,
+      "color": "black",
+      "context": "a3a4B",
+      "chosen": "a6a5",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 39,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 39,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 40,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 40,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 41,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 41,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 42,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 42,
+      "color": "black",
+      "context": "a3a4P",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 43,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 43,
+      "color": "black",
+      "context": "a3a4N",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 44,
+      "color": "red",
+      "context": "",
+      "chosen": "b0c2",
+      "reward": 0,
+      "control": 1
+    },
+    {
+      "deal": 44,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 45,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 45,
+      "color": "black",
+      "context": "a3a4C",
+      "chosen": "auto",
+      "reward": 1,
+      "control": 1
+    },
+    {
+      "deal": 46,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 46,
+      "color": "black",
+      "context": "a3a4B",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 47,
+      "color": "red",
+      "context": "",
+      "chosen": "auto",
+      "reward": 0,
+      "control": 0
+    },
+    {
+      "deal": 47,
+      "color": "black",
+      "context": "a3a4R",
+      "chosen": "c6c5",
+      "reward": 0,
+      "control": 1
+    }
+  ]
+}

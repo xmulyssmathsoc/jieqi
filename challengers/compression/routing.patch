@@ -1,0 +1,85 @@
+--- a/nnue_small.cpp
++++ b/nnue_small.cpp
+@@ -138,15 +138,24 @@
+     if (g_loaded && (mask & NET_MAIN)) hnn::refresh(pos, acc.hnn);
+     if (hsm_loaded() && (mask & NET_SMALL)) aux_hnn::refresh(pos, acc.auxiliary);
+ }
++bool share_delta() {
++    return hnn::kb_scheme() == aux_hnn::kb_scheme() &&
++           (hnn::threats_on() || !aux_hnn::threats_on());
++}
+ void make_dirty(const Position& pos, Move m, Dirty& d, bool auxiliary_only) {
+     d.bigSkip = auxiliary_only && hsm_loaded();
+-    if (!d.bigSkip) hnn::make_delta(pos, m, d.hd);
+-    if (hsm_loaded()) aux_hnn::make_delta(pos, m, d.aux_delta);
++    if (hsm_loaded() && share_delta()) {
++        if (d.bigSkip) aux_hnn::make_delta(pos, m, d.hd);
++        else hnn::make_delta(pos, m, d.hd);
++    } else {
++        if (!d.bigSkip) hnn::make_delta(pos, m, d.hd);
++        if (hsm_loaded()) aux_hnn::make_delta(pos, m, d.aux_delta);
++    }
+     d.refresh = -1;
+ }
+ void update(const Accumulator& prev, Accumulator& next, const Dirty& d, unsigned mask) {
+     if (g_loaded && (mask & NET_MAIN)) hnn::update(prev.hnn, next.hnn, d.hd);
+-    if (hsm_loaded() && (mask & NET_SMALL)) aux_hnn::update(prev.auxiliary, next.auxiliary, d.aux_delta);
++    if (hsm_loaded() && (mask & NET_SMALL)) aux_hnn::update(prev.auxiliary, next.auxiliary, share_delta() ? d.hd : d.aux_delta);
+ }
+ Value evaluate(const Accumulator& acc, Color stm) { return hnn::evaluate(acc.hnn, stm); }
+ Value evaluate(const Position& pos) {
+--- a/search.cpp
++++ b/search.cpp
+@@ -163,6 +163,8 @@
+ int P_DualMode = 0, P_DualThr = 100, P_DualHid = 16, P_DualSkipMargin = -1;   // DualSkipMargin -1: never skip big deltas
+ using nnue::g_dualEv;
+ const bool recordDualStats = std::getenv("ABJ_DUALSTATS") != nullptr;
++int P_AuxProtectPly = 0;    // retain the teacher near the root on principal lines
++int P_AuxMaxPct = 100;      // use the auxiliary net only for sufficiently unlikely identities
+ int P_SmallTTSalt = 1;         // ChanceProbeSmall: probe subtrees use TT keys salted with a constant (no score mixing)
+ int P_ChanceMixPvPly = 0;     // ChanceMixPvR only for moves made at a ply below this (1 = root moves; 0 = any ply)
+ int P_ChanceXDepth = 1;      // chance nodes with depth >= ChanceXDepth are fully expanded at any layer (0 = off)
+@@ -754,10 +756,11 @@
+ #endif
+         const bool skipRep = P_ChanceMixSkip && pvProbe && rhoPct == 0 && !repByProbe && top <= 1;
+         {
+-            SmallProbeGuard sg(*this, mixCall && probeSmall);
+             PROBE_DEPTH_GUARD(mixCall);
+             for (int i = 0; i < n; ++i) {
+                 if (skipRep && i == cvI) continue;  // e0[cvI] = 0 cancels below
++                SmallProbeGuard sg(*this, mixCall && probeSmall &&
++                    (!pvNode || ply >= P_AuxProtectPly) && 100 * cnt[i] <= P_AuxMaxPct * p.urnTotal[us]);
+                 const Move pm = make_move(from, to, slot_type(slots[i]));
+                 // ChanceMixLow: low-probability identities (never the full-depth ones) get shallower probes.
+                 const int pdi = mixCall && P_ChanceMixLow && i != cvI && i >= top &&
+@@ -911,9 +914,10 @@
+                 double offS = 0.0;
+                 Value sRep = VALUE_NONE;
+                 bool ok = true;
+-                SmallProbeGuard sg(*this, probeSmall);  // static probe values: small net (no TT access here)
+                 PROBE_DEPTH_GUARD(true);
+                 for (int i = 0; i < n && ok; ++i) {
++                    SmallProbeGuard sg(*this, probeSmall &&
++                        (!pvNode || ply >= P_AuxProtectPly) && 100 * cnt[i] <= P_AuxMaxPct * p.urnTotal[us]);
+                     const Move pm = make_move(from, to, slot_type(slots[i]));
+                     StateInfo st;
+                     if (useNN) {
+@@ -1623,6 +1627,7 @@
+ 
+ std::vector<Param>& params() {
+     static std::vector<Param> p = {
++        {"AuxProtectPly", &P_AuxProtectPly, 0, 16}, {"AuxMaxPct", &P_AuxMaxPct, 0, 100},
+         {"ChanceK", &P_ChanceK, 100, 1000},  {"RfpMargin", &P_RfpMargin, 30, 300},
+         {"RfpDepth", &P_RfpDepth, 1, 12},    {"NullBase", &P_NullBase, 1, 6},
+         {"NullDiv", &P_NullDiv, 50, 800},    {"FutBase", &P_FutBase, 0, 400},
+--- a/uci.cpp
++++ b/uci.cpp
+@@ -237,7 +237,7 @@
+     }
+ 
+     void cmd_uci() {
+-        out("id name Jieqi DualProbe 1 (AB-JChess derivative)");
++        out("id name Jieqi DualRoute 2 (AB-JChess derivative)");
+         out("id author Huorongrong,Laoxu(Kouza)");
+         out("option name Hash type spin default 64 min 1 max 16384");
+         out("option name Threads type spin default 1 min 1 max 256");

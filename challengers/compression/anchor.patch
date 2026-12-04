@@ -1,0 +1,66 @@
+--- a/search.cpp
++++ b/search.cpp
+@@ -163,6 +163,8 @@
+ int P_DualMode = 0, P_DualThr = 100, P_DualHid = 16, P_DualSkipMargin = -1;   // DualSkipMargin -1: never skip big deltas
+ using nnue::g_dualEv;
+ const bool recordDualStats = std::getenv("ABJ_DUALSTATS") != nullptr;
++int P_AuxAnchor = 0;        // percent of teacher-minus-student after-state static residual at chance probes
++int P_AuxAnchorPly = 4;     // maximum distance from root at which to pay for student calibration
+ int P_AuxProtectPly = 0;    // retain the teacher near the root on principal lines
+ int P_AuxMaxPct = 100;      // use the auxiliary net only for sufficiently unlikely identities
+ int P_SmallTTSalt = 1;         // ChanceProbeSmall: probe subtrees use TT keys salted with a constant (no score mixing)
+@@ -701,6 +703,20 @@
+         return v;
+     };
+ 
++    // Compute the discrepancy for this particular revealed identity, from the mover's perspective.
++    // Only the two static evaluations are paid for; the shallow tactical search can still use the student.
++    auto probe_residual = [&](Move mm) -> int {
++        StateInfo st;
++        nnue::make_dirty(p, mm, dirty[ply + 1]);
++        accOk[ply + 1] = 0;
++        p.do_move(mm, st);
++        ensure_acc(ply + 1, nnue::NET_MAIN);
++        ensure_acc(ply + 1, nnue::NET_SMALL);
++        const auto& a = acc[ply + 1];
++        const int correction = int(nnue::evaluate_hsm(a, p.stm)) - int(nnue::evaluate(a, p.stm));
++        p.undo_move(mm, st);
++        return std::clamp(correction, -600, 600);
++    };
+     const Color us = p.stm;
+     const int from = from_sq(m), to = to_sq(m);
+     int slots[NUM_SLOTS], cnt[NUM_SLOTS], n = 0;
+@@ -759,8 +775,10 @@
+             PROBE_DEPTH_GUARD(mixCall);
+             for (int i = 0; i < n; ++i) {
+                 if (skipRep && i == cvI) continue;  // e0[cvI] = 0 cancels below
+-                SmallProbeGuard sg(*this, mixCall && probeSmall &&
+-                    (!pvNode || ply >= P_AuxProtectPly) && 100 * cnt[i] <= P_AuxMaxPct * p.urnTotal[us]);
++                const bool route = mixCall && probeSmall && (!pvNode || ply >= P_AuxProtectPly) &&
++                                   100 * cnt[i] <= P_AuxMaxPct * p.urnTotal[us];
++                const bool calibrate = route && !inSmallProbe && useHsm && P_AuxAnchor && ply <= P_AuxAnchorPly;
++                SmallProbeGuard sg(*this, route);
+                 const Move pm = make_move(from, to, slot_type(slots[i]));
+                 // ChanceMixLow: low-probability identities (never the full-depth ones) get shallower probes.
+                 const int pdi = mixCall && P_ChanceMixLow && i != cvI && i >= top &&
+@@ -770,7 +788,11 @@
+ #ifdef JQ_STATS
+                 const uint64_t pn0 = nodes.load(std::memory_order_relaxed);
+ #endif
+-                e0[i] = v2e(staticProbe ? stat(pm) : pvProbe && pdi > 0 ? subPv(pm, pdi) : sub(pm, -VALUE_INFINITE, VALUE_INFINITE, pdi));
++                Value estimated = staticProbe ? stat(pm) : pvProbe && pdi > 0 ? subPv(pm, pdi)
++                                                                             : sub(pm, -VALUE_INFINITE, VALUE_INFINITE, pdi);
++                if (calibrate && !G.stop && std::abs(estimated) < VALUE_KNOWN_WIN)
++                    estimated += P_AuxAnchor * probe_residual(pm) / 100;
++                e0[i] = v2e(estimated);
+ #ifdef JQ_STATS
+                 if (mixCall && !staticProbe) {
+                     auto& h = g_st.mixPct[i == cvI || i < top][std::clamp(cnt[i] * 100 / p.urnTotal[us], 0, 100)];
+@@ -1627,6 +1649,7 @@
+ 
+ std::vector<Param>& params() {
+     static std::vector<Param> p = {
++        {"AuxAnchor", &P_AuxAnchor, 0, 150}, {"AuxAnchorPly", &P_AuxAnchorPly, 0, 32},
+         {"AuxProtectPly", &P_AuxProtectPly, 0, 16}, {"AuxMaxPct", &P_AuxMaxPct, 0, 100},
+         {"ChanceK", &P_ChanceK, 100, 1000},  {"RfpMargin", &P_RfpMargin, 30, 300},
+         {"RfpDepth", &P_RfpDepth, 1, 12},    {"NullBase", &P_NullBase, 1, 6},

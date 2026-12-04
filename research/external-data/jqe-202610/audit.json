@@ -1,0 +1,116 @@
+{
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "previous_distinct_deals": 500,
+  "added_distinct_seed_ids": 1550,
+  "added_distinct_layouts": 1550,
+  "overlapping_complete_layouts": 0,
+  "unique_seed_and_move_trajectories": 8068,
+  "groups": [
+    {
+      "group": "exploiter/xpl-xpl1-e1-r5",
+      "games": 1000,
+      "plies": 79701,
+      "verified_hidden_captures": 4141,
+      "scored_plies": 79701,
+      "deal_ids": 500,
+      "unique_layouts": 500,
+      "first_seen_layouts": 500,
+      "unique_trajectories": 1000,
+      "fresh_trajectories": 1000,
+      "reasons": {
+        "RED_LOSES": 450,
+        "BLACK_LOSES": 529,
+        "DRAW": 21
+      }
+    },
+    {
+      "group": "exploiter/xpl-xpl1-e2-r5",
+      "games": 1000,
+      "plies": 87706,
+      "verified_hidden_captures": 3950,
+      "scored_plies": 87706,
+      "deal_ids": 500,
+      "unique_layouts": 500,
+      "first_seen_layouts": 0,
+      "unique_trajectories": 1000,
+      "fresh_trajectories": 1000,
+      "reasons": {
+        "RED_LOSES": 427,
+        "BLACK_LOSES": 541,
+        "DRAW": 32
+      }
+    },
+    {
+      "group": "exploiter/xpl-xpl1-sel-r4",
+      "games": 2000,
+      "plies": 158458,
+      "verified_hidden_captures": 8439,
+      "scored_plies": 158458,
+      "deal_ids": 1000,
+      "unique_layouts": 1000,
+      "first_seen_layouts": 1000,
+      "unique_trajectories": 2000,
+      "fresh_trajectories": 2000,
+      "reasons": {
+        "RED_LOSES": 904,
+        "BLACK_LOSES": 1047,
+        "DRAW": 49
+      }
+    },
+    {
+      "group": "exploiter/xpl-xpl1-sel-r5",
+      "games": 2000,
+      "plies": 160701,
+      "verified_hidden_captures": 8329,
+      "scored_plies": 160701,
+      "deal_ids": 1000,
+      "unique_layouts": 1000,
+      "first_seen_layouts": 0,
+      "unique_trajectories": 2000,
+      "fresh_trajectories": 1984,
+      "reasons": {
+        "RED_LOSES": 871,
+        "BLACK_LOSES": 1080,
+        "DRAW": 49
+      }
+    },
+    {
+      "group": "exploiter/xpl-xpl1-sel-r6",
+      "games": 2000,
+      "plies": 162206,
+      "verified_hidden_captures": 8390,
+      "scored_plies": 162206,
+      "deal_ids": 1000,
+      "unique_layouts": 1000,
+      "first_seen_layouts": 0,
+      "unique_trajectories": 2000,
+      "fresh_trajectories": 1984,
+      "reasons": {
+        "RED_LOSES": 891,
+        "BLACK_LOSES": 1059,
+        "DRAW": 50
+      }
+    },
+    {
+      "group": "longclock/c300t8-v015g-abjchess",
+      "games": 100,
+      "plies": 8018,
+      "verified_hidden_captures": 372,
+      "scored_plies": 8018,
+      "deal_ids": 50,
+      "unique_layouts": 50,
+      "first_seen_layouts": 50,
+      "unique_trajectories": 100,
+      "fresh_trajectories": 100,
+      "reasons": {
+        "BLACK_LOSES": 45,
+        "RED_LOSES": 52,
+        "DRAW": 3
+      }
+    }
+  ],
+  "games": 8100,
+  "plies": 656790,
+  "verified_hidden_captures": 33621,
+  "scored_plies": 656790
+}

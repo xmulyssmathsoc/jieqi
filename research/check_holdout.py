@@ -46,7 +46,8 @@ def check(directory, verify_runtime=False):
             if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
                 raise ValueError(f"Runtime file differs from the frozen copy: {path}")
     planned = planned_deals(actual["seed"], actual["pairs"])
-    checked = {"other_arena_logs": set(), "published_training_games": set(), "native_selfplay_deal_ids": set()}
+    checked = {"other_arena_logs": set(), "published_training_games": set(),
+               "additional_published_training_games": set(), "native_selfplay_deal_ids": set()}
     files = subprocess.check_output(["git", "ls-files", "-co", "--exclude-standard", "-z"], cwd=ROOT)
     for name in sorted(set(files.decode().split("\0")) - {""}):
         path = ROOT / name
@@ -56,6 +57,8 @@ def check(directory, verify_runtime=False):
             checked["other_arena_logs"].update(collect_ids(path, "seed"))
         elif name.startswith("research/data/jqe-formal/") and path.name == "games.jsonl.gz":
             checked["published_training_games"].update(collect_ids(path, "seed"))
+        elif name.startswith("research/external-data/jqe-202610/") and path.name == "games.jsonl.gz":
+            checked["additional_published_training_games"].update(collect_ids(path, "seed"))
         elif name.startswith("selfplay/") and path.name == "games.json" and path.parent.name.startswith("shard-"):
             checked["native_selfplay_deal_ids"].update(str(g["deal"]) for g in read_json(path)["games"])
     comparison = {name: {"unique_ids": len(ids), "common_ids": sorted(ids & planned)} for name, ids in checked.items()}

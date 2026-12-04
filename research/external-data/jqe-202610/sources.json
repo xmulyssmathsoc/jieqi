@@ -1,0 +1,92 @@
+[
+  {
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/LICENSE",
+    "bytes": 1070,
+    "sha256": "a1761dcd5c7b3b71cc828441be70bf389560650431fe04f568931a7c2388a40b"
+  },
+  {
+    "path": "upstream-README.md",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/README.md",
+    "bytes": 10828,
+    "sha256": "b50138cc562daa034bdb2ffc0577d4333a829620ee86466262ec1274f400c6ae"
+  },
+  {
+    "path": "records-README.md",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/README.md",
+    "bytes": 5055,
+    "sha256": "384f2376327a89ac1d066b96fe37d1099bf5ad4fb352439e8c3dd3498d6ab15b"
+  },
+  {
+    "path": "longclock/README.md",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/longclock/README.md",
+    "bytes": 1105,
+    "sha256": "4b8df41cba12a095eb1eecf96bcafb0383aa8ff6453fe486b1d32765d4150166"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-e1-r5/games.jsonl.gz",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-e1-r5/games.jsonl.gz",
+    "bytes": 487383,
+    "sha256": "7cd62ad4b5c7321631e93ac5d997c56db050d708963a33da032d07d2ae514c56"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-e1-r5/summary.json",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-e1-r5/summary.json",
+    "bytes": 926,
+    "sha256": "a075cd42c480addc1f176420d43e8202eb5d9588d1f78024224fec231e2c77bd"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-e2-r5/games.jsonl.gz",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-e2-r5/games.jsonl.gz",
+    "bytes": 737527,
+    "sha256": "443ecf01e35a7346eea2c1d420d78819a8b2575c362c106646107dab25adfb12"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-e2-r5/summary.json",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-e2-r5/summary.json",
+    "bytes": 956,
+    "sha256": "dcd60b9f0f58999e50a44cd91208c3f3a6e82414cda20fbd2d7e335cbfcb4967"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-sel-r4/games.jsonl.gz",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-sel-r4/games.jsonl.gz",
+    "bytes": 970613,
+    "sha256": "62bfb3b67f1a08e68f3cb28c0a1fdd8cdd1c890bcacb867400a66dabdb9c576f"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-sel-r4/summary.json",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-sel-r4/summary.json",
+    "bytes": 931,
+    "sha256": "75bb158152d387ac43eecd81f8503b038bd8c09449e2af556022e8601d017aa6"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-sel-r5/games.jsonl.gz",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-sel-r5/games.jsonl.gz",
+    "bytes": 982918,
+    "sha256": "d1425c9ef96f41e7815909024dd9bd9fce5a31858806594cbee52af7a132cd39"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-sel-r5/summary.json",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-sel-r5/summary.json",
+    "bytes": 932,
+    "sha256": "2344c4934b1cbb771dc6df3de95dc133567bce77ddbaff36f7b35130f480ec2c"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-sel-r6/games.jsonl.gz",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-sel-r6/games.jsonl.gz",
+    "bytes": 987134,
+    "sha256": "8c7c9dc6bdcb0c61e3704b1753ecc571487b50021c38ea79def60bc2ab89f84b"
+  },
+  {
+    "path": "exploiter/xpl-xpl1-sel-r6/summary.json",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/exploiter/xpl-xpl1-sel-r6/summary.json",
+    "bytes": 931,
+    "sha256": "e8e777f66d130577fee302869cd718d5ce441be0dc96f3333e49c91b247a35db"
+  },
+  {
+    "path": "longclock/c300t8-v015g-abjchess/games.jsonl.gz",
+    "url": "https://raw.githubusercontent.com/devinokeefe/jieqi/331a6e612a038c4a04cf980f7b9482910fd50078/results/longclock/c300t8-v015g-abjchess/games.jsonl.gz",
+    "bytes": 73901,
+    "sha256": "19a72043c8ed8bc7b31f979df120909a7f88bc0af942e7da68c44d431d3d19f2"
+  }
+]

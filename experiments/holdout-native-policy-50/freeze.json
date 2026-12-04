@@ -1,0 +1,14 @@
+{
+  "seed": 3273476874061264402,
+  "seed_sha256": "a6528105aa2381b1e65cca4074cb4c5bd108868a1d48cbb6a58ebf90bf663bb1",
+  "pairs": 100,
+  "movetime_ms": 50,
+  "threads": 1,
+  "hash_mib": 16,
+  "model": "2f6a86383db4b7546c7d367018f87259315a05cd5e003da1f94db8f3f3519a97",
+  "baseline": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+  "net": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+  "policy": "b67fd0f8a82ec912d1ba2886be0e6e46a5a5f2e140febe0030177e80c64678b6",
+  "arena": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+  "selection": "14/24 development wins on seed 41001; standalone 1-thread candidate, independent random seed generated after binary freeze. The primary outcome is wins divided by all 200 games."
+}

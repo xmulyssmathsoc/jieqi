@@ -25,7 +25,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 "${CXX:-c++}" -std=c++20 -O3 -DNDEBUG -march=native -DPOLICY2_TRACE \\
   -ffunction-sections -fdata-sections -Wl,--gc-sections -Isrc \\
-  extract.cpp src/tables.cpp src/bitboard.cpp src/position.cpp -o tracer
+  extract.cpp src/tables.cpp src/bitboard.cpp src/position.cpp src/eval.cpp -o tracer
 '''
 
 
@@ -61,7 +61,8 @@ def stage(dest, target):
     if target == 'tracer':
         return
     replace_once(src / 'search.cpp', '#include "quiet_policy.h"',
-                 '#include "quiet_policy.h"\n#include "context.h"')
+                 '#include "quiet_policy.h"\n#include "context.h"\n'
+                 'static_assert(std::size(jq::policy2::learned) == jq::policy2::dims);')
     replace_once(src / 'search.cpp', 'policy::score(us, type_of(p.board[from]), from, to)',
                  'policy2::score(p, m)')
     replace_once(src / 'uci.cpp', 'Jieqi quiet policy v1 (Maskfish)',
@@ -118,7 +119,26 @@ def build(target):
         os.replace(output, CACHE / name)
 
 
+def verify():
+    """Check the release files, then rebuild using only the source archive."""
+    subprocess.run(['sha256sum', '-c', 'SHA256SUMS'], cwd=RELEASE, check=True)
+    with tempfile.TemporaryDirectory() as work:
+        work = Path(work)
+        with tarfile.open(RELEASE / 'corresponding-source.tar.gz', 'r:gz') as tar:
+            tar.extractall(work, filter='data')
+        subprocess.run(['bash', 'build.sh'], cwd=work, check=True)
+        subprocess.run(['sha256sum', '-c', str(RELEASE / 'engine.sha256')], cwd=work, check=True)
+        rebuilt = (work / 'engine').read_bytes()
+        if lzma.decompress((RELEASE / 'engine.xz').read_bytes()) != rebuilt:
+            raise ValueError('compressed engine differs from the independent rebuild')
+        print('Source-only rebuild matches the distributed engine byte for byte.')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('target', choices=('tracer', 'engine', 'package'))
-    build(parser.parse_args().target)
+    parser.add_argument('target', choices=('tracer', 'engine', 'package', 'verify'))
+    target = parser.parse_args().target
+    if target == 'verify':
+        verify()
+    else:
+        build(target)

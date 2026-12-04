@@ -1,0 +1,1784 @@
+{
+  "upstream": "https://github.com/devinokeefe/jieqi",
+  "source_commit": "331a6e612a038c4a04cf980f7b9482910fd50078",
+  "game": "揭棋 / Jieqi (dark Xiangqi); publicly visible pieces and observer-private dark captures",
+  "sources": {
+    "xpl-xpl1-e1-r5": {
+      "path": "results/exploiter/xpl-xpl1-e1-r5/games.jsonl.gz",
+      "sha256": "7cd62ad4b5c7321631e93ac5d997c56db050d708963a33da032d07d2ae514c56",
+      "source_meta": "results/exploiter/xpl-xpl1-e1-r5/summary.json",
+      "source_meta_sha256": "a075cd42c480addc1f176420d43e8202eb5d9588d1f78024224fec231e2c77bd",
+      "settings": {
+        "engine": [
+          "x=engine/bin/jqe-v0.15g:EvalFile=engine/nets/xpl-xpl1-r5/last.jqn",
+          "champ=engine/bin/jqe-v0.15g:EvalFile=engine/nets/it014.jqn"
+        ],
+        "movetime": 0,
+        "tc": "",
+        "depth": 0,
+        "nodes": 5000,
+        "hash": 16,
+        "threads": 1,
+        "seed": 87533159236102,
+        "ponder": false,
+        "random_plies": 0
+      },
+      "games": 1000,
+      "layouts": 500,
+      "roles": {
+        "x": 39844,
+        "champ": 39857
+      },
+      "plies_per_game": {
+        "n": 1000,
+        "min": 9,
+        "p10": 37,
+        "median": 73.0,
+        "p90": 133,
+        "max": 385
+      },
+      "terminal_reasons": {
+        "RED_LOSES": 450,
+        "BLACK_LOSES": 529,
+        "DRAW": 21
+      },
+      "moves": {
+        "plies": 79701,
+        "scored": 79701
+      },
+      "charged_ms_kind": "not recorded",
+      "charged_ms_by_role": {},
+      "game_counts_by_split": {
+        "fit": 692,
+        "inner": 132,
+        "held": 176
+      }
+    },
+    "xpl-xpl1-e2-r5": {
+      "path": "results/exploiter/xpl-xpl1-e2-r5/games.jsonl.gz",
+      "sha256": "443ecf01e35a7346eea2c1d420d78819a8b2575c362c106646107dab25adfb12",
+      "source_meta": "results/exploiter/xpl-xpl1-e2-r5/summary.json",
+      "source_meta_sha256": "dcd60b9f0f58999e50a44cd91208c3f3a6e82414cda20fbd2d7e335cbfcb4967",
+      "settings": {
+        "engine": [
+          "x=engine/bin/jqe-v0.15g:EvalFile=engine/nets/xpl-xpl1-r5/last.jqn,NodesTime=900",
+          "champ=engine/bin/jqe-v0.15g:EvalFile=engine/nets/it014.jqn,NodesTime=900"
+        ],
+        "movetime": 0,
+        "tc": "10+0.1",
+        "depth": 0,
+        "nodes": 0,
+        "hash": 128,
+        "threads": 1,
+        "seed": 87533159236102,
+        "ponder": false,
+        "random_plies": 0
+      },
+      "games": 1000,
+      "layouts": 500,
+      "roles": {
+        "x": 43838,
+        "champ": 43868
+      },
+      "plies_per_game": {
+        "n": 1000,
+        "min": 15,
+        "p10": 47,
+        "median": 83.0,
+        "p90": 135,
+        "max": 408
+      },
+      "terminal_reasons": {
+        "RED_LOSES": 427,
+        "BLACK_LOSES": 541,
+        "DRAW": 32
+      },
+      "moves": {
+        "plies": 87706,
+        "scored": 87706
+      },
+      "charged_ms_kind": "virtual node-based time (NodesTime=900)",
+      "charged_ms_by_role": {
+        "x": {
+          "n": 43838,
+          "min": 0,
+          "p10": 75,
+          "median": 211.0,
+          "p90": 548,
+          "max": 2196
+        },
+        "champ": {
+          "n": 43868,
+          "min": 0,
+          "p10": 73,
+          "median": 207.0,
+          "p90": 563,
+          "max": 2156
+        }
+      },
+      "game_counts_by_split": {
+        "fit": 692,
+        "inner": 132,
+        "held": 176
+      }
+    },
+    "xpl-xpl1-sel-r4": {
+      "path": "results/exploiter/xpl-xpl1-sel-r4/games.jsonl.gz",
+      "sha256": "62bfb3b67f1a08e68f3cb28c0a1fdd8cdd1c890bcacb867400a66dabdb9c576f",
+      "source_meta": "results/exploiter/xpl-xpl1-sel-r4/summary.json",
+      "source_meta_sha256": "75bb158152d387ac43eecd81f8503b038bd8c09449e2af556022e8601d017aa6",
+      "settings": {
+        "engine": [
+          "x=engine/bin/jqe-v0.15g:EvalFile=engine/nets/xpl-xpl1-r4/last.jqn",
+          "champ=engine/bin/jqe-v0.15g:EvalFile=engine/nets/it014.jqn"
+        ],
+        "movetime": 0,
+        "tc": "",
+        "depth": 0,
+        "nodes": 5000,
+        "hash": 16,
+        "threads": 1,
+        "seed": 174002196985515,
+        "ponder": false,
+        "random_plies": 0
+      },
+      "games": 2000,
+      "layouts": 1000,
+      "roles": {
+        "x": 79216,
+        "champ": 79242
+      },
+      "plies_per_game": {
+        "n": 2000,
+        "min": 14,
+        "p10": 36,
+        "median": 75.0,
+        "p90": 124,
+        "max": 276
+      },
+      "terminal_reasons": {
+        "RED_LOSES": 904,
+        "BLACK_LOSES": 1047,
+        "DRAW": 49
+      },
+      "moves": {
+        "plies": 158458,
+        "scored": 158458
+      },
+      "charged_ms_kind": "not recorded",
+      "charged_ms_by_role": {},
+      "game_counts_by_split": {
+        "fit": 1432,
+        "inner": 252,
+        "held": 316
+      }
+    },
+    "xpl-xpl1-sel-r5": {
+      "path": "results/exploiter/xpl-xpl1-sel-r5/games.jsonl.gz",
+      "sha256": "d1425c9ef96f41e7815909024dd9bd9fce5a31858806594cbee52af7a132cd39",
+      "source_meta": "results/exploiter/xpl-xpl1-sel-r5/summary.json",
+      "source_meta_sha256": "2344c4934b1cbb771dc6df3de95dc133567bce77ddbaff36f7b35130f480ec2c",
+      "settings": {
+        "engine": [
+          "x=engine/bin/jqe-v0.15g:EvalFile=engine/nets/xpl-xpl1-r5/last.jqn",
+          "champ=engine/bin/jqe-v0.15g:EvalFile=engine/nets/it014.jqn"
+        ],
+        "movetime": 0,
+        "tc": "",
+        "depth": 0,
+        "nodes": 5000,
+        "hash": 16,
+        "threads": 1,
+        "seed": 174002196985515,
+        "ponder": false,
+        "random_plies": 0
+      },
+      "games": 2000,
+      "layouts": 1000,
+      "roles": {
+        "x": 80345,
+        "champ": 80356
+      },
+      "plies_per_game": {
+        "n": 2000,
+        "min": 12,
+        "p10": 37,
+        "median": 77.0,
+        "p90": 128,
+        "max": 291
+      },
+      "terminal_reasons": {
+        "RED_LOSES": 871,
+        "BLACK_LOSES": 1080,
+        "DRAW": 49
+      },
+      "moves": {
+        "plies": 160701,
+        "scored": 160701
+      },
+      "charged_ms_kind": "not recorded",
+      "charged_ms_by_role": {},
+      "game_counts_by_split": {
+        "fit": 1432,
+        "inner": 252,
+        "held": 316
+      }
+    },
+    "xpl-xpl1-sel-r6": {
+      "path": "results/exploiter/xpl-xpl1-sel-r6/games.jsonl.gz",
+      "sha256": "8c7c9dc6bdcb0c61e3704b1753ecc571487b50021c38ea79def60bc2ab89f84b",
+      "source_meta": "results/exploiter/xpl-xpl1-sel-r6/summary.json",
+      "source_meta_sha256": "e8e777f66d130577fee302869cd718d5ce441be0dc96f3333e49c91b247a35db",
+      "settings": {
+        "engine": [
+          "x=engine/bin/jqe-v0.15g:EvalFile=engine/nets/xpl-xpl1-r6/last.jqn",
+          "champ=engine/bin/jqe-v0.15g:EvalFile=engine/nets/it014.jqn"
+        ],
+        "movetime": 0,
+        "tc": "",
+        "depth": 0,
+        "nodes": 5000,
+        "hash": 16,
+        "threads": 1,
+        "seed": 174002196985515,
+        "ponder": false,
+        "random_plies": 0
+      },
+      "games": 2000,
+      "layouts": 1000,
+      "roles": {
+        "x": 81079,
+        "champ": 81127
+      },
+      "plies_per_game": {
+        "n": 2000,
+        "min": 10,
+        "p10": 36,
+        "median": 77.0,
+        "p90": 128,
+        "max": 395
+      },
+      "terminal_reasons": {
+        "RED_LOSES": 891,
+        "BLACK_LOSES": 1059,
+        "DRAW": 50
+      },
+      "moves": {
+        "plies": 162206,
+        "scored": 162206
+      },
+      "charged_ms_kind": "not recorded",
+      "charged_ms_by_role": {},
+      "game_counts_by_split": {
+        "fit": 1432,
+        "inner": 252,
+        "held": 316
+      }
+    },
+    "c300t8-v015g-abjchess": {
+      "path": "results/longclock/c300t8-v015g-abjchess/games.jsonl.gz",
+      "sha256": "19a72043c8ed8bc7b31f979df120909a7f88bc0af942e7da68c44d431d3d19f2",
+      "source_meta": "results/longclock/README.md",
+      "source_meta_sha256": "4b8df41cba12a095eb1eecf96bcafb0383aa8ff6453fe486b1d32765d4150166",
+      "settings": {
+        "engine": [
+          "v015g=JQE v0.15g it014.jqn",
+          "abjchess=AB-JChess v0.2b"
+        ],
+        "tc": "300+3",
+        "nodes": 0,
+        "threads": 8,
+        "hash": 1024,
+        "seed": 7711,
+        "ponder": false,
+        "random_plies": 0
+      },
+      "games": 100,
+      "layouts": 50,
+      "roles": {
+        "v015g": 4022,
+        "abjchess": 3996
+      },
+      "plies_per_game": {
+        "n": 100,
+        "min": 32,
+        "p10": 43,
+        "median": 73.0,
+        "p90": 125,
+        "max": 170
+      },
+      "terminal_reasons": {
+        "BLACK_LOSES": 45,
+        "RED_LOSES": 52,
+        "DRAW": 3
+      },
+      "moves": {
+        "plies": 8018,
+        "scored": 8018
+      },
+      "charged_ms_kind": "elapsed wall time",
+      "charged_ms_by_role": {
+        "v015g": {
+          "n": 4022,
+          "min": 0,
+          "p10": 10,
+          "median": 6586.5,
+          "p90": 15213,
+          "max": 69001
+        },
+        "abjchess": {
+          "n": 3996,
+          "min": 3,
+          "p10": 667,
+          "median": 3004.0,
+          "p90": 28525,
+          "max": 97758
+        }
+      },
+      "game_counts_by_split": {
+        "fit": 74,
+        "inner": 14,
+        "held": 12
+      }
+    }
+  },
+  "source_shared_deal_counts": {
+    "xpl-xpl1-e1-r5": {
+      "xpl-xpl1-e1-r5": 500,
+      "xpl-xpl1-e2-r5": 500,
+      "xpl-xpl1-sel-r4": 0,
+      "xpl-xpl1-sel-r5": 0,
+      "xpl-xpl1-sel-r6": 0,
+      "c300t8-v015g-abjchess": 0
+    },
+    "xpl-xpl1-e2-r5": {
+      "xpl-xpl1-e1-r5": 500,
+      "xpl-xpl1-e2-r5": 500,
+      "xpl-xpl1-sel-r4": 0,
+      "xpl-xpl1-sel-r5": 0,
+      "xpl-xpl1-sel-r6": 0,
+      "c300t8-v015g-abjchess": 0
+    },
+    "xpl-xpl1-sel-r4": {
+      "xpl-xpl1-e1-r5": 0,
+      "xpl-xpl1-e2-r5": 0,
+      "xpl-xpl1-sel-r4": 1000,
+      "xpl-xpl1-sel-r5": 1000,
+      "xpl-xpl1-sel-r6": 1000,
+      "c300t8-v015g-abjchess": 0
+    },
+    "xpl-xpl1-sel-r5": {
+      "xpl-xpl1-e1-r5": 0,
+      "xpl-xpl1-e2-r5": 0,
+      "xpl-xpl1-sel-r4": 1000,
+      "xpl-xpl1-sel-r5": 1000,
+      "xpl-xpl1-sel-r6": 1000,
+      "c300t8-v015g-abjchess": 0
+    },
+    "xpl-xpl1-sel-r6": {
+      "xpl-xpl1-e1-r5": 0,
+      "xpl-xpl1-e2-r5": 0,
+      "xpl-xpl1-sel-r4": 1000,
+      "xpl-xpl1-sel-r5": 1000,
+      "xpl-xpl1-sel-r6": 1000,
+      "c300t8-v015g-abjchess": 0
+    },
+    "c300t8-v015g-abjchess": {
+      "xpl-xpl1-e1-r5": 0,
+      "xpl-xpl1-e2-r5": 0,
+      "xpl-xpl1-sel-r4": 0,
+      "xpl-xpl1-sel-r5": 0,
+      "xpl-xpl1-sel-r6": 0,
+      "c300t8-v015g-abjchess": 50
+    }
+  },
+  "distinct_deals": 1550,
+  "total_games": 8100,
+  "games_per_deal_histogram": {
+    "4": 500,
+    "6": 1000,
+    "2": 50
+  },
+  "score_record_note": "s is the moving engine search score; t is charged milliseconds for clocked moves. E2 uses engine-reported virtual milliseconds (NodesTime=900); the long-clock run uses elapsed wall time. The 5,000-node files do not contain per-move time or exact visited nodes.",
+  "split": {
+    "rule": "SHA-256('jieqi-policy2-deal-v1/{decimal seed}').digest()[0]: <38 held, 38..69 inner, >=70 fit",
+    "deals": {
+      "fit": 1099,
+      "inner": 199,
+      "held": 252
+    },
+    "games": {
+      "fit": 5754,
+      "inner": 1034,
+      "held": 1312
+    },
+    "events": {
+      "fit": 467344,
+      "inner": 83393,
+      "held": 106053
+    },
+    "held_and_fit_public_position_overlap": {
+      "held_fens": 96904,
+      "held_events": 106053,
+      "held_fens_seen_in_fit": 1313,
+      "held_events_at_fens_also_in_fit": 7026
+    }
+  },
+  "exact_coordinate_trajectory_duplicates_within_deals": 32,
+  "duplicate_analysis": {
+    "all": {
+      "positions": 593566,
+      "events": 656790,
+      "repeated_positions": 19310,
+      "events_at_repeated_positions": 82534,
+      "mode_frequency_on_repeats": 74323,
+      "disagreeing_positions": 3139,
+      "events_at_disagreeing_positions": 29757,
+      "distinct_position_actions": 596929,
+      "unanimous_repeats": 16171,
+      "disagree_fraction_of_repeated_positions": 0.162558259968928,
+      "modal_fraction_among_repeat_events": 0.9005137276758669
+    },
+    "5000_nodes": {
+      "positions": 503748,
+      "events": 561066,
+      "repeated_positions": 18210,
+      "events_at_repeated_positions": 75528,
+      "mode_frequency_on_repeats": 68712,
+      "disagreeing_positions": 2690,
+      "events_at_disagreeing_positions": 18512,
+      "distinct_position_actions": 506570,
+      "unanimous_repeats": 15520,
+      "disagree_fraction_of_repeated_positions": 0.14772103239978035,
+      "modal_fraction_among_repeat_events": 0.9097553225293931
+    },
+    "5000_nodes_ply12_onward": {
+      "positions": 468460,
+      "events": 477072,
+      "distinct_position_actions": 469548,
+      "repeated_positions": 7463,
+      "events_at_repeated_positions": 16075,
+      "mode_frequency_on_repeats": 14987,
+      "unanimous_repeats": 6396,
+      "disagreeing_positions": 1067,
+      "events_at_disagreeing_positions": 2348,
+      "disagree_fraction_of_repeated_positions": 0.1429719951762026,
+      "modal_fraction_among_repeat_events": 0.9323172628304821
+    },
+    "5000_nodes_same_deal_and_fen": {
+      "positions": 519511,
+      "events": 561066,
+      "repeated_positions": 25197,
+      "events_at_repeated_positions": 66752,
+      "mode_frequency_on_repeats": 59966,
+      "disagreeing_positions": 5407,
+      "events_at_disagreeing_positions": 17826,
+      "distinct_position_actions": 525168,
+      "unanimous_repeats": 19790,
+      "disagree_fraction_of_repeated_positions": 0.21458903837758464,
+      "modal_fraction_among_repeat_events": 0.8983401246404602
+    },
+    "clocked": {
+      "positions": 90536,
+      "events": 95724,
+      "repeated_positions": 1151,
+      "events_at_repeated_positions": 6339,
+      "mode_frequency_on_repeats": 5734,
+      "disagreeing_positions": 276,
+      "events_at_disagreeing_positions": 3199,
+      "distinct_position_actions": 90834,
+      "unanimous_repeats": 875,
+      "disagree_fraction_of_repeated_positions": 0.23979148566463945,
+      "modal_fraction_among_repeat_events": 0.9045590787190408
+    },
+    "node_and_clocked_cross_reference": {
+      "shared_fens": 718,
+      "clock_events_with_node_fen": 4575,
+      "clock_event_in_any_node_mode": 3379,
+      "clock_event_in_any_node_label": 3478
+    }
+  },
+  "project_seed_comparison": {
+    "categories": {
+      "recorded_matches": {
+        "unique_seeds": 1534,
+        "intersections": 0
+      },
+      "bandit_training": {
+        "unique_seeds": 72,
+        "intersections": 0
+      },
+      "previous_public_corpus": {
+        "unique_seeds": 500,
+        "intersections": 0
+      },
+      "native_selfplay_training": {
+        "unique_seeds": 1440,
+        "intersections": 0
+      },
+      "scheduled_match_deals": {
+        "unique_seeds": 1632,
+        "intersections": 0
+      }
+    },
+    "unique_project_seed_ids": 3644,
+    "checked_files": {
+      "arena/diagnostics/maskfish-selfcheck/games.jsonl": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "artifacts/maskfish-policy/installation-test/games.jsonl": {
+        "unique_deals": 2,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-000.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-001.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-002.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-003.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-004.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-005.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-006.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-007.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-008.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-009.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-010.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-011.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-012.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-013.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-014.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-015.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-016.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-017.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-018.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-019.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-020.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-021.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-022.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-023.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-024.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-025.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-026.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-027.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-028.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-029.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-030.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-031.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-032.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-033.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-034.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-035.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-036.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-037.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-038.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-039.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-040.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-041.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-042.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-043.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-044.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-045.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-046.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/confirm-047.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-000.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-001.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-002.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-003.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-004.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-005.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-006.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-007.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-008.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-009.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-010.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-011.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-012.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-013.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-014.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-015.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-016.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-017.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-018.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-019.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-020.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-021.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-022.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "bandit/train/screen-023.jsonl.gz": {
+        "unique_deals": 1,
+        "overlaps": 0
+      },
+      "belief/calibrated-ms50-s50503/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "belief/covariance-interrupted-s50506/games.jsonl": {
+        "unique_deals": 2,
+        "overlaps": 0
+      },
+      "belief/covariance-ms50-s50507/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "belief/posterior-ms50-s50502/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "belief/private-ms50-s50504/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "belief/stratified-ms50-s50501/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "calibration/dev-50/games.jsonl": {
+        "unique_deals": 40,
+        "overlaps": 0
+      },
+      "challengers/jqe/reference-50/games.jsonl": {
+        "unique_deals": 16,
+        "overlaps": 0
+      },
+      "challengers/jqe/training/it014-50/games.jsonl": {
+        "unique_deals": 16,
+        "overlaps": 0
+      },
+      "challengers/jqe/training/qat-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "challengers/jqe/training/xpl-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "clock/capture-fischer/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "clock/fischer-5plus005/games.jsonl": {
+        "unique_deals": 40,
+        "overlaps": 0
+      },
+      "clock/official-fischer/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "compute/dev-fischer/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "experiments/dev-ab-oracle-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-book-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-book-v2-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "experiments/dev-clock-book/games.jsonl": {
+        "unique_deals": 50,
+        "overlaps": 0
+      },
+      "experiments/dev-distilled-full-anchor-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-distilled-guard-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "experiments/dev-distilled-lazy-quiet-50/games.jsonl": {
+        "unique_deals": 20,
+        "overlaps": 0
+      },
+      "experiments/dev-distilled-qgate-50/games.jsonl": {
+        "unique_deals": 20,
+        "overlaps": 0
+      },
+      "experiments/dev-dualablate-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-dualanchor-ablate-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-dualprobe-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-dualroute-ablate-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-expectation-8192/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "experiments/dev-expectation-expert-8192/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "experiments/dev-expert-head-50/games.jsonl": {
+        "unique_deals": 24,
+        "overlaps": 0
+      },
+      "experiments/dev-expert-head-8192/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "experiments/dev-expert-rank-calibrated-8192/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "experiments/dev-mask-tuned-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-residual-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/dev-stock-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "experiments/holdout-depth-50/games.jsonl": {
+        "unique_deals": 100,
+        "overlaps": 0
+      },
+      "experiments/holdout-inference-50/games.jsonl": {
+        "unique_deals": 100,
+        "overlaps": 0
+      },
+      "experiments/holdout-native-policy-50/games.jsonl": {
+        "unique_deals": 100,
+        "overlaps": 0
+      },
+      "experiments/stratified-200/games.jsonl": {
+        "unique_deals": 40,
+        "overlaps": 0
+      },
+      "inference/confirm-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "inference/dev-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/chance-calibrated-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/composed-guard-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "model/diagnostics/depth-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/depth-guard-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "model/diagnostics/projected-anchor-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/quiet-deep-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/quiet-policy-8k/games.jsonl": {
+        "unique_deals": 16,
+        "overlaps": 0
+      },
+      "model/diagnostics/quiet-policy-secondary-8k/games.jsonl": {
+        "unique_deals": 100,
+        "overlaps": 0
+      },
+      "model/diagnostics/quiet-value-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/residual-maskfish-2k/games.jsonl": {
+        "unique_deals": 8,
+        "overlaps": 0
+      },
+      "model/diagnostics/search-student-512-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/search-student-768-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "model/diagnostics/tiny-anchor-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "native/dev-pgo-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "native/dev-policy-50/games.jsonl": {
+        "unique_deals": 12,
+        "overlaps": 0
+      },
+      "research/data/jqe-formal/f2s1-v015g-musesfish/games.jsonl.gz": {
+        "unique_deals": 500,
+        "overlaps": 0
+      },
+      "research/data/jqe-formal/f2s1-v015g-universe/games.jsonl.gz": {
+        "unique_deals": 500,
+        "overlaps": 0
+      },
+      "research/data/jqe-formal/f60t8-v015g-abjchess/games.jsonl.gz": {
+        "unique_deals": 500,
+        "overlaps": 0
+      },
+      "research/data/jqe-formal/f60t8-v015g-mistboard/games.jsonl.gz": {
+        "unique_deals": 500,
+        "overlaps": 0
+      },
+      "research/data/jqe-formal/f60t8-v015g-pikaenh/games.jsonl.gz": {
+        "unique_deals": 500,
+        "overlaps": 0
+      },
+      "research/data/jqe-formal/f60t8-v015g-pikafish-old/games.jsonl.gz": {
+        "unique_deals": 500,
+        "overlaps": 0
+      },
+      "selfplay/round1/development/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "tuning/cautious-n2048-s50102/games.jsonl": {
+        "unique_deals": 28,
+        "overlaps": 0
+      },
+      "tuning/compact-n2048-s50001/games.jsonl": {
+        "unique_deals": 14,
+        "overlaps": 0
+      },
+      "tuning/compress_value-n2048-s50103/games.jsonl": {
+        "unique_deals": 24,
+        "overlaps": 0
+      },
+      "tuning/distribution-n2048-s50001/games.jsonl": {
+        "unique_deals": 14,
+        "overlaps": 0
+      },
+      "tuning/distribution_tail-n2048-s50103/games.jsonl": {
+        "unique_deals": 24,
+        "overlaps": 0
+      },
+      "tuning/dynamic_reveals-n2048-s50103/games.jsonl": {
+        "unique_deals": 24,
+        "overlaps": 0
+      },
+      "tuning/expand_value-n2048-s50103/games.jsonl": {
+        "unique_deals": 24,
+        "overlaps": 0
+      },
+      "tuning/initiative-n2048-s50001/games.jsonl": {
+        "unique_deals": 14,
+        "overlaps": 0
+      },
+      "tuning/lean-n2048-s50102/games.jsonl": {
+        "unique_deals": 28,
+        "overlaps": 0
+      },
+      "tuning/precision-n2048-s50102/games.jsonl": {
+        "unique_deals": 28,
+        "overlaps": 0
+      },
+      "tuning/rapid-n2048-s50102/games.jsonl": {
+        "unique_deals": 28,
+        "overlaps": 0
+      },
+      "tuning/selective-ms50-s50401/games.jsonl": {
+        "unique_deals": 24,
+        "overlaps": 0
+      },
+      "tuning/selective-n2048-s50001/games.jsonl": {
+        "unique_deals": 14,
+        "overlaps": 0
+      },
+      "tuning/selective-n2048-s50101/games.jsonl": {
+        "unique_deals": 55,
+        "overlaps": 0
+      },
+      "tuning/sides-n2048-s50301/games.jsonl": {
+        "unique_deals": 72,
+        "overlaps": 0
+      },
+      "warmstart/dev-50/games.jsonl": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0000/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0001/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0002/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0003/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0004/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0005/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0006/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0007/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0008/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0009/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0010/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0011/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0012/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0013/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0014/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round1/shards/shard-0015/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0000/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0001/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0002/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0003/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0004/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0005/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0006/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0007/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0008/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0009/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0010/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0011/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0012/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0013/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0014/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0015/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0016/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0017/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0018/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0019/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0020/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0021/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0022/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0023/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0024/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0025/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0026/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0027/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "selfplay/round2/shards/shard-0028/games.json": {
+        "unique_deals": 32,
+        "overlaps": 0
+      },
+      "arena/diagnostics/maskfish-selfcheck/manifest.json": {
+        "unique_deals": 1,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "artifacts/maskfish-policy/installation-test/manifest.json": {
+        "unique_deals": 2,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "belief/calibrated-ms50-s50503/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "belief/covariance-interrupted-s50506/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "belief/covariance-ms50-s50507/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "belief/posterior-ms50-s50502/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "belief/private-ms50-s50504/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "belief/stratified-ms50-s50501/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "calibration/dev-50/manifest.json": {
+        "unique_deals": 40,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/reference-50/manifest.json": {
+        "unique_deals": 16,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/training/it014-50/manifest.json": {
+        "unique_deals": 16,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/training/qat-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/training/xpl-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "clock/capture-fischer/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "clock/fischer-5plus005/manifest.json": {
+        "unique_deals": 40,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "clock/official-fischer/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "compute/dev-fischer/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-ab-oracle-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-book-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-book-v2-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-clock-book/manifest.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-distilled-full-anchor-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-distilled-guard-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-distilled-lazy-quiet-50/manifest.json": {
+        "unique_deals": 20,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-distilled-qgate-50/manifest.json": {
+        "unique_deals": 20,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-dualablate-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-dualanchor-ablate-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-dualprobe-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-dualroute-ablate-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-expectation-8192/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-expectation-expert-8192/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-expert-head-50/manifest.json": {
+        "unique_deals": 24,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-expert-head-8192/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-expert-rank-calibrated-8192/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-mask-tuned-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-residual-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-stock-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/holdout-depth-50/manifest.json": {
+        "unique_deals": 100,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/holdout-inference-50/manifest.json": {
+        "unique_deals": 100,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/holdout-native-policy-50/manifest.json": {
+        "unique_deals": 100,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/stratified-200/manifest.json": {
+        "unique_deals": 40,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "inference/confirm-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "inference/dev-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/chance-calibrated-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/composed-guard-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/depth-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/depth-guard-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/projected-anchor-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/quiet-deep-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/quiet-policy-8k/manifest.json": {
+        "unique_deals": 16,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/quiet-policy-secondary-8k/manifest.json": {
+        "unique_deals": 100,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/quiet-value-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/residual-maskfish-2k/manifest.json": {
+        "unique_deals": 8,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/search-student-512-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/search-student-768-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/tiny-anchor-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "native/dev-pgo-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "native/dev-policy-50/manifest.json": {
+        "unique_deals": 12,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "selfplay/round1/development/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/cautious-n2048-s50102/manifest.json": {
+        "unique_deals": 28,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/compact-n2048-s50001/manifest.json": {
+        "unique_deals": 14,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/compress_value-n2048-s50103/manifest.json": {
+        "unique_deals": 24,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/distribution-n2048-s50001/manifest.json": {
+        "unique_deals": 14,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/distribution_tail-n2048-s50103/manifest.json": {
+        "unique_deals": 24,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/dynamic_reveals-n2048-s50103/manifest.json": {
+        "unique_deals": 24,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/expand_value-n2048-s50103/manifest.json": {
+        "unique_deals": 24,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/initiative-n2048-s50001/manifest.json": {
+        "unique_deals": 14,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/lean-n2048-s50102/manifest.json": {
+        "unique_deals": 28,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/precision-n2048-s50102/manifest.json": {
+        "unique_deals": 28,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/rapid-n2048-s50102/manifest.json": {
+        "unique_deals": 28,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/selective-ms50-s50401/manifest.json": {
+        "unique_deals": 24,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/selective-n2048-s50001/manifest.json": {
+        "unique_deals": 14,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/selective-n2048-s50101/manifest.json": {
+        "unique_deals": 55,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "tuning/sides-n2048-s50301/manifest.json": {
+        "unique_deals": 72,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "warmstart/dev-50/manifest.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/reference-50/design.json": {
+        "unique_deals": 16,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/training/it014-50/design.json": {
+        "unique_deals": 16,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/training/qat-50/design.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "challengers/jqe/training/xpl-50/design.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "compute/dev-fischer/design.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/dev-clock-book/design.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "experiments/stratified-200/design.json": {
+        "unique_deals": 40,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "inference/confirm-50/design.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/composed-guard-50/design.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/diagnostics/depth-guard-50/design.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "clock/capture-clock-protocol.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "clock/official-clock-protocol.json": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "clock/protocol.json": {
+        "unique_deals": 40,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "model/policy/secondary-protocol.json": {
+        "unique_deals": 100,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "selfplay/round1/round.json": {
+        "unique_deals": 32,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      },
+      "role/design.json (conditional 100 games)": {
+        "unique_deals": 50,
+        "overlaps": 0,
+        "derivation": "jieqi-pair-v1"
+      }
+    },
+    "complete_board_checks_common_referee": 2204,
+    "matching_actual_boards": 0,
+    "distinct_external_true_boards": 1550,
+    "native_selfplay_note": "Different native setup RNG. Its numeric identifiers were compared; its hidden setup was not reconstructed."
+  },
+  "limitations": [
+    "A shared public FEN lacks move/repetition history. Its labels may differ legitimately. Repeated labels and identical games on a fixed deal are correlated.",
+    "Node limits apply to completed searches at the recorded settings, not measured exact wall times or guaranteed exact node counts on every move.",
+    "The historical AB-JChess player in the long-clock archive was v0.2b, not the current opponent release."
+  ]
+}

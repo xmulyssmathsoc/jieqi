@@ -1,0 +1,40 @@
+{
+  "triggered_moves": 1328,
+  "triggered_moves_choosing_dark": 342,
+  "eligible_moves": 1482,
+  "games_with_trigger": 125,
+  "candidate_moves": 8486,
+  "baseline_moves": 8490,
+  "all_candidate": {
+    "moves": 8486,
+    "median_ms": 46.27,
+    "mean_ms": 44.64,
+    "p95_ms": 53.06,
+    "max_ms": 198.41,
+    "over_50_ms": 912
+  },
+  "candidate_triggered": {
+    "moves": 1328,
+    "median_ms": 46.35,
+    "mean_ms": 45.6,
+    "p95_ms": 51.58,
+    "max_ms": 84.28,
+    "over_50_ms": 104
+  },
+  "candidate_other": {
+    "moves": 7158,
+    "median_ms": 46.25,
+    "mean_ms": 44.47,
+    "p95_ms": 53.28,
+    "max_ms": 198.41,
+    "over_50_ms": 808
+  },
+  "all_baseline": {
+    "moves": 8490,
+    "median_ms": 46.04,
+    "mean_ms": 44.12,
+    "p95_ms": 51.84,
+    "max_ms": 125.33,
+    "over_50_ms": 641
+  }
+}

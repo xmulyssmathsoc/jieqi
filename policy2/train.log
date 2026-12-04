@@ -1,0 +1,15 @@
+fit 0 of 70
+fit 10 of 70
+fit 20 of 70
+fit 30 of 70
+fit 40 of 70
+fit 50 of 70
+fit 60 of 70
+fit 0 of 70
+fit 10 of 70
+fit 20 of 70
+fit 30 of 70
+fit 40 of 70
+fit 50 of 70
+fit 60 of 70
+whole-deal held {'groups': 26673, 'choices': 839152, 'nll': 2.9252711504514775, 'top1_including_ties': 0.15039627519698523, 'mrr': 0.3158303275958403} {'groups': 26673, 'choices': 839152, 'nll': 2.5941861960716763, 'top1_including_ties': 0.27130439132159767, 'mrr': 0.43259491469803635} model 0ea335dd8afea072ad6f528b9e0f3e61004ad9062178b7968d8e71d41922e600

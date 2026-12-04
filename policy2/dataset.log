@@ -1,0 +1,12 @@
+{'source': 'longclock/c300t8-v015g-abjchess', 'player': 'v015g', 'weight': 100, 'subsample_threshold': 256, 'recorded_quiet': 3073, 'positions': 2947, 'choices': 100193, 'duplicate': 11}
+{'source': 'longclock/c300t8-v015g-abjchess', 'player': 'abjchess', 'weight': 80, 'subsample_threshold': 256, 'recorded_quiet': 3307, 'duplicate': 46, 'positions': 3108, 'choices': 95524}
+{'source': 'exploiter/xpl-xpl1-e2-r5', 'player': 'champ', 'weight': 75, 'subsample_threshold': 128, 'recorded_quiet': 34960, 'positions': 16858, 'choices': 536762, 'duplicate': 66}
+{'source': 'exploiter/xpl-xpl1-e2-r5', 'player': 'x', 'weight': 55, 'subsample_threshold': 128, 'recorded_quiet': 35246, 'duplicate': 977, 'positions': 15837, 'choices': 502933}
+{'source': 'exploiter/xpl-xpl1-e1-r5', 'player': 'champ', 'weight': 42, 'subsample_threshold': 80, 'recorded_quiet': 31734, 'positions': 9235, 'choices': 292321, 'duplicate': 322}
+{'source': 'exploiter/xpl-xpl1-sel-r5', 'player': 'champ', 'weight': 42, 'subsample_threshold': 80, 'recorded_quiet': 63894, 'positions': 19317, 'choices': 615558, 'duplicate': 49}
+{'source': 'exploiter/xpl-xpl1-sel-r4', 'player': 'champ', 'weight': 42, 'subsample_threshold': 80, 'recorded_quiet': 62840, 'positions': 16246, 'choices': 496952, 'duplicate': 2547}
+{'source': 'exploiter/xpl-xpl1-sel-r6', 'player': 'champ', 'weight': 42, 'subsample_threshold': 80, 'recorded_quiet': 64519, 'positions': 17501, 'choices': 544301, 'duplicate': 1797}
+{'source': 'exploiter/xpl-xpl1-e1-r5', 'player': 'x', 'weight': 28, 'subsample_threshold': 80, 'recorded_quiet': 31806, 'positions': 9336, 'choices': 299330, 'duplicate': 256}
+{'source': 'exploiter/xpl-xpl1-sel-r5', 'player': 'x', 'weight': 28, 'subsample_threshold': 80, 'recorded_quiet': 64074, 'positions': 18675, 'choices': 596485, 'duplicate': 592}
+{'source': 'exploiter/xpl-xpl1-sel-r4', 'player': 'x', 'weight': 28, 'subsample_threshold': 80, 'recorded_quiet': 63176, 'duplicate': 2322, 'positions': 16507, 'choices': 509738}
+{'source': 'exploiter/xpl-xpl1-sel-r6', 'player': 'x', 'weight': 28, 'subsample_threshold': 80, 'recorded_quiet': 64920, 'duplicate': 2194, 'positions': 17208, 'choices': 526461}

@@ -95,3 +95,6 @@
 95 baseline BLACK_LOSES 83
 96 candidate BLACK_LOSES 63
 97 candidate BLACK_LOSES 35
+98 baseline BLACK_LOSES 85
+99 baseline BLACK_LOSES 27
+100 candidate BLACK_LOSES 107

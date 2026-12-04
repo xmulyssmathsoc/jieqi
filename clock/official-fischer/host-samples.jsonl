@@ -32,3 +32,4 @@
 {"utc":"2026-12-04T05:00:18.589194+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":13530203941,"cgroup_throttled_us":1938162241,"cgroup_periods":81222,"cgroup_throttled_periods":21040}
 {"utc":"2026-12-04T05:00:48.590116+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":13650230949,"cgroup_throttled_us":1965486804,"cgroup_periods":81522,"cgroup_throttled_periods":21340}
 {"utc":"2026-12-04T05:01:18.593764+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":13770246169,"cgroup_throttled_us":1991586120,"cgroup_periods":81822,"cgroup_throttled_periods":21640}
+{"utc":"2026-12-04T05:01:48.594287+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":13890256226,"cgroup_throttled_us":2017767295,"cgroup_periods":82122,"cgroup_throttled_periods":21940}

@@ -25,7 +25,9 @@ def main():
                 condition="Deep teacher played a revealed quiet move with at least one other legal revealed quiet",
                 networks=[])
     for net in a.net:
-        if (int.from_bytes(net.open("rb").read(16)[12:16],"little")!=768):
+        with net.open("rb") as f:
+            width=int.from_bytes(f.read(16)[12:16],"little")
+        if width!=768:
             raise ValueError("Extractor for this test requires a width of 768")
         buf=subprocess.run([a.extractor,net],input=fens,stdout=subprocess.PIPE,check=True).stdout
         m=np.frombuffer(buf,dtype=DT)["m"]

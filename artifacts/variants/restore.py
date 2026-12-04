@@ -26,10 +26,11 @@ def main():
     if digest(args.base) != manifest["base_sha256"]:
         raise ValueError("Incorrect base network")
     model = manifest["models"][args.name]
-    patch = HERE / model["archive"]
-    if digest(patch) != model["archive_sha256"]:
-        raise ValueError("Incorrect model archive")
     with tempfile.TemporaryDirectory(dir=args.output.parent) as directory:
+        patch = Path(directory) / "delta.zst"
+        patch.write_bytes(b"".join((HERE / part).read_bytes() for part in model["parts"]))
+        if digest(patch) != model["archive_sha256"]:
+            raise ValueError("Incorrect model archive")
         pending = Path(directory) / "model"
         subprocess.run(["zstd", "-q", "-d", f"--patch-from={args.base}", str(patch), "-o", str(pending)], check=True)
         if pending.stat().st_size != model["bytes"] or digest(pending) != model["sha256"]:

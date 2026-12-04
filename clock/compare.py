@@ -19,9 +19,11 @@ def read(folder):
 def compare(left,right):
     a,a_games=read(left)
     b,b_games=read(right)
-    for key in ("seed","pairs","initial_ms","increment_ms","nnue"):
+    for key in ("seed","pairs","initial_ms","increment_ms","nnue","threads","hash_mb","referee_sha256","runner_sha256"):
         if a[key]!=b[key]:
             raise ValueError(f"different {key} across arms")
+    if a["baseline"]["sha256"] != b["baseline"]["sha256"] or a["baseline"]["options"] != b["baseline"]["options"]:
+        raise ValueError("different baseline engines, weights or options")
     if set(a_games)!=set(b_games):
         raise ValueError("different color assignments")
     contrast=[]

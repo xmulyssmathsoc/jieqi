@@ -1,0 +1,10 @@
+{
+  "wins": 51,
+  "draws": 6,
+  "losses": 43,
+  "technical": 0,
+  "scheduled": 100,
+  "candidate_board_wins": 51,
+  "flags_by_loser": {},
+  "win_rate": 0.51
+}

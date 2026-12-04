@@ -1,0 +1,27 @@
+{
+  "purpose": "Development study of equal Fischer clocks with a fitted candidate time policy",
+  "initial_ms": 5000,
+  "increment_ms": 50,
+  "hash_mb": 16,
+  "threads": 1,
+  "ponder": false,
+  "jobs": 1,
+  "pairs": 40,
+  "seed": 15649042868203378534,
+  "nnue": ".cache/AB-JChess-20261127/abjchess-20261127.nnue",
+  "candidate": {
+    "path": ".cache/native-abj-policy/bin/abjchess-x86-64-avx512icl",
+    "options": {
+      "TmMtg": 17,
+      "TmMtgMin": 9,
+      "TmMtgDec": 3,
+      "TmInc": 100,
+      "TmFall": 100
+    }
+  },
+  "baseline": {
+    "path": ".cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {}
+  },
+  "scoring": "Outright wins / 80; report board-only wins / 80, all flags, both colors and paired confidence interval. Fixed sample. Verify every clock charge and every move. No shared information between the two engines."
+}

@@ -1,1 +1,31 @@
 # 揭棋
+
+这是一个研发 9×10 揭棋模型的实验仓库。对手为官方 **AB-JChess 20261127**。目标是在独立发牌、交换红黑、双方资源相同的对局中，胜局占全部对局的比例超过 55%。和棋单独记录。
+
+## 独立验证
+
+| 候选 | 双方搜索预算 | 胜 / 和 / 负 | 胜率 | 按发牌配对的 95% 区间 |
+|---|---|---|---|---|
+| 原生 AB 搜索 + 学习安静着排序 | 单线程，每步 50 ms | 85 / 9 / 106 | 42.5% | 36.5%–48.5% |
+| Maskfish + 学习安静着排序 | 单线程，每步 8,192 节点 | 103 / 6 / 91 | 51.5% | 44.5%–58.5% |
+
+两次验证各使用 100 个新布局，每个布局进行两局。第一行模型在 24 局开发集上取得 14 胜，第二行在 32 局开发集上取得 18 胜。冻结模型后的两次结果均未达到目标。[限时验证与棋谱](experiments/holdout-native-policy-50) · [等节点验证与棋谱](model/diagnostics/quiet-policy-secondary-8k) · [评测约定](research/protocol.md)
+
+## 运行与复查
+
+在 Linux x86-64 上，从仓库根目录运行以下命令，可获取并校验官方引擎、构建裁判，并按原始发牌和每手记录核查 200 局限时验证。
+
+```sh
+python3 opponent/prepare.py
+bash arena/build.sh
+python3 arena/audit.py experiments/holdout-native-policy-50
+python3 research/summarize.py experiments/holdout-native-policy-50
+```
+
+自行对局时，使用各模型说明中的构建命令，再把两个可执行文件交给裁判。原生优化版针对 AVX-512 ICL 指令集。可复现的权重以完整学习参数或相对固定基底的无损表示保存；准备程序按指纹获取第三方原始发布包。[原生模型](native/README.md) · [排序策略](model/policy/README.md) · [NNUE 残差模型](model/README.md) · [双方对局命令](arena/README.md)
+
+## 研发记录
+
+- [逐项实验表](research/results.tsv)列出使用不同模型、预算和样本进行的对局。[Git 提交记录](https://github.com/xmulyssmathsoc/jieqi/commits/main/)
+- [搜索调参](tuning/README.md)、[开局策略](book/README.md)和[按实际胜负训练开局](bandit/README.md)包含策略、训练记录及开发结果。
+- [网络蒸馏](model/distill/README.md)包含不同宽度的学习权重、真实教师标签与重训命令。[双网络搜索](challengers/dualsearch/README.md)记录了主网络与辅助网络的使用方式。

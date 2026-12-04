@@ -1,0 +1,20 @@
+{
+  "options": {
+    "TmMtg": 17,
+    "TmMtgMin": 9,
+    "TmMtgDec": 3,
+    "TmInc": 100,
+    "TmFall": 100
+  },
+  "effective_horizon_half_life_turns": 15,
+  "positions": 8691,
+  "training_mse": 22.592528806945936,
+  "constant_default_mse": 92.0865951199897,
+  "inputs": {
+    "native/dev-policy-50/games.jsonl": "bd37e71851e7449ea8be4bbc2d7db1a1be5b99abb778213794a4ea814c8e4bd5",
+    "native/dev-pgo-50/games.jsonl": "0d2145be51cc2a1fddfe57af878c5c94b880641d31add0ad723e85d39235b38b",
+    "experiments/dev-stock-50/games.jsonl": "035cf6afe825ef447cae2bb0ccb69fc30a13a28c49347fd482bf7557c0639a82",
+    "experiments/dev-residual-50/games.jsonl": "00b03b15c97698e80ad96299a7d13850a93bba71be4b822514dbcd148162a521",
+    "experiments/dev-mask-tuned-50/games.jsonl": "088e3198bd7fa3f77261f2020163fd623cf0971c6d0c83a0a00fe65bd7ae55b2"
+  }
+}

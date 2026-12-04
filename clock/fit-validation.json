@@ -1,0 +1,140 @@
+{
+  "method": "Leave all games with one physical deal out; all opponent and color assignments for that deal remain together.",
+  "test_positions": 8691,
+  "fitted_horizon_mse": 22.96029125612658,
+  "default_horizon_mse": 92.08659511998987,
+  "folds": [
+    {
+      "test_deal": "12916898150667466534",
+      "positions": 653,
+      "tm_parameters": [
+        17,
+        8,
+        3
+      ],
+      "baseline_sse": 66209.4560346749,
+      "candidate_sse": 16492.51557004549
+    },
+    {
+      "test_deal": "1393564936973572630",
+      "positions": 642,
+      "tm_parameters": [
+        17,
+        9,
+        3
+      ],
+      "baseline_sse": 65283.28139549002,
+      "candidate_sse": 14686.616936180226
+    },
+    {
+      "test_deal": "15745099670049968267",
+      "positions": 560,
+      "tm_parameters": [
+        17,
+        9,
+        3
+      ],
+      "baseline_sse": 64902.58451422856,
+      "candidate_sse": 12586.269042060965
+    },
+    {
+      "test_deal": "1796307413919560034",
+      "positions": 814,
+      "tm_parameters": [
+        17,
+        9,
+        3
+      ],
+      "baseline_sse": 67887.53804738697,
+      "candidate_sse": 12522.807969589068
+    },
+    {
+      "test_deal": "1974977050563116336",
+      "positions": 651,
+      "tm_parameters": [
+        17,
+        8,
+        3
+      ],
+      "baseline_sse": 65562.75847097146,
+      "candidate_sse": 17729.429521284237
+    },
+    {
+      "test_deal": "3274296126471752066",
+      "positions": 690,
+      "tm_parameters": [
+        17,
+        9,
+        3
+      ],
+      "baseline_sse": 67472.40044451861,
+      "candidate_sse": 8376.517831170984
+    },
+    {
+      "test_deal": "5813030107714460633",
+      "positions": 653,
+      "tm_parameters": [
+        17,
+        9,
+        3
+      ],
+      "baseline_sse": 65204.17425025482,
+      "candidate_sse": 18170.094796470778
+    },
+    {
+      "test_deal": "6243506203676461282",
+      "positions": 740,
+      "tm_parameters": [
+        17,
+        9,
+        3
+      ],
+      "baseline_sse": 67510.73725455024,
+      "candidate_sse": 12728.095991192115
+    },
+    {
+      "test_deal": "7068263242999242547",
+      "positions": 795,
+      "tm_parameters": [
+        17,
+        8,
+        3
+      ],
+      "baseline_sse": 67658.28268247901,
+      "candidate_sse": 23873.9721431463
+    },
+    {
+      "test_deal": "7127882597763052032",
+      "positions": 886,
+      "tm_parameters": [
+        17,
+        9,
+        3
+      ],
+      "baseline_sse": 68021.06390394717,
+      "candidate_sse": 17909.1121205931
+    },
+    {
+      "test_deal": "7629139405975403980",
+      "positions": 763,
+      "tm_parameters": [
+        17,
+        8,
+        3
+      ],
+      "baseline_sse": 66591.3977309805,
+      "candidate_sse": 20975.389337871005
+    },
+    {
+      "test_deal": "9162617513025920207",
+      "positions": 844,
+      "tm_parameters": [
+        17,
+        8,
+        3
+      ],
+      "baseline_sse": 68020.92345834969,
+      "candidate_sse": 23497.070047391833
+    }
+  ]
+}

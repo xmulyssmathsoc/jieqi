@@ -1,0 +1,12 @@
+-rwx------ 1 agent agent 3012728 Dec  4 04:13 /workspace/jieqi/.cache/belief-build/bin/abjchess-x86-64-avx512icl
+AB JChess by Huorongrong,Laoxu(Kouza)
+AB JChess is free of charge. Resale is prohibited.
+bench xxxxkxxxx/9/1x5x1/x1x1x1x1x/9/9/X1X1X1X1X/1X5X1/9/XXXXKXXXX w R2A2C2P5N2B2r2a2c2p5n2b2 0 1 -> a3a4 score 59 nodes 204148
+bench xxxxkxxxx/9/1x5x1/x1x1x1x1x/9/4P4/X1X3X1X/1X5X1/9/XXXXKXXXX b R2A2C2P4N2B2r2a2c2p5n2b2 1 1 -> i6i5 score 16 nodes 156705
+bench r1xxkxxxx/9/1x5c1/x1x1x1x1x/9/9/X1X1X1X1X/1C5X1/9/XXXXKXXXX w R2A2C1P5N2B2r1a2c1p5n2b2 2 2 -> a3a4 score 113 nodes 96818
+bench 2xakxxxx/4r4/1x5c1/x1x1x1x1p/9/2P6/X3X1X1X/1C5X1/9/XXXXKXXXX w R2A2C1P4N2B2r1a1c1p4n2b2 0 4 -> a3a4 score 17 nodes 98759
+bench 4k4/9/9/9/9/9/9/9/4A4/3RK4 w - 0 1 -> d0d5 score 31993 nodes 728
+bench 3ak4/4a4/9/9/9/9/9/9/9/3RK4 w - 0 1 -> d0d8 score 1430 nodes 4575
+Nodes searched: 561733
+Nodes/second  : 1628211
+Time (ms)     : 345

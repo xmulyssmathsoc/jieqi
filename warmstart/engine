@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export JIEQI_TT_SEED="$PWD/.cache/warmstart/opening.tt"
+test -s "$JIEQI_TT_SEED"
+exec "$PWD/.cache/warmstart/bin/abjchess-x86-64-avx512icl"

@@ -8,7 +8,7 @@
  int P_AuxAnchor = 0;        // percent of teacher-minus-student after-state static residual at chance probes
  int P_AuxAnchorPly = 4;     // maximum distance from root at which to pay for student calibration
  int P_AuxProtectPly = 0;    // retain the teacher near the root on principal lines
-@@ -1089,6 +1090,14 @@
+@@ -1094,6 +1095,19 @@
      const Value oldAlpha = alpha;
      Value bestValue = -VALUE_INFINITE, standPat = VALUE_NONE, rawStand = VALUE_NONE;
      if (!inCheck) {
@@ -18,12 +18,17 @@
 +            std::abs(beta) < VALUE_KNOWN_WIN && (!ttHit || ttd.eval == VALUE_NONE)) {
 +            ensure_acc(ply, nnue::NET_SMALL);
 +            const Value lower = corrected(nnue::evaluate_hsm(acc[ply], pos.stm)) - P_AuxQMargin;
++#ifdef JQ_VERIFY_DUAL
++            static thread_local nnue::Accumulator fresh;
++            nnue::refresh(pos, fresh, nnue::NET_SMALL);
++            if (lower != corrected(nnue::evaluate_hsm(fresh, pos.stm)) - P_AuxQMargin) std::abort();
++#endif
 +            if (lower >= beta) return lower;
 +        }
          rawStand = ttHit && ttd.eval != VALUE_NONE ? Value(ttd.eval) : eval_at(ply);
          standPat = corrected(rawStand);
          if (standPat >= beta) {
-@@ -1649,6 +1658,7 @@
+@@ -1654,6 +1668,7 @@
  
  std::vector<Param>& params() {
      static std::vector<Param> p = {

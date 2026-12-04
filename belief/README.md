@@ -27,3 +27,7 @@ python3 belief/verify.py --candidate .cache/live-urn/bin/abjchess-x86-64-avx512i
 ```
 
 两项改动在固定 GPLv3 源码上构建，上游源码自带版权及第三方声明。新增 C++ 片段按 GPLv3 或更新版本分发。[上游源码](https://github.com/lxsgx23/AB-JChess/tree/26ed809bed760f112455f17126983ed5bf1e51bc)
+
+固定案例中，校正后的 13 次静态评估满足所有等价性断言。另取 20 个仅存一枚红方暗子的测试局面，将各个可能身份的确定性神经网络静态分按后验概率平均。官方静态分距这一平均值的平均绝对偏差为 90.36，后验修正后为 28.11。该实验的目标是检验网络如何处理不确定池。对局目标仍按实战胜局统计。[等价局面](verified-invariance.json) · [混合暗池对照](verified-marginals.json)
+
+根搜索分层方案在种子 50501 的 50 对布局、每步 50 毫秒开发赛上取得 53 胜、3 和、44 负，胜率 53.0%，配对重采样 95% 区间 44%–62%。所有 100 局通过独立裁判复盘。[对局统计](stratified-ms50-s50501/paired.json)

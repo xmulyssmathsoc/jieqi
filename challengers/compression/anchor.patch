@@ -9,7 +9,7 @@
  int P_AuxProtectPly = 0;    // retain the teacher near the root on principal lines
  int P_AuxMaxPct = 100;      // use the auxiliary net only for sufficiently unlikely identities
  int P_SmallTTSalt = 1;         // ChanceProbeSmall: probe subtrees use TT keys salted with a constant (no score mixing)
-@@ -701,6 +703,20 @@
+@@ -701,6 +703,25 @@
          return v;
      };
  
@@ -24,13 +24,18 @@
 +        ensure_acc(ply + 1, nnue::NET_SMALL);
 +        const auto& a = acc[ply + 1];
 +        const int correction = int(nnue::evaluate_hsm(a, p.stm)) - int(nnue::evaluate(a, p.stm));
++#ifdef JQ_VERIFY_DUAL
++        static thread_local nnue::Accumulator fresh;
++        nnue::refresh(p, fresh, nnue::NET_ALL);
++        if (correction != int(nnue::evaluate_hsm(fresh, p.stm)) - int(nnue::evaluate(fresh, p.stm))) std::abort();
++#endif
 +        p.undo_move(mm, st);
 +        return std::clamp(correction, -600, 600);
 +    };
      const Color us = p.stm;
      const int from = from_sq(m), to = to_sq(m);
      int slots[NUM_SLOTS], cnt[NUM_SLOTS], n = 0;
-@@ -759,8 +775,10 @@
+@@ -759,8 +780,10 @@
              PROBE_DEPTH_GUARD(mixCall);
              for (int i = 0; i < n; ++i) {
                  if (skipRep && i == cvI) continue;  // e0[cvI] = 0 cancels below
@@ -43,7 +48,7 @@
                  const Move pm = make_move(from, to, slot_type(slots[i]));
                  // ChanceMixLow: low-probability identities (never the full-depth ones) get shallower probes.
                  const int pdi = mixCall && P_ChanceMixLow && i != cvI && i >= top &&
-@@ -770,7 +788,11 @@
+@@ -770,7 +793,11 @@
  #ifdef JQ_STATS
                  const uint64_t pn0 = nodes.load(std::memory_order_relaxed);
  #endif
@@ -56,7 +61,7 @@
  #ifdef JQ_STATS
                  if (mixCall && !staticProbe) {
                      auto& h = g_st.mixPct[i == cvI || i < top][std::clamp(cnt[i] * 100 / p.urnTotal[us], 0, 100)];
-@@ -1627,6 +1649,7 @@
+@@ -1627,6 +1654,7 @@
  
  std::vector<Param>& params() {
      static std::vector<Param> p = {

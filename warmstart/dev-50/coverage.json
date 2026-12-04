@@ -1,0 +1,6 @@
+{
+  "candidate_positions": 2527,
+  "position_in_frozen_checkpoint": 139,
+  "frozen_prior_equals_played_move": 108,
+  "subtree_only_or_transposed": 51
+}

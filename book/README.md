@@ -30,3 +30,21 @@ python3 -m book.play -- /path/to/uci-engine
 ```
 
 For the arena, set `JIEQI_BOOK_ENGINE` to the absolute path of the backend, select `book/engine` as the candidate executable and pass the desired `EvalFile` as a candidate option. At game time only the frozen JSONL is required; the engine receives ordinary UCI commands. A book hit uses no backend search time and does not transfer saved milliseconds to later turns in fixed-movetime matches.
+
+## Development results
+
+The 50 ms-per-move development match against the official AB-JChess 20261127 Android x86-64 release used Maskfish with its release network for the online fallback. Across 12 independently dealt pairs, the candidate won 13, drew one and lost ten. It played 40 of its 961 moves directly from the book. All games replayed successfully. The raw win rate was 54.17%, with a paired bootstrap 95% interval of 33.33%–75.00%. This run did not establish the requested win rate. [Development games and metadata](../experiments/dev-book-50/)
+
+## Synthetic response tree
+
+`response_tree.py` explores alternating candidate moves and baseline responses in descending order of estimated reach probability. The baseline model searches the official opponent at two node budgets in both file orientations, giving up to four action votes. The teacher searches each candidate position more deeply. Both seatings start at the root, each reveal branches by its exact remaining count, and the tree stops at the first dark capture. Consequently no hidden deal or evaluator game is needed. The output includes the portable policy, each baseline response-model query and file hashes. Generation smoke-tested on three labels with a 1,024-node base budget. To generate or extend an offline tree, for example:
+
+```sh
+python3 -m book.response_tree \
+  --teacher .cache/maskfish-261201/maskfish --teacher-net .cache/maskfish-261201/maskfish.nnue \
+  --baseline .cache/AB-JChess-20261127/abjchess-android-x86_64 \
+  --baseline-net .cache/AB-JChess-20261127/abjchess-20261127.nnue \
+  --output book/tree --nodes 400000 --labels 1000
+```
+
+Run a generated tree with `python3 -m book.play --book book/tree/opening.jsonl -- /path/to/uci-engine`.

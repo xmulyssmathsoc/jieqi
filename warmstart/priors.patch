@@ -1,0 +1,124 @@
+--- a/abjchess/src/tt.h
++++ b/abjchess/src/tt.h
+@@ -29,6 +29,8 @@
+ #include <atomic>
+ #include <cstring>
+ #include <new>
++#include <cstdio>
++#include <stdexcept>
+ 
+ namespace jq {
+ 
+@@ -90,6 +92,11 @@
+         TTSlot* first = &table_[idx >> 2].e[idx & 3];
+         for (int i = 0; i < ways; ++i) {
+             TTEntry e = load(first[i]);
++            if ((e.key ^ data(e)) == key && e.move && (e.genBound & 3) == BOUND_NONE) {
++                found = false;  // No score, depth, bound or cached evaluation is imported.
++                out = e;
++                return &first[i];
++            }
+             if ((e.key ^ data(e)) == key && (e.genBound & 3) != BOUND_NONE) {
+                 found = true;
+                 e.key = key;
+@@ -119,6 +126,49 @@
+             write(*slot, e);
+         }
+     }
++    // Wire format: repeated 8-byte little-endian key, 2-byte move, one-byte training depth.
++    // Training exports only move-bearing normal entries. Playing streams the frozen priors
++    // into the existing direct-mapped table; no side table or truth-dependent data is kept.
++    size_t prior_file(const char* filename, bool save) {
++        std::FILE* f = std::fopen(filename, save ? "wb" : "rb");
++        if (!f) throw std::runtime_error("cannot open TT prior file");
++        size_t count = 0;
++        unsigned char rec[11]{};
++        if (save) {
++            for (size_t i = 0; i < lines_ * 4; ++i) {
++                const TTEntry e = load(table_[i / 4].e[i % 4]);
++                if ((e.genBound & 3) == BOUND_NONE || e.depth < 2 || !e.move) continue;
++                const uint64_t k = e.key ^ data(e);
++                for (int j = 0; j < 8; ++j) rec[j] = (k >> (j * 8)) & 255;
++                rec[8] = e.move & 255;
++                rec[9] = e.move >> 8;
++                rec[10] = e.depth;
++                if (std::fwrite(rec, 1, sizeof rec, f) != sizeof rec) {
++                    std::fclose(f);
++                    throw std::runtime_error("cannot write TT record");
++                }
++                ++count;
++            }
++        } else {
++            size_t n;
++            while ((n = std::fread(rec, 1, sizeof rec, f)) == sizeof rec) {
++                uint64_t k = 0;
++                for (int j = 0; j < 8; ++j) k |= uint64_t(rec[j]) << (8 * j);
++                TTEntry e{};
++                e.move = uint16_t(rec[8]) | (uint16_t(rec[9]) << 8);
++                e.key = k ^ data(e);
++                const size_t slot = k & mask_;
++                write(table_[slot / 4].e[slot % 4], e);
++                ++count;
++            }
++            if (n != 0 || std::ferror(f)) {
++                std::fclose(f);
++                throw std::runtime_error("invalid TT record stream");
++            }
++        }
++        if (std::fclose(f) != 0) throw std::runtime_error("TT file close failed");
++        return count;
++    }
+     int hashfull() const {
+         int n = 0;
+         for (std::size_t i = 0; i < 250 && i < lines_; ++i)
+--- a/abjchess/src/search.h
++++ b/abjchess/src/search.h
+@@ -71,6 +71,7 @@
+     void set_threads(int n);
+     int threads() const;
+     void resize_hash(std::size_t mb);
++    size_t prior_file(const char* path, bool save);
+     void clear();  // histories and transposition table
+     void stop();   // may be called from another thread
+     void ponderhit();
+--- a/abjchess/src/search.cpp
++++ b/abjchess/src/search.cpp
+@@ -1163,7 +1163,7 @@
+     TTSlot* tte = TT.probe(tkey(), ttHit, ttd);
+     const Value ttValue = ttHit ? value_from_tt(ttd.value, ply) : VALUE_NONE;
+     const Bound ttBound = ttHit ? Bound(ttd.genBound & 3) : BOUND_NONE;
+-    Move ttMove = ttHit ? Move(ttd.move) : MOVE_NONE;
++    Move ttMove = Move(ttd.move);  // Legal generated moves are compared with this full-key ordering prior.
+     if (root && bestMove != MOVE_NONE) ttMove = bestMove;
+     const Move excl = excluded[ply];
+     if (!pvNode && !excl && ttHit && ttd.depth >= depth && ttValue != VALUE_NONE &&
+@@ -1672,6 +1672,8 @@
+ int Searcher::threads() const { return int(impl_->workers.size()); }
+ void Searcher::resize_hash(std::size_t mb) { impl_->TT.resize(mb); }
+ 
++size_t Searcher::prior_file(const char* path, bool save) { return impl_->TT.prior_file(path, save); }
++
+ void Searcher::clear() {
+     for (auto& w : impl_->workers) w->clear();
+     impl_->TT.clear();
+--- a/abjchess/src/uci.cpp
++++ b/abjchess/src/uci.cpp
+@@ -486,7 +486,17 @@
+         else if (cmd == "isready") engine.cmd_isready();
+         else if (cmd == "ponderhit") engine.searcher.ponderhit();
+         else if (cmd == "debug" || cmd == "register") { }
+-        else if (cmd == "ucinewgame") { engine.wait(); engine.searcher.clear(); }
++        else if (cmd == "ucinewgame") {
++            engine.wait();
++            engine.searcher.clear();
++            if (const char* path = std::getenv("JIEQI_TT_SEED"))
++                out("info string imported TT priors " + std::to_string(engine.searcher.prior_file(path, false)));
++        }
++        else if (cmd == "ttdump") {
++            engine.wait();
++            std::string path;
++            if (is >> path) out("ttdump " + std::to_string(engine.searcher.prior_file(path.c_str(), true)));
++        }
+         else if (cmd == "setoption") engine.cmd_setoption(is);
+         else if (cmd == "position") { engine.wait(); engine.cmd_position(is); }
+         else if (cmd == "go") engine.cmd_go(is);

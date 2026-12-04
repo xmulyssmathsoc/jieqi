@@ -22,3 +22,7 @@ python3 arena/match.py --candidate book/v2/engine \
   --baseline-option EvalFile=.cache/AB-JChess-20261127/abjchess-20261127.nnue \
   --movetime 50 --pairs 32 --seed 78123 --jobs 1 --hash 16 --out experiments/dev-book-v2-50
 ```
+
+The generated tree contains 650 labelled decisions and 733 positions at which AB's replies were modelled. It uses 288.30 million target teacher nodes and 212.57 million target baseline nodes. The compiled policy contains 1,567 entries including 917 transpositions.
+
+In the development pilot, the candidate won 28 games, drew 3 and lost 33. Its win rate was 43.75% and its score rate was 46.09%. The 95% paired bootstrap win-rate interval was 32.81%–54.69%. The opening policy supplied 146 of 2,466 candidate moves. The candidate won 18 of its 32 red games and 10 of its 32 black games. All 64 games passed replay validation. This configuration was not advanced to independent testing. [Per-game records and audit](../../experiments/dev-book-v2-50/)

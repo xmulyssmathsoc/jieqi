@@ -1,0 +1,3 @@
+39407e005265fef5ba471171e7fe87af1dc24c95f45a65ebfb0dc4885f0e9015  /workspace/jieqi/.cache/distilled/student-384-projected.nnue
+26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040  /workspace/jieqi/.cache/AB-JChess-20261127/abjchess-20261127.nnue
+2ec855c05142d6177023e9972963c6bbb1af5d63df7ab47f864213e43297b25d  /workspace/jieqi/.cache/dualqgate-lazy-quiet-pgo/bin/abjchess-x86-64-avx512icl

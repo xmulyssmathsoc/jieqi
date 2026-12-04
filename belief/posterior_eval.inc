@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 const int16_t* view[2] = {acc.v[0], acc.v[1]};
 int squareScore[2] = {acc.ps[0][b], acc.ps[1][b]};
 int boardMaterial = m.material;

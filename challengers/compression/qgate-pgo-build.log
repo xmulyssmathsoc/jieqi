@@ -1,0 +1,13 @@
+patching file nnue.h
+patching file nnue_small.cpp
+patching file search.cpp
+patching file uci.cpp
+patching file isa/tiers.sh
+patching file nnue_small.cpp
+patching file search.cpp
+patching file uci.cpp
+patching file search.cpp
+patching file search.cpp
+-rwx------ 1 agent agent 3829184 Dec  4 04:26 /workspace/jieqi/.cache/dualqgate-pgo/bin/abjchess-x86-64-avx512icl
+profile-bench.json 959267 43.345
+-rwx------ 1 agent agent 2944536 Dec  4 04:26 /workspace/jieqi/.cache/dualqgate-pgo/bin/abjchess-x86-64-avx512icl

@@ -1,0 +1,122 @@
+{
+  "selected": {
+    "max_dark": 0,
+    "min_missing": 3,
+    "train_brier": 0.09592068506279332,
+    "validation_brier": 0.07610286191920354
+  },
+  "counts": {
+    "validation": 1128,
+    "train": 3078
+  },
+  "distinct_histories": 4197,
+  "validation_official": 0.0761346801802023,
+  "validation_always_posterior": 0.0765253347473438,
+  "training_grid": [
+    {
+      "max_dark": -1,
+      "min_missing": 1,
+      "train_brier": 0.09592203768139564
+    },
+    {
+      "max_dark": -1,
+      "min_missing": 2,
+      "train_brier": 0.09592203768139564
+    },
+    {
+      "max_dark": -1,
+      "min_missing": 3,
+      "train_brier": 0.09592203768139564
+    },
+    {
+      "max_dark": 0,
+      "min_missing": 1,
+      "train_brier": 0.0959818017671552
+    },
+    {
+      "max_dark": 0,
+      "min_missing": 2,
+      "train_brier": 0.09593356866361871
+    },
+    {
+      "max_dark": 0,
+      "min_missing": 3,
+      "train_brier": 0.09592068506279332
+    },
+    {
+      "max_dark": 3,
+      "min_missing": 1,
+      "train_brier": 0.09631349772636633
+    },
+    {
+      "max_dark": 3,
+      "min_missing": 2,
+      "train_brier": 0.09621086804120962
+    },
+    {
+      "max_dark": 3,
+      "min_missing": 3,
+      "train_brier": 0.09612353859335243
+    },
+    {
+      "max_dark": 6,
+      "min_missing": 1,
+      "train_brier": 0.09660717201246138
+    },
+    {
+      "max_dark": 6,
+      "min_missing": 2,
+      "train_brier": 0.09648880387519339
+    },
+    {
+      "max_dark": 6,
+      "min_missing": 3,
+      "train_brier": 0.0963172041025769
+    },
+    {
+      "max_dark": 10,
+      "min_missing": 1,
+      "train_brier": 0.09677337944849333
+    },
+    {
+      "max_dark": 10,
+      "min_missing": 2,
+      "train_brier": 0.0966025411823741
+    },
+    {
+      "max_dark": 10,
+      "min_missing": 3,
+      "train_brier": 0.0963095975121393
+    },
+    {
+      "max_dark": 16,
+      "min_missing": 1,
+      "train_brier": 0.09698308850168086
+    },
+    {
+      "max_dark": 16,
+      "min_missing": 2,
+      "train_brier": 0.09665044006684685
+    },
+    {
+      "max_dark": 16,
+      "min_missing": 3,
+      "train_brier": 0.09630779811321998
+    },
+    {
+      "max_dark": 30,
+      "min_missing": 1,
+      "train_brier": 0.09706471173402245
+    },
+    {
+      "max_dark": 30,
+      "min_missing": 2,
+      "train_brier": 0.09663932600714367
+    },
+    {
+      "max_dark": 30,
+      "min_missing": 3,
+      "train_brier": 0.09630890899792777
+    }
+  ]
+}

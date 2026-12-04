@@ -1,0 +1,8 @@
+1/80 pair=0 red=baseline plies=86 winner=candidate RED_LOSES
+2/80 pair=0 red=candidate plies=103 winner=candidate BLACK_LOSES
+3/80 pair=1 red=candidate plies=31 winner=candidate BLACK_LOSES
+4/80 pair=1 red=baseline plies=89 winner=baseline BLACK_LOSES
+5/80 pair=2 red=candidate plies=41 winner=candidate BLACK_LOSES
+6/80 pair=2 red=baseline plies=91 winner=baseline BLACK_LOSES
+7/80 pair=3 red=baseline plies=70 winner=candidate RED_LOSES
+8/80 pair=3 red=candidate plies=63 winner=candidate BLACK_LOSES

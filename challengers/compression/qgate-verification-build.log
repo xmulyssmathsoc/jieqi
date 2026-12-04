@@ -1,0 +1,27 @@
+patching file nnue.h
+patching file nnue_small.cpp
+patching file search.cpp
+patching file uci.cpp
+patching file isa/tiers.sh
+patching file hnnue.cpp
+patching file hnnue.h
+patching file search.cpp
+Hunk #2 succeeded at 1298 (offset 1 line).
+patching file nnue_small.cpp
+patching file search.cpp
+Hunk #1 succeeded at 164 (offset 1 line).
+Hunk #2 succeeded at 757 (offset 1 line).
+Hunk #3 succeeded at 915 (offset 1 line).
+Hunk #4 succeeded at 1630 (offset 3 lines).
+patching file uci.cpp
+patching file search.cpp
+Hunk #1 succeeded at 164 (offset 1 line).
+Hunk #2 succeeded at 704 (offset 1 line).
+Hunk #3 succeeded at 781 (offset 1 line).
+Hunk #4 succeeded at 794 (offset 1 line).
+Hunk #5 succeeded at 1657 (offset 3 lines).
+patching file search.cpp
+Hunk #1 succeeded at 164 (offset 1 line).
+Hunk #2 succeeded at 1096 (offset 1 line).
+Hunk #3 succeeded at 1671 (offset 3 lines).
+-rwx------ 1 agent agent 3289320 Dec  4 04:35 /tmp/jieqi-qgate-verify/bin/abjchess-x86-64-avx512icl

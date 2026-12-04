@@ -12,3 +12,10 @@ if s.count(anchor) != 1:
 s = s.replace(anchor, f'    if (m.dark > {int(params["max_dark"])} || '
               f'm.unknownDeaths[0] + m.unknownDeaths[1] < {int(params["min_missing"])}) break;\n' + anchor)
 src.write_text(s)
+
+search = src.with_name("search.cpp")
+s = search.read_text()
+old = "const bool skipRep = P_ChanceMixSkip &&"
+if s.count(old) != 1:
+    raise RuntimeError("Unexpected chance probe implementation")
+search.write_text(s.replace(old, "const bool skipRep = !(mixCall && ply == 0 && depth >= 2 && n > 1) && P_ChanceMixSkip &&"))

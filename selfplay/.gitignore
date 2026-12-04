@@ -1,0 +1,2 @@
+# Only completed and checksummed shard directories are persistent dataset records.
+round*/tmp*/

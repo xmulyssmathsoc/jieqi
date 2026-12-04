@@ -1,0 +1,1 @@
+{"selected": {"max_dark": 0, "min_missing": 3, "train_brier": 0.09592068506279332, "validation_brier": 0.07610286191920354}, "counts": {"validation": 1128, "train": 3078}, "distinct_histories": 4197, "validation_official": 0.0761346801802023, "validation_always_posterior": 0.0765253347473438}

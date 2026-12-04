@@ -1,0 +1,3 @@
+lto-wrapper: warning: using serial compilation of 3 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Incremental vs full evaluation matched in both perspectives at 4510 positions, 3399 with missing identities.

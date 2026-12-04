@@ -1,0 +1,12 @@
+1/100 pair=0 red=baseline plies=84 winner=candidate RED_LOSES
+2/100 pair=0 red=candidate plies=72 winner=baseline RED_LOSES
+3/100 pair=1 red=baseline plies=139 winner=baseline BLACK_LOSES
+4/100 pair=1 red=candidate plies=136 winner=baseline RED_LOSES
+5/100 pair=2 red=baseline plies=130 winner=candidate RED_LOSES
+6/100 pair=2 red=candidate plies=57 winner=candidate BLACK_LOSES
+7/100 pair=3 red=baseline plies=129 winner=baseline BLACK_LOSES
+8/100 pair=3 red=candidate plies=93 winner=candidate BLACK_LOSES
+9/100 pair=4 red=baseline plies=119 winner=baseline BLACK_LOSES
+10/100 pair=4 red=candidate plies=72 winner=baseline RED_LOSES
+11/100 pair=5 red=baseline plies=111 winner=baseline BLACK_LOSES
+12/100 pair=5 red=candidate plies=115 winner=candidate BLACK_LOSES

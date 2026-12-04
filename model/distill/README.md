@@ -13,6 +13,7 @@
 | 模型配置文件 | 完整网络 SHA-256 | 验证集对原始静态分值的平均绝对差 |
 |---|---|---:|
 | student-384-full.json | 4aa17cf16c3cf0c1a627c760697fd96b5f2df81654b1aee6bbb647138c40fb30 | 77.29 cp |
+| student-384-projected.json | 39407e005265fef5ba471171e7fe87af1dc24c95f45a65ebfb0dc4885f0e9015 | 128.13 cp |
 | student-384-independent.json | 3d0fc45f9015a6b6f3dab0d9bac6c90a9883f646565e0547bdf8b91d6822bc6d | 178.02 cp |
 | student-512-search.json | 756b356f8fe0264129485cedb002f22700618197617abc050746a2ea7598e468 | 55.68 cp |
 | student-768-search.json | dc849e7d2aaa5c46d3a9d27f9a7034cc6497b01c169977eccb67050bc76ce15b | 56.05 cp |
@@ -21,12 +22,12 @@
 
 ## 还原网络
 
-从仓库根目录运行，使用 Python 3 和 NumPy。以下命令以 512 通道模型为例，其他版本替换 JSON 文件名即可。
+从仓库根目录运行，使用 Python 3、NumPy 和 SciPy。以下命令以 512 通道模型为例，其他版本替换 JSON 文件名即可。
 
 ```sh
 python3 opponent/prepare.py
 mkdir -p .cache/distilled
-python3 challengers/compression/student.py \
+python3 model/distill/restore.py \
   .cache/AB-JChess-20261127/abjchess-20261127.nnue \
   model/distill/student-512-search.json .cache/distilled/student-512-search.nnue
 ```
@@ -52,3 +53,23 @@ python3 model/distill/fit.py --data "$work/full.npz" --net "$base" --profile "$w
 ```
 
 384 通道静态版本分别选 `--width 384 --threats` 和 `--width 384 --independent`，拟合时省略 `--labels`。768 通道使用已存的 `selected-768.json` 与 `--label-mix 0.45`。特征提取器对应 Maskfish 源码提交 `7b5fc71b8faa4a719245b220faf91e39060a8f44`。[Maskfish 源码](https://github.com/nguyenhungitc/maskfish/tree/7b5fc71b8faa4a719245b220faf91e39060a8f44)
+
+
+## 可增量更新的威胁特征
+
+`student-384-projected` 在常规棋子位置编码中吸收原网络的部分威胁信息。训练时对同一观察者局面分别运行带威胁表和省略威胁表的完整原网络，计算 128 个受影响累加器通道的差值，再用盘上各子的增量贡献拟合这些差值。约 460 KiB的压缩参数保存在 [ft-correction.npz](ft-correction.npz)。推理只需要更新棋子位置和可见暗子池。还原后的网络为 7,332,584 字节，原生引擎独立加载还原文件后，全部 21,055 个留出局面的平均绝对误差为 128.128 cp。[原生验证](native-validation.json)
+
+在开发集上，以官方网络作为主网络，将该网络用于揭子分支并对六层内的深搜索结果施加 75% 的校准。相同步时每步 50 毫秒，12 组换色发牌获得 13 胜、1 和、10 负，胜率 54.17%。同批中保留完整威胁表的 384 通道版本为 15 胜、2 和、7 负，在另外 32 对开发发牌上为 27 胜、1 和、36 负。512 与 768 通道搜索修正版本分别作为主网络进行了 24 局开发赛，各取得 8 胜及 10 胜。[投影版棋谱](../diagnostics/projected-anchor-50/) · [带威胁表版棋谱](../../experiments/dev-distilled-guard-50/) · [512 通道](../diagnostics/search-student-512-50/) · [768 通道](../diagnostics/search-student-768-50/)
+
+基于上述 `work` 工作目录重训投影网络如下。
+
+```sh
+python3 model/distill/project_threats.py --extractor "$work/extractor" --data "$work" \
+  --base "$base" --delta "$work/ft-correction.npz"
+python3 model/distill/select_projected.py "$work" "$work/selected-384.json" --width 384
+python3 model/distill/fit.py --data "$work/full.npz" --net "$base" \
+  --profile "$work/selected-384.json" --activation "$work/corrected.npy" \
+  --ft-delta "$work/ft-correction.npz" --out "$work/student.json" --net-out "$work/student.nnue"
+python3 model/distill/validate_native.py --extractor "$work/extractor" --data "$work" \
+  --profile "$work/student.json" --net "$work/student.nnue" --out "$work/native-validation.json"
+```

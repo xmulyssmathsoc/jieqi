@@ -19,3 +19,23 @@
 19/40 pair=9 red=baseline plies=89 winner=baseline BLACK_LOSES
 20/40 pair=9 red=candidate plies=72 winner=baseline RED_LOSES
 21/40 pair=10 red=baseline plies=86 winner=candidate RED_LOSES
+22/40 pair=10 red=candidate plies=85 winner=candidate BLACK_LOSES
+23/40 pair=11 red=baseline plies=127 winner=baseline BLACK_LOSES
+24/40 pair=11 red=candidate plies=71 winner=candidate BLACK_LOSES
+25/40 pair=12 red=baseline plies=73 winner=baseline BLACK_LOSES
+26/40 pair=12 red=candidate plies=89 winner=candidate BLACK_LOSES
+27/40 pair=13 red=baseline plies=52 winner=candidate RED_LOSES
+28/40 pair=13 red=candidate plies=81 winner=candidate BLACK_LOSES
+29/40 pair=14 red=baseline plies=132 winner=candidate RED_LOSES
+30/40 pair=14 red=candidate plies=148 winner=baseline RED_LOSES
+31/40 pair=15 red=baseline plies=39 winner=baseline BLACK_LOSES
+32/40 pair=15 red=candidate plies=56 winner=baseline RED_LOSES
+33/40 pair=16 red=baseline plies=114 winner=candidate RED_LOSES
+34/40 pair=16 red=candidate plies=88 winner=baseline RED_LOSES
+35/40 pair=17 red=baseline plies=48 winner=candidate RED_LOSES
+36/40 pair=17 red=candidate plies=80 winner=baseline RED_LOSES
+37/40 pair=18 red=baseline plies=98 winner=candidate RED_LOSES
+38/40 pair=18 red=candidate plies=88 winner=baseline RED_LOSES
+39/40 pair=19 red=baseline plies=113 winner=baseline BLACK_LOSES
+40/40 pair=19 red=candidate plies=24 winner=baseline RED_LOSES
+{"wins": 20, "draws": 1, "losses": 19, "technical": 0, "scheduled": 40, "win_rate": 0.5}

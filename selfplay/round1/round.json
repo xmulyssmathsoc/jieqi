@@ -1,0 +1,13 @@
+{
+  "campaign": "jieqi-round1-20261204",
+  "seed": 563290116,
+  "shards": 16,
+  "games_per_shard": 32,
+  "nodes": 8192,
+  "pairs": 32,
+  "movetime": 50,
+  "parent": "3ebe1fddf2d5ed7368a0fcde7b7476ccc8a542b54bfe41a0eac4b36dfbe8199c",
+  "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+  "baseline_net": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+  "extractor": "8658b65f07f2a644af8eb5c37fe83f37fe817da79e4cf1bbafda85e2df6086e4"
+}

@@ -1,0 +1,5 @@
+AB JChess by Huorongrong,Laoxu(Kouza)
+AB JChess is free of charge. Resale is prohibited.
+info string selfplay: loaded /tmp/jieqi-residual-v1.nnue
+info string selfplay games 32 red 17 black 14 draw 1 records 2746 (90 rec/s) 30s
+info string selfplay done 32 games, 2746 records -> $STAGE/observations.bin

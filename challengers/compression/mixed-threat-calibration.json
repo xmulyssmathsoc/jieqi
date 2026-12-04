@@ -1,0 +1,36 @@
+{
+  "label_file_sha256": "9bbf892b7bc2e36e32b6650216e25de27e0d40b68b91ddb36c9d1262788559d4",
+  "train_count": 6616,
+  "validation_count": 1384,
+  "teacher_sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+  "projection_sha256": "974d19be166dbdd680efc7df3e4afaaebf1b2f6ab54b5911e02d3a57fa3f81f1",
+  "units": "squared error in expected score, logistic scale 430",
+  "alpha": -0.25,
+  "grid": [
+    {
+      "alpha": -0.5,
+      "training_mse": 0.006067898487960488,
+      "validation_mse": 0.005388460824922714
+    },
+    {
+      "alpha": -0.25,
+      "training_mse": 0.0060010345868800885,
+      "validation_mse": 0.00519763782166577
+    },
+    {
+      "alpha": 0,
+      "training_mse": 0.006040109249211562,
+      "validation_mse": 0.005060248580058486
+    },
+    {
+      "alpha": 0.25,
+      "training_mse": 0.006227871989350003,
+      "validation_mse": 0.0050593135332493485
+    },
+    {
+      "alpha": 0.5,
+      "training_mse": 0.006551882910737523,
+      "validation_mse": 0.005251220620489638
+    }
+  ]
+}

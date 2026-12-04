@@ -91,3 +91,11 @@
 91/100 pair=45 red=baseline plies=70 winner=candidate RED_LOSES
 92/100 pair=45 red=candidate plies=88 winner=baseline RED_LOSES
 93/100 pair=46 red=baseline plies=119 winner=baseline BLACK_LOSES
+94/100 pair=46 red=candidate plies=104 winner=baseline RED_LOSES
+95/100 pair=47 red=baseline plies=71 winner=baseline BLACK_LOSES
+96/100 pair=47 red=candidate plies=80 winner=baseline RED_LOSES
+97/100 pair=48 red=baseline plies=39 winner=baseline BLACK_LOSES
+98/100 pair=48 red=candidate plies=87 winner=candidate BLACK_LOSES
+99/100 pair=49 red=baseline plies=84 winner=candidate RED_LOSES
+100/100 pair=49 red=candidate plies=90 winner=None DRAW
+{"wins": 48, "draws": 7, "losses": 45, "technical": 0, "scheduled": 100, "win_rate": 0.48}

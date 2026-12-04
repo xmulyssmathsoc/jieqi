@@ -73,3 +73,9 @@
 73/80 pair=36 red=baseline plies=256 winner=candidate RED_LOSES
 74/80 pair=36 red=candidate plies=62 winner=baseline RED_LOSES
 75/80 pair=37 red=baseline plies=72 winner=candidate RED_LOSES
+76/80 pair=37 red=candidate plies=40 winner=baseline RED_LOSES
+77/80 pair=38 red=baseline plies=120 winner=candidate RED_LOSES
+78/80 pair=38 red=candidate plies=51 winner=None DRAW
+79/80 pair=39 red=baseline plies=103 winner=baseline BLACK_LOSES
+80/80 pair=39 red=candidate plies=34 winner=baseline RED_LOSES
+{"wins": 38, "draws": 4, "losses": 38, "technical": 0, "scheduled": 80, "win_rate": 0.475}

@@ -1,0 +1,1567 @@
+{"history":"","bestmove":"a3a4"}
+{"history":"a3a4A","bestmove":"i6i5"}
+{"history":"a3a4A a6a5a c3c4P i6i5p","bestmove":"f0e1"}
+{"history":"a3a4A a6a5a i3i4P","bestmove":"c6c5"}
+{"history":"a3a4A a6a5b c3c4P i6i5p","bestmove":"d0e1"}
+{"history":"a3a4A a6a5c c3c4P i6i5p","bestmove":"b0a2"}
+{"history":"a3a4A a6a5n c3c4P i6i5p","bestmove":"b2b5"}
+{"history":"a3a4A a6a5n i3i4A","bestmove":"g6g5"}
+{"history":"a3a4A a6a5n i3i4P","bestmove":"c6c5"}
+{"history":"a3a4A a6a5n i3i4P c6c5a","bestmove":"b0c2"}
+{"history":"a3a4A a6a5n i3i4P c6c5b","bestmove":"e3e4"}
+{"history":"a3a4A a6a5n i3i4P c6c5c","bestmove":"d0e1"}
+{"history":"a3a4A a6a5n i3i4P c6c5p","bestmove":"g3g4"}
+{"history":"a3a4A a6a5n i3i4P c6c5r","bestmove":"b0c2"}
+{"history":"a3a4A a6a5n i3i4R","bestmove":"h9g7"}
+{"history":"a3a4A a6a5p c3c4B i6i5p","bestmove":"c4e6"}
+{"history":"a3a4A a6a5p c3c4P i6i5p","bestmove":"g3g4"}
+{"history":"a3a4A a6a5p c3c4P i6i5p f0e1P","bestmove":"d9e8"}
+{"history":"a3a4A a6a5p c3c4R i6i5p","bestmove":"b2b9"}
+{"history":"a3a4A a6a5p f0e1P i6i5p c3c4P","bestmove":"d9e8"}
+{"history":"a3a4A a6a5p g3g4P i6i5b","bestmove":"c3c4"}
+{"history":"a3a4A a6a5p h0g2P i6i5r","bestmove":"i3i4"}
+{"history":"a3a4A a6a5p i3i4B g6g5p","bestmove":"c3c4"}
+{"history":"a3a4A a6a5r c3c4P i6i5p","bestmove":"b0c2"}
+{"history":"a3a4A a6a5r i3i4R","bestmove":"b7b0"}
+{"history":"a3a4A c6c5a c3c4N i6i5p","bestmove":"g3g4"}
+{"history":"a3a4A c6c5a i3i4P a6a5n","bestmove":"b0c2"}
+{"history":"a3a4A c6c5b c3c4N i6i5p","bestmove":"g3g4"}
+{"history":"a3a4A c6c5b i3i4P a6a5n","bestmove":"e3e4"}
+{"history":"a3a4A c6c5c c3c4N i6i5p","bestmove":"c0e2"}
+{"history":"a3a4A c6c5c i3i4P a6a5n","bestmove":"d0e1"}
+{"history":"a3a4A c6c5n c3c4N i6i5p","bestmove":"g3g4"}
+{"history":"a3a4A c6c5p c3c4N i6i5p","bestmove":"c4d2"}
+{"history":"a3a4A c6c5p g3g4P i6i5b","bestmove":"e3e4"}
+{"history":"a3a4A c6c5p i3i4B g6g5n","bestmove":"g3g4"}
+{"history":"a3a4A c6c5p i3i4B g6g5p","bestmove":"e3e4"}
+{"history":"a3a4A c6c5p i3i4N i6i5n","bestmove":"b0c2"}
+{"history":"a3a4A c6c5p i3i4P a6a5n","bestmove":"g3g4"}
+{"history":"a3a4A c6c5p i3i4P i6i5a","bestmove":"g3g4"}
+{"history":"a3a4A c6c5r c3c4N i6i5p","bestmove":"a4b3"}
+{"history":"a3a4A c6c5r i3i4P a6a5n","bestmove":"b0c2"}
+{"history":"a3a4A c9e7a c3c4C i6i5p","bestmove":"g3g4"}
+{"history":"a3a4A c9e7b c3c4C i6i5p","bestmove":"e3e4"}
+{"history":"a3a4A c9e7c c3c4C i6i5p","bestmove":"f0e1"}
+{"history":"a3a4A c9e7n c3c4C i6i5p","bestmove":"b0c2"}
+{"history":"a3a4A c9e7p c3c4C i6i5p","bestmove":"g3g4"}
+{"history":"a3a4A c9e7r c3c4C i6i5p","bestmove":"c4e4"}
+{"history":"a3a4A e6e5p c3c4B i6i5p","bestmove":"c4a6"}
+{"history":"a3a4A e6e5p g3g4B i6i5b","bestmove":"c3c4"}
+{"history":"a3a4A g6g5a i3i4B","bestmove":"a6a5"}
+{"history":"a3a4A g6g5n i3i4B","bestmove":"c6c5"}
+{"history":"a3a4A g6g5n i3i4B c6c5p","bestmove":"g3g4"}
+{"history":"a3a4A g6g5p i3i4B","bestmove":"a6a5"}
+{"history":"a3a4A g6g5p i3i4B a6a5p","bestmove":"c3c4"}
+{"history":"a3a4A g6g5p i3i4B c6c5p","bestmove":"e3e4"}
+{"history":"a3a4A g6g5p i3i4B i6i5a","bestmove":"c3c4"}
+{"history":"a3a4A g6g5p i3i4B i6i5n","bestmove":"c3c4"}
+{"history":"a3a4A g6g5p i3i4P i6i5a","bestmove":"c3c4"}
+{"history":"a3a4A g6g5p i3i4P i6i5n","bestmove":"c3c4"}
+{"history":"a3a4A g9i7p i3i4C i6i5n","bestmove":"i4e4"}
+{"history":"a3a4A h9g7p i3i4R i6i5a","bestmove":"c3c4"}
+{"history":"a3a4A h9i7a i3i4C","bestmove":"c6c5"}
+{"history":"a3a4A h9i7b i3i4C","bestmove":"a6a5"}
+{"history":"a3a4A h9i7c i3i4C","bestmove":"i7i4"}
+{"history":"a3a4A h9i7n i3i4C","bestmove":"c6c5"}
+{"history":"a3a4A h9i7p i3i4C","bestmove":"c6c5"}
+{"history":"a3a4A i6i5a","bestmove":"i3i4"}
+{"history":"a3a4A i6i5a c3c4B","bestmove":"e6e5"}
+{"history":"a3a4A i6i5a c3c4C","bestmove":"c9e7"}
+{"history":"a3a4A i6i5a c3c4N","bestmove":"c6c5"}
+{"history":"a3a4A i6i5a c3c4P","bestmove":"a6a5"}
+{"history":"a3a4A i6i5a c3c4R","bestmove":"e6e5"}
+{"history":"a3a4A i6i5a g3g4B","bestmove":"e6e5"}
+{"history":"a3a4A i6i5a g3g4C","bestmove":"g9e7"}
+{"history":"a3a4A i6i5a g3g4N","bestmove":"g6g5"}
+{"history":"a3a4A i6i5a g3g4P","bestmove":"a6a5"}
+{"history":"a3a4A i6i5a g3g4R","bestmove":"h9g7"}
+{"history":"a3a4A i6i5a i3i4B g6g5p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5a i3i4C i5h4","bestmove":"h2h7"}
+{"history":"a3a4A i6i5a i3i4N","bestmove":"c6c5"}
+{"history":"a3a4A i6i5a i3i4P c6c5p","bestmove":"g3g4"}
+{"history":"a3a4A i6i5a i3i4P g6g5p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5a i3i4R h9g7p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5b","bestmove":"g3g4"}
+{"history":"a3a4A i6i5b g3g4A","bestmove":"g6g5"}
+{"history":"a3a4A i6i5b g3g4B","bestmove":"e6e5"}
+{"history":"a3a4A i6i5b g3g4B e6e5p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5b g3g4C","bestmove":"g9e7"}
+{"history":"a3a4A i6i5b g3g4C i5g7","bestmove":"c3c4"}
+{"history":"a3a4A i6i5b g3g4N","bestmove":"g6g5"}
+{"history":"a3a4A i6i5b g3g4P","bestmove":"a6a5"}
+{"history":"a3a4A i6i5b g3g4P a6a5c a4b5","bestmove":"b7b2"}
+{"history":"a3a4A i6i5b g3g4P a6a5p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5b g3g4P c6c5p","bestmove":"e3e4"}
+{"history":"a3a4A i6i5b g3g4R","bestmove":"h9g7"}
+{"history":"a3a4A i6i5c","bestmove":"h0i2"}
+{"history":"a3a4A i6i5c g0i2B","bestmove":"i5a5"}
+{"history":"a3a4A i6i5c g0i2C","bestmove":"i5i2"}
+{"history":"a3a4A i6i5c g0i2N","bestmove":"i5a5"}
+{"history":"a3a4A i6i5c g0i2P","bestmove":"i5a5"}
+{"history":"a3a4A i6i5c g0i2R","bestmove":"h9g7"}
+{"history":"a3a4A i6i5c h0i2A i5a5","bestmove":"c0a2"}
+{"history":"a3a4A i6i5c h0i2B","bestmove":"i5a5"}
+{"history":"a3a4A i6i5c h0i2B i5a5","bestmove":"b0a2"}
+{"history":"a3a4A i6i5c h0i2C","bestmove":"i5i2"}
+{"history":"a3a4A i6i5c h0i2C i5i2","bestmove":"g0i2"}
+{"history":"a3a4A i6i5c h0i2N","bestmove":"i5a5"}
+{"history":"a3a4A i6i5c h0i2N i5a5","bestmove":"c0a2"}
+{"history":"a3a4A i6i5c h0i2P","bestmove":"i5a5"}
+{"history":"a3a4A i6i5c h0i2P i5a5","bestmove":"c0a2"}
+{"history":"a3a4A i6i5c h0i2P i5a5 b0a2P","bestmove":"c6c5"}
+{"history":"a3a4A i6i5c h0i2P i5a5 c0a2R a5a2","bestmove":"b0a2"}
+{"history":"a3a4A i6i5c h0i2R","bestmove":"i5i2"}
+{"history":"a3a4A i6i5n","bestmove":"i3i4"}
+{"history":"a3a4A i6i5n i3i4A","bestmove":"c6c5"}
+{"history":"a3a4A i6i5n i3i4B","bestmove":"g6g5"}
+{"history":"a3a4A i6i5n i3i4B g6g5p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5n i3i4C","bestmove":"g9i7"}
+{"history":"a3a4A i6i5n i3i4C g9i7p","bestmove":"i4e4"}
+{"history":"a3a4A i6i5n i3i4N","bestmove":"c6c5"}
+{"history":"a3a4A i6i5n i3i4N c6c5p","bestmove":"b0c2"}
+{"history":"a3a4A i6i5n i3i4P","bestmove":"g6g5"}
+{"history":"a3a4A i6i5n i3i4P g6g5p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5n i3i4R","bestmove":"h7h0"}
+{"history":"a3a4A i6i5p","bestmove":"c3c4"}
+{"history":"a3a4A i6i5p c3c4A","bestmove":"a6a5"}
+{"history":"a3a4A i6i5p c3c4B","bestmove":"e6e5"}
+{"history":"a3a4A i6i5p c3c4B a6a5p","bestmove":"c4e6"}
+{"history":"a3a4A i6i5p c3c4B e6e5p","bestmove":"c4a6"}
+{"history":"a3a4A i6i5p c3c4C","bestmove":"d9e8"}
+{"history":"a3a4A i6i5p c3c4C c9e7a","bestmove":"g3g4"}
+{"history":"a3a4A i6i5p c3c4C c9e7b","bestmove":"e3e4"}
+{"history":"a3a4A i6i5p c3c4C c9e7c","bestmove":"f0e1"}
+{"history":"a3a4A i6i5p c3c4C c9e7n","bestmove":"b0c2"}
+{"history":"a3a4A i6i5p c3c4C c9e7p","bestmove":"g3g4"}
+{"history":"a3a4A i6i5p c3c4C c9e7r","bestmove":"c4e4"}
+{"history":"a3a4A i6i5p c3c4N","bestmove":"c6c5"}
+{"history":"a3a4A i6i5p c3c4N c6c5a","bestmove":"g3g4"}
+{"history":"a3a4A i6i5p c3c4N c6c5b","bestmove":"g3g4"}
+{"history":"a3a4A i6i5p c3c4N c6c5c","bestmove":"c0e2"}
+{"history":"a3a4A i6i5p c3c4N c6c5n","bestmove":"g3g4"}
+{"history":"a3a4A i6i5p c3c4N c6c5p","bestmove":"c4d2"}
+{"history":"a3a4A i6i5p c3c4N c6c5p c4d2","bestmove":"h9g7"}
+{"history":"a3a4A i6i5p c3c4N c6c5r","bestmove":"a4b3"}
+{"history":"a3a4A i6i5p c3c4P","bestmove":"a6a5"}
+{"history":"a3a4A i6i5p c3c4P a6a5a","bestmove":"f0e1"}
+{"history":"a3a4A i6i5p c3c4P a6a5b","bestmove":"d0e1"}
+{"history":"a3a4A i6i5p c3c4P a6a5c","bestmove":"b0a2"}
+{"history":"a3a4A i6i5p c3c4P a6a5n","bestmove":"b2b5"}
+{"history":"a3a4A i6i5p c3c4P a6a5p","bestmove":"g3g4"}
+{"history":"a3a4A i6i5p c3c4P a6a5p f0e1P","bestmove":"d9e8"}
+{"history":"a3a4A i6i5p c3c4P a6a5r","bestmove":"b0c2"}
+{"history":"a3a4A i6i5p c3c4R","bestmove":"e6e5"}
+{"history":"a3a4A i6i5p c3c4R a6a5p","bestmove":"b2b9"}
+{"history":"a3a4A i6i5p f0e1P a6a5p c3c4P","bestmove":"d9e8"}
+{"history":"a3a4A i6i5p g3g4B","bestmove":"e6e5"}
+{"history":"a3a4A i6i5p g3g4C","bestmove":"f9e8"}
+{"history":"a3a4A i6i5p g3g4N","bestmove":"a6a5"}
+{"history":"a3a4A i6i5p g3g4P","bestmove":"a6a5"}
+{"history":"a3a4A i6i5p g3g4R","bestmove":"e6e5"}
+{"history":"a3a4A i6i5p i3i4N","bestmove":"a6a5"}
+{"history":"a3a4A i6i5r","bestmove":"h0g2"}
+{"history":"a3a4A i6i5r h0g2A","bestmove":"b7b0"}
+{"history":"a3a4A i6i5r h0g2B","bestmove":"a6a5"}
+{"history":"a3a4A i6i5r h0g2B i5g5","bestmove":"e3e4"}
+{"history":"a3a4A i6i5r h0g2C","bestmove":"c6c5"}
+{"history":"a3a4A i6i5r h0g2N","bestmove":"i5g5"}
+{"history":"a3a4A i6i5r h0g2N i5g5","bestmove":"c0e2"}
+{"history":"a3a4A i6i5r h0g2P","bestmove":"c6c5"}
+{"history":"a3a4A i6i5r h0g2P a6a5p","bestmove":"i3i4"}
+{"history":"a3a4A i6i5r h0g2P i5c5","bestmove":"b0c2"}
+{"history":"a3a4A i6i5r h0g2R","bestmove":"h9g7"}
+{"history":"a3a4A i6i5r i3i4P","bestmove":"i5f5"}
+{"history":"a3a4B","bestmove":"c6c5"}
+{"history":"a3a4B a6a5a i3i4A c6c5p","bestmove":"g3g4"}
+{"history":"a3a4B a6a5a i3i4P","bestmove":"c6c5"}
+{"history":"a3a4B a6a5a i3i4P c6c5p","bestmove":"f0e1"}
+{"history":"a3a4B a6a5b i3i4P c6c5p","bestmove":"e3e4"}
+{"history":"a3a4B a6a5c i3i4P c6c5p","bestmove":"a4c6"}
+{"history":"a3a4B a6a5n i3i4A","bestmove":"c6c5"}
+{"history":"a3a4B a6a5n i3i4A c6c5p","bestmove":"g3g4"}
+{"history":"a3a4B a6a5n i3i4P","bestmove":"c6c5"}
+{"history":"a3a4B a6a5n i3i4P c6c5a","bestmove":"e3e4"}
+{"history":"a3a4B a6a5n i3i4P c6c5b","bestmove":"e3e4"}
+{"history":"a3a4B a6a5n i3i4P c6c5c","bestmove":"d0e1"}
+{"history":"a3a4B a6a5n i3i4P c6c5r","bestmove":"b0c2"}
+{"history":"a3a4B a6a5n i3i4R","bestmove":"c6c5"}
+{"history":"a3a4B a6a5p g3g4P c6c5p i3i4P","bestmove":"e6e5"}
+{"history":"a3a4B a6a5p i3i4P c6c5a","bestmove":"c3c4"}
+{"history":"a3a4B a6a5p i3i4P c6c5p","bestmove":"f0e1"}
+{"history":"a3a4B a6a5p i3i4P c6c5p g3g4P","bestmove":"e6e5"}
+{"history":"a3a4B a6a5r i3i4P c6c5p","bestmove":"b0c2"}
+{"history":"a3a4B a6a5r i3i4R","bestmove":"h9g7"}
+{"history":"a3a4B c6c5a","bestmove":"i3i4"}
+{"history":"a3a4B c6c5a i3i4A","bestmove":"i6i5"}
+{"history":"a3a4B c6c5a i3i4B","bestmove":"g6g5"}
+{"history":"a3a4B c6c5a i3i4C","bestmove":"g9i7"}
+{"history":"a3a4B c6c5a i3i4C h9i7p","bestmove":"a4c6"}
+{"history":"a3a4B c6c5a i3i4N","bestmove":"i6i5"}
+{"history":"a3a4B c6c5a i3i4N i6i5p","bestmove":"g3g4"}
+{"history":"a3a4B c6c5a i3i4P","bestmove":"e6e5"}
+{"history":"a3a4B c6c5a i3i4P a6a5n","bestmove":"e3e4"}
+{"history":"a3a4B c6c5a i3i4P a6a5p","bestmove":"c3c4"}
+{"history":"a3a4B c6c5a i3i4P g6g5p","bestmove":"e3e4"}
+{"history":"a3a4B c6c5a i3i4R","bestmove":"h9g7"}
+{"history":"a3a4B c6c5b","bestmove":"e3e4"}
+{"history":"a3a4B c6c5b e3e4A","bestmove":"i6i5"}
+{"history":"a3a4B c6c5b e3e4A i6i5p","bestmove":"g3g4"}
+{"history":"a3a4B c6c5b e3e4B","bestmove":"i6i5"}
+{"history":"a3a4B c6c5b e3e4C","bestmove":"g9e7"}
+{"history":"a3a4B c6c5b e3e4N","bestmove":"i6i5"}
+{"history":"a3a4B c6c5b e3e4N i6i5p","bestmove":"f0e1"}
+{"history":"a3a4B c6c5b e3e4P","bestmove":"i6i5"}
+{"history":"a3a4B c6c5b e3e4P i6i5a","bestmove":"g3g4"}
+{"history":"a3a4B c6c5b e3e4P i6i5c","bestmove":"g0i2"}
+{"history":"a3a4B c6c5b e3e4P i6i5n","bestmove":"i3i4"}
+{"history":"a3a4B c6c5b e3e4P i6i5p","bestmove":"g3g4"}
+{"history":"a3a4B c6c5b e3e4P i6i5r","bestmove":"h0g2"}
+{"history":"a3a4B c6c5b e3e4R","bestmove":"g6g5"}
+{"history":"a3a4B c6c5b e3e4R g9e7p","bestmove":"i3i4"}
+{"history":"a3a4B c6c5b i3i4P a6a5n","bestmove":"e3e4"}
+{"history":"a3a4B c6c5c","bestmove":"d0e1"}
+{"history":"a3a4B c6c5c a4c2","bestmove":"i6i5"}
+{"history":"a3a4B c6c5c c0e2A","bestmove":"i6i5"}
+{"history":"a3a4B c6c5c c0e2C","bestmove":"f9e8"}
+{"history":"a3a4B c6c5c c0e2N","bestmove":"i6i5"}
+{"history":"a3a4B c6c5c c0e2P","bestmove":"i6i5"}
+{"history":"a3a4B c6c5c c0e2R","bestmove":"c5e5"}
+{"history":"a3a4B c6c5c d0e1P","bestmove":"i6i5"}
+{"history":"a3a4B c6c5c d0e1P g6g5p","bestmove":"i3i4"}
+{"history":"a3a4B c6c5c d0e1P i6i5p","bestmove":"c0e2"}
+{"history":"a3a4B c6c5c i3i4P a6a5n","bestmove":"d0e1"}
+{"history":"a3a4B c6c5n","bestmove":"i3i4"}
+{"history":"a3a4B c6c5n c3c4A","bestmove":"i6i5"}
+{"history":"a3a4B c6c5n c3c4C","bestmove":"c9e7"}
+{"history":"a3a4B c6c5n c3c4N","bestmove":"i6i5"}
+{"history":"a3a4B c6c5n c3c4P","bestmove":"c5a4"}
+{"history":"a3a4B c6c5n c3c4P c5a4 a0a4P","bestmove":"b7b0"}
+{"history":"a3a4B c6c5n c3c4R","bestmove":"c5d7"}
+{"history":"a3a4B c6c5n i3i4A","bestmove":"g6g5"}
+{"history":"a3a4B c6c5n i3i4A g6g5p","bestmove":"c3c4"}
+{"history":"a3a4B c6c5n i3i4C","bestmove":"g9i7"}
+{"history":"a3a4B c6c5n i3i4N","bestmove":"i6i5"}
+{"history":"a3a4B c6c5n i3i4N i6i5p","bestmove":"c3c4"}
+{"history":"a3a4B c6c5n i3i4P","bestmove":"g6g5"}
+{"history":"a3a4B c6c5n i3i4P g6g5a","bestmove":"c3c4"}
+{"history":"a3a4B c6c5n i3i4P g6g5b","bestmove":"c3c4"}
+{"history":"a3a4B c6c5n i3i4P g6g5c","bestmove":"g0i2"}
+{"history":"a3a4B c6c5n i3i4P g6g5p","bestmove":"c3c4"}
+{"history":"a3a4B c6c5n i3i4P g6g5r","bestmove":"c3c4"}
+{"history":"a3a4B c6c5n i3i4R","bestmove":"h9g7"}
+{"history":"a3a4B c6c5p","bestmove":"i3i4"}
+{"history":"a3a4B c6c5p g3g4P a6a5p i3i4P","bestmove":"e6e5"}
+{"history":"a3a4B c6c5p i3i4A","bestmove":"i6i5"}
+{"history":"a3a4B c6c5p i3i4A a6a5a","bestmove":"g3g4"}
+{"history":"a3a4B c6c5p i3i4A a6a5n","bestmove":"g3g4"}
+{"history":"a3a4B c6c5p i3i4A g6g5p","bestmove":"e3e4"}
+{"history":"a3a4B c6c5p i3i4A i6i5p","bestmove":"g3g4"}
+{"history":"a3a4B c6c5p i3i4B","bestmove":"g6g5"}
+{"history":"a3a4B c6c5p i3i4B g6g5p","bestmove":"e3e4"}
+{"history":"a3a4B c6c5p i3i4C","bestmove":"h9i7"}
+{"history":"a3a4B c6c5p i3i4C g9i7p","bestmove":"a4c6"}
+{"history":"a3a4B c6c5p i3i4C h9i7n a4c6","bestmove":"h7h4"}
+{"history":"a3a4B c6c5p i3i4C h9i7p","bestmove":"a4c6"}
+{"history":"a3a4B c6c5p i3i4C h9i7p a4c6","bestmove":"e6e5"}
+{"history":"a3a4B c6c5p i3i4N","bestmove":"i6i5"}
+{"history":"a3a4B c6c5p i3i4N i6i5a","bestmove":"e3e4"}
+{"history":"a3a4B c6c5p i3i4N i6i5b","bestmove":"g3g4"}
+{"history":"a3a4B c6c5p i3i4N i6i5c","bestmove":"g0i2"}
+{"history":"a3a4B c6c5p i3i4N i6i5n","bestmove":"e3e4"}
+{"history":"a3a4B c6c5p i3i4N i6i5p","bestmove":"g3g4"}
+{"history":"a3a4B c6c5p i3i4N i6i5r","bestmove":"h2h9"}
+{"history":"a3a4B c6c5p i3i4P","bestmove":"a6a5"}
+{"history":"a3a4B c6c5p i3i4P a6a5a","bestmove":"f0e1"}
+{"history":"a3a4B c6c5p i3i4P a6a5b","bestmove":"e3e4"}
+{"history":"a3a4B c6c5p i3i4P a6a5c","bestmove":"a4c6"}
+{"history":"a3a4B c6c5p i3i4P a6a5c a4c6","bestmove":"b9c7"}
+{"history":"a3a4B c6c5p i3i4P a6a5n","bestmove":"g3g4"}
+{"history":"a3a4B c6c5p i3i4P a6a5p","bestmove":"f0e1"}
+{"history":"a3a4B c6c5p i3i4P a6a5p g3g4P","bestmove":"e6e5"}
+{"history":"a3a4B c6c5p i3i4P a6a5r","bestmove":"b0c2"}
+{"history":"a3a4B c6c5p i3i4P g6g5p","bestmove":"f0e1"}
+{"history":"a3a4B c6c5p i3i4R","bestmove":"h9g7"}
+{"history":"a3a4B c6c5p i3i4R h9g7a","bestmove":"b2b9"}
+{"history":"a3a4B c6c5p i3i4R h9g7b","bestmove":"b2b9"}
+{"history":"a3a4B c6c5p i3i4R h9g7c","bestmove":"h0g2"}
+{"history":"a3a4B c6c5p i3i4R h9g7n","bestmove":"b2b9"}
+{"history":"a3a4B c6c5p i3i4R h9g7p","bestmove":"b2b9"}
+{"history":"a3a4B c6c5p i3i4R h9g7p i4e4","bestmove":"f9e8"}
+{"history":"a3a4B c6c5p i3i4R h9g7r","bestmove":"h0g2"}
+{"history":"a3a4B c6c5r","bestmove":"i3i4"}
+{"history":"a3a4B c6c5r b0c2A","bestmove":"i6i5"}
+{"history":"a3a4B c6c5r b0c2C","bestmove":"c5c3"}
+{"history":"a3a4B c6c5r b0c2N","bestmove":"i6i5"}
+{"history":"a3a4B c6c5r b0c2P","bestmove":"i6i5"}
+{"history":"a3a4B c6c5r b0c2R","bestmove":"i6i5"}
+{"history":"a3a4B c6c5r e3e4P","bestmove":"b7b0"}
+{"history":"a3a4B c6c5r i3i4P","bestmove":"c5c3"}
+{"history":"a3a4B c6c5r i3i4P a6a5n","bestmove":"b0c2"}
+{"history":"a3a4B g6g5a i3i4B","bestmove":"c6c5"}
+{"history":"a3a4B g6g5a i3i4P c6c5n","bestmove":"c3c4"}
+{"history":"a3a4B g6g5b i3i4P c6c5n","bestmove":"c3c4"}
+{"history":"a3a4B g6g5c i3i4P c6c5n","bestmove":"g0i2"}
+{"history":"a3a4B g6g5p d0e1P c6c5c","bestmove":"i3i4"}
+{"history":"a3a4B g6g5p i3i4A c6c5n","bestmove":"c3c4"}
+{"history":"a3a4B g6g5p i3i4A c6c5p","bestmove":"e3e4"}
+{"history":"a3a4B g6g5p i3i4B","bestmove":"c6c5"}
+{"history":"a3a4B g6g5p i3i4B c6c5p","bestmove":"e3e4"}
+{"history":"a3a4B g6g5p i3i4P c6c5a","bestmove":"e3e4"}
+{"history":"a3a4B g6g5p i3i4P c6c5n","bestmove":"c3c4"}
+{"history":"a3a4B g6g5p i3i4P c6c5p","bestmove":"f0e1"}
+{"history":"a3a4B g6g5r i3i4P c6c5n","bestmove":"c3c4"}
+{"history":"a3a4B g9e7p e3e4R c6c5b","bestmove":"i3i4"}
+{"history":"a3a4B g9i7p i3i4C c6c5p","bestmove":"a4c6"}
+{"history":"a3a4B h9g7a i3i4R c6c5p","bestmove":"b2b9"}
+{"history":"a3a4B h9g7b i3i4R c6c5p","bestmove":"b2b9"}
+{"history":"a3a4B h9g7c i3i4R c6c5p","bestmove":"h0g2"}
+{"history":"a3a4B h9g7n i3i4R c6c5p","bestmove":"b2b9"}
+{"history":"a3a4B h9g7p i3i4R c6c5p","bestmove":"b2b9"}
+{"history":"a3a4B h9g7r i3i4R c6c5p","bestmove":"h0g2"}
+{"history":"a3a4B h9i7a i3i4C","bestmove":"c6c5"}
+{"history":"a3a4B h9i7b i3i4C","bestmove":"c6c5"}
+{"history":"a3a4B h9i7c i3i4C","bestmove":"c6c5"}
+{"history":"a3a4B h9i7n i3i4C","bestmove":"c6c5"}
+{"history":"a3a4B h9i7p i3i4C","bestmove":"c6c5"}
+{"history":"a3a4B h9i7p i3i4C c6c5a","bestmove":"a4c6"}
+{"history":"a3a4B h9i7p i3i4C c6c5p","bestmove":"a4c6"}
+{"history":"a3a4B i6i5a e3e4P c6c5b","bestmove":"g3g4"}
+{"history":"a3a4B i6i5a i3i4N","bestmove":"c6c5"}
+{"history":"a3a4B i6i5a i3i4N c6c5p","bestmove":"e3e4"}
+{"history":"a3a4B i6i5b i3i4N c6c5p","bestmove":"g3g4"}
+{"history":"a3a4B i6i5c e3e4P c6c5b","bestmove":"g0i2"}
+{"history":"a3a4B i6i5c i3i4N c6c5p","bestmove":"g0i2"}
+{"history":"a3a4B i6i5n e3e4P c6c5b","bestmove":"i3i4"}
+{"history":"a3a4B i6i5n i3i4N","bestmove":"c6c5"}
+{"history":"a3a4B i6i5n i3i4N c6c5p","bestmove":"e3e4"}
+{"history":"a3a4B i6i5p d0e1P c6c5c","bestmove":"c0e2"}
+{"history":"a3a4B i6i5p e3e4A c6c5b","bestmove":"g3g4"}
+{"history":"a3a4B i6i5p e3e4N c6c5b","bestmove":"f0e1"}
+{"history":"a3a4B i6i5p e3e4P c6c5b","bestmove":"g3g4"}
+{"history":"a3a4B i6i5p i3i4A c6c5p","bestmove":"g3g4"}
+{"history":"a3a4B i6i5p i3i4N","bestmove":"c6c5"}
+{"history":"a3a4B i6i5p i3i4N c6c5a","bestmove":"g3g4"}
+{"history":"a3a4B i6i5p i3i4N c6c5n","bestmove":"c3c4"}
+{"history":"a3a4B i6i5p i3i4N c6c5p","bestmove":"g3g4"}
+{"history":"a3a4B i6i5r e3e4P c6c5b","bestmove":"h0g2"}
+{"history":"a3a4B i6i5r i3i4N c6c5p","bestmove":"h2h9"}
+{"history":"a3a4C","bestmove":"b9a7"}
+{"history":"a3a4C a6a5a i3i4P","bestmove":"a5b4"}
+{"history":"a3a4C a6a5n i3i4A","bestmove":"c9a7"}
+{"history":"a3a4C a6a5n i3i4A c9a7p","bestmove":"a4e4"}
+{"history":"a3a4C a6a5n i3i4P","bestmove":"c9a7"}
+{"history":"a3a4C a6a5n i3i4P c9a7p","bestmove":"b0c2"}
+{"history":"a3a4C a6a5n i3i4R","bestmove":"b9a7"}
+{"history":"a3a4C a6a5r i3i4R","bestmove":"a5e5"}
+{"history":"a3a4C b9a7a","bestmove":"i3i4"}
+{"history":"a3a4C b9a7a a4e4","bestmove":"c9e7"}
+{"history":"a3a4C b9a7a a4i4","bestmove":"h9i7"}
+{"history":"a3a4C b9a7a i3i4A","bestmove":"g6g5"}
+{"history":"a3a4C b9a7a i3i4B","bestmove":"g6g5"}
+{"history":"a3a4C b9a7a i3i4N","bestmove":"i6i5"}
+{"history":"a3a4C b9a7a i3i4P","bestmove":"g6g5"}
+{"history":"a3a4C b9a7a i3i4P c6c5p","bestmove":"g3g4"}
+{"history":"a3a4C b9a7a i3i4P g6g5p a4e4","bestmove":"g9e7"}
+{"history":"a3a4C b9a7a i3i4R","bestmove":"h9g7"}
+{"history":"a3a4C b9a7b","bestmove":"a4i4"}
+{"history":"a3a4C b9a7b a4i4 h9i7a","bestmove":"b0c2"}
+{"history":"a3a4C b9a7b a4i4 h9i7c","bestmove":"h2h6"}
+{"history":"a3a4C b9a7b a4i4 h9i7n","bestmove":"h2h6"}
+{"history":"a3a4C b9a7b a4i4 h9i7p","bestmove":"b0c2"}
+{"history":"a3a4C b9a7b a4i4 h9i7r","bestmove":"b0c2"}
+{"history":"a3a4C b9a7b i3i4A","bestmove":"i6i5"}
+{"history":"a3a4C b9a7b i3i4B","bestmove":"g6g5"}
+{"history":"a3a4C b9a7b i3i4C","bestmove":"h9i7"}
+{"history":"a3a4C b9a7b i3i4N","bestmove":"i6i5"}
+{"history":"a3a4C b9a7b i3i4P","bestmove":"c6c5"}
+{"history":"a3a4C b9a7b i3i4P c6c5n a4e4","bestmove":"g9e7"}
+{"history":"a3a4C b9a7b i3i4R","bestmove":"h9g7"}
+{"history":"a3a4C b9a7c","bestmove":"a4a7"}
+{"history":"a3a4C b9a7c a4a7","bestmove":"c9a7"}
+{"history":"a3a4C b9a7c a4a7 c9a7a","bestmove":"i3i4"}
+{"history":"a3a4C b9a7c a4a7 c9a7b","bestmove":"i3i4"}
+{"history":"a3a4C b9a7c a4a7 c9a7n","bestmove":"g3g4"}
+{"history":"a3a4C b9a7c a4a7 c9a7p","bestmove":"i3i4"}
+{"history":"a3a4C b9a7c a4a7 c9a7p i3i4P","bestmove":"c6c5"}
+{"history":"a3a4C b9a7c a4a7 c9a7r","bestmove":"b0c2"}
+{"history":"a3a4C b9a7c i3i4A","bestmove":"a7a4"}
+{"history":"a3a4C b9a7c i3i4B","bestmove":"g6g5"}
+{"history":"a3a4C b9a7c i3i4N","bestmove":"i6i5"}
+{"history":"a3a4C b9a7c i3i4P","bestmove":"a7a4"}
+{"history":"a3a4C b9a7c i3i4R","bestmove":"h9g7"}
+{"history":"a3a4C b9a7n","bestmove":"i3i4"}
+{"history":"a3a4C b9a7n i3i4A","bestmove":"g6g5"}
+{"history":"a3a4C b9a7n i3i4B","bestmove":"g6g5"}
+{"history":"a3a4C b9a7n i3i4B g6g5p i4g6","bestmove":"c6c5"}
+{"history":"a3a4C b9a7n i3i4C","bestmove":"h9i7"}
+{"history":"a3a4C b9a7n i3i4N","bestmove":"i6i5"}
+{"history":"a3a4C b9a7n i3i4P","bestmove":"g6g5"}
+{"history":"a3a4C b9a7n i3i4R","bestmove":"h9g7"}
+{"history":"a3a4C b9a7p","bestmove":"i3i4"}
+{"history":"a3a4C b9a7p i3i4A","bestmove":"g6g5"}
+{"history":"a3a4C b9a7p i3i4B","bestmove":"g6g5"}
+{"history":"a3a4C b9a7p i3i4B g6g5a","bestmove":"i4g6"}
+{"history":"a3a4C b9a7p i3i4B g6g5p","bestmove":"i4g6"}
+{"history":"a3a4C b9a7p i3i4B g6g5p i4g6","bestmove":"b7b4"}
+{"history":"a3a4C b9a7p i3i4C","bestmove":"h9i7"}
+{"history":"a3a4C b9a7p i3i4N","bestmove":"i6i5"}
+{"history":"a3a4C b9a7p i3i4N i6i5p","bestmove":"g3g4"}
+{"history":"a3a4C b9a7p i3i4P","bestmove":"c6c5"}
+{"history":"a3a4C b9a7p i3i4P c6c5n a4e4","bestmove":"c9e7"}
+{"history":"a3a4C b9a7p i3i4P c6c5p","bestmove":"g3g4"}
+{"history":"a3a4C b9a7p i3i4P g6g5p","bestmove":"c3c4"}
+{"history":"a3a4C b9a7p i3i4R","bestmove":"h9g7"}
+{"history":"a3a4C b9a7p i3i4R h9g7n i4g4","bestmove":"d9e8"}
+{"history":"a3a4C b9a7r","bestmove":"a4a7"}
+{"history":"a3a4C b9a7r a4a7","bestmove":"c9a7"}
+{"history":"a3a4C b9a7r a4a7 c9a7a","bestmove":"i3i4"}
+{"history":"a3a4C b9a7r a4a7 c9a7b","bestmove":"i3i4"}
+{"history":"a3a4C b9a7r a4a7 c9a7c","bestmove":"a0a6"}
+{"history":"a3a4C b9a7r a4a7 c9a7n","bestmove":"g3g4"}
+{"history":"a3a4C b9a7r a4a7 c9a7p","bestmove":"i3i4"}
+{"history":"a3a4C b9a7r a4a7 c9a7p i3i4P","bestmove":"e6e5"}
+{"history":"a3a4C b9a7r i3i4P","bestmove":"b7b0"}
+{"history":"a3a4C c6c5p i3i4P b9a7a","bestmove":"g3g4"}
+{"history":"a3a4C c6c5p i3i4P b9a7p","bestmove":"g3g4"}
+{"history":"a3a4C c6c5p i3i4P c9a7p","bestmove":"g3g4"}
+{"history":"a3a4C c9a7a","bestmove":"a4i4"}
+{"history":"a3a4C c9a7a a4i4 h9i7b","bestmove":"b0c2"}
+{"history":"a3a4C c9a7a a4i4 h9i7c","bestmove":"c3c4"}
+{"history":"a3a4C c9a7a a4i4 h9i7n","bestmove":"h2h6"}
+{"history":"a3a4C c9a7a a4i4 h9i7p","bestmove":"b0c2"}
+{"history":"a3a4C c9a7a a4i4 h9i7r","bestmove":"b0c2"}
+{"history":"a3a4C c9a7b","bestmove":"a4i4"}
+{"history":"a3a4C c9a7b a4i4 h9i7a","bestmove":"i4e4"}
+{"history":"a3a4C c9a7b a4i4 h9i7c","bestmove":"h2h5"}
+{"history":"a3a4C c9a7b a4i4 h9i7n","bestmove":"h2h6"}
+{"history":"a3a4C c9a7b a4i4 h9i7p","bestmove":"b0c2"}
+{"history":"a3a4C c9a7b a4i4 h9i7r","bestmove":"b0c2"}
+{"history":"a3a4C c9a7c","bestmove":"a4a7"}
+{"history":"a3a4C c9a7c a4a7 b9a7a","bestmove":"i3i4"}
+{"history":"a3a4C c9a7c a4a7 b9a7b","bestmove":"i3i4"}
+{"history":"a3a4C c9a7c a4a7 b9a7n","bestmove":"g3g4"}
+{"history":"a3a4C c9a7c a4a7 b9a7p","bestmove":"i3i4"}
+{"history":"a3a4C c9a7c a4a7 b9a7r","bestmove":"b0c2"}
+{"history":"a3a4C c9a7n","bestmove":"i3i4"}
+{"history":"a3a4C c9a7p","bestmove":"i3i4"}
+{"history":"a3a4C c9a7p i3i4A a6a5n","bestmove":"a4e4"}
+{"history":"a3a4C c9a7p i3i4B g6g5p","bestmove":"i4g6"}
+{"history":"a3a4C c9a7p i3i4N i6i5p","bestmove":"g3g4"}
+{"history":"a3a4C c9a7p i3i4P a6a5n","bestmove":"b0c2"}
+{"history":"a3a4C c9a7p i3i4P c6c5p","bestmove":"g3g4"}
+{"history":"a3a4C c9a7p i3i4P g6g5p","bestmove":"c3c4"}
+{"history":"a3a4C c9a7r","bestmove":"a4a7"}
+{"history":"a3a4C c9a7r a4a7 b9a7a","bestmove":"i3i4"}
+{"history":"a3a4C c9a7r a4a7 b9a7b","bestmove":"i3i4"}
+{"history":"a3a4C c9a7r a4a7 b9a7c","bestmove":"a0a6"}
+{"history":"a3a4C c9a7r a4a7 b9a7n","bestmove":"g3g4"}
+{"history":"a3a4C c9a7r a4a7 b9a7p","bestmove":"i3i4"}
+{"history":"a3a4C g6g5a i3i4B","bestmove":"c9a7"}
+{"history":"a3a4C g6g5a i3i4B b9a7p","bestmove":"i4g6"}
+{"history":"a3a4C g6g5n i3i4B","bestmove":"c9a7"}
+{"history":"a3a4C g6g5p i3i4B","bestmove":"b9a7"}
+{"history":"a3a4C g6g5p i3i4B b9a7p","bestmove":"i4g6"}
+{"history":"a3a4C g6g5p i3i4B c9a7p","bestmove":"i4g6"}
+{"history":"a3a4C g6g5p i3i4P b9a7p","bestmove":"c3c4"}
+{"history":"a3a4C g6g5p i3i4P c9a7p","bestmove":"c3c4"}
+{"history":"a3a4C h9i7b i3i4C","bestmove":"b9a7"}
+{"history":"a3a4C h9i7n i3i4C","bestmove":"b9a7"}
+{"history":"a3a4C h9i7p i3i4C","bestmove":"b9a7"}
+{"history":"a3a4C i6i5a i3i4N","bestmove":"c9a7"}
+{"history":"a3a4C i6i5n i3i4N","bestmove":"c9a7"}
+{"history":"a3a4C i6i5p i3i4N","bestmove":"b9a7"}
+{"history":"a3a4C i6i5p i3i4N b9a7p","bestmove":"g3g4"}
+{"history":"a3a4C i6i5p i3i4N c9a7p","bestmove":"g3g4"}
+{"history":"a3a4N","bestmove":"a6a5"}
+{"history":"a3a4N a6a5a","bestmove":"i3i4"}
+{"history":"a3a4N a6a5a i3i4A","bestmove":"g6g5"}
+{"history":"a3a4N a6a5a i3i4B","bestmove":"g6g5"}
+{"history":"a3a4N a6a5a i3i4B g6g5p","bestmove":"e3e4"}
+{"history":"a3a4N a6a5a i3i4C","bestmove":"g9i7"}
+{"history":"a3a4N a6a5a i3i4N","bestmove":"i6i5"}
+{"history":"a3a4N a6a5a i3i4P","bestmove":"b7b4"}
+{"history":"a3a4N a6a5a i3i4P g6g5p","bestmove":"e3e4"}
+{"history":"a3a4N a6a5a i3i4R","bestmove":"h9g7"}
+{"history":"a3a4N a6a5b","bestmove":"c3c4"}
+{"history":"a3a4N a6a5b c3c4A","bestmove":"i6i5"}
+{"history":"a3a4N a6a5b c3c4B","bestmove":"e6e5"}
+{"history":"a3a4N a6a5b c3c4C","bestmove":"d9e8"}
+{"history":"a3a4N a6a5b c3c4N","bestmove":"i6i5"}
+{"history":"a3a4N a6a5b c3c4P","bestmove":"i6i5"}
+{"history":"a3a4N a6a5b c3c4P i6i5p","bestmove":"g3g4"}
+{"history":"a3a4N a6a5b c3c4R","bestmove":"i6i5"}
+{"history":"a3a4N a6a5b i3i4B g6g5p","bestmove":"c3c4"}
+{"history":"a3a4N a6a5c","bestmove":"b2b9"}
+{"history":"a3a4N a6a5c c0a2A","bestmove":"a5i5"}
+{"history":"a3a4N a6a5c c0a2B","bestmove":"a5i5"}
+{"history":"a3a4N a6a5c c0a2C","bestmove":"a5a2"}
+{"history":"a3a4N a6a5c c0a2P","bestmove":"a5i5"}
+{"history":"a3a4N a6a5c c0a2P a5i5 a4b6","bestmove":"c9e7"}
+{"history":"a3a4N a6a5c c0a2R","bestmove":"a5a2"}
+{"history":"a3a4N a6a5c i3i4B g6g5p","bestmove":"c0a2"}
+{"history":"a3a4N a6a5c i3i4P","bestmove":"a5a0"}
+{"history":"a3a4N a6a5n","bestmove":"i3i4"}
+{"history":"a3a4N a6a5n i3i4A","bestmove":"g6g5"}
+{"history":"a3a4N a6a5n i3i4A g6g5p","bestmove":"h0g2"}
+{"history":"a3a4N a6a5n i3i4B","bestmove":"g6g5"}
+{"history":"a3a4N a6a5n i3i4B g6g5p","bestmove":"e3e4"}
+{"history":"a3a4N a6a5n i3i4C","bestmove":"g9i7"}
+{"history":"a3a4N a6a5n i3i4N","bestmove":"i6i5"}
+{"history":"a3a4N a6a5n i3i4P","bestmove":"g6g5"}
+{"history":"a3a4N a6a5n i3i4P g6g5p","bestmove":"e3e4"}
+{"history":"a3a4N a6a5n i3i4R","bestmove":"h9g7"}
+{"history":"a3a4N a6a5p","bestmove":"i3i4"}
+{"history":"a3a4N a6a5p c3c4P i6i5p","bestmove":"a4c3"}
+{"history":"a3a4N a6a5p i3i4A","bestmove":"i6i5"}
+{"history":"a3a4N a6a5p i3i4A i6i5c i4h5","bestmove":"h7h2"}
+{"history":"a3a4N a6a5p i3i4B","bestmove":"g6g5"}
+{"history":"a3a4N a6a5p i3i4B g6g5a","bestmove":"c3c4"}
+{"history":"a3a4N a6a5p i3i4B g6g5n","bestmove":"g3g4"}
+{"history":"a3a4N a6a5p i3i4B g6g5p","bestmove":"c3c4"}
+{"history":"a3a4N a6a5p i3i4C","bestmove":"h9i7"}
+{"history":"a3a4N a6a5p i3i4C g9i7p","bestmove":"c3c4"}
+{"history":"a3a4N a6a5p i3i4C h9i7p","bestmove":"c3c4"}
+{"history":"a3a4N a6a5p i3i4N","bestmove":"i6i5"}
+{"history":"a3a4N a6a5p i3i4P","bestmove":"a5a4"}
+{"history":"a3a4N a6a5p i3i4P a5a4","bestmove":"g3g4"}
+{"history":"a3a4N a6a5p i3i4P a5a4 c3c4A","bestmove":"g6g5"}
+{"history":"a3a4N a6a5p i3i4P a5a4 c3c4B","bestmove":"e6e5"}
+{"history":"a3a4N a6a5p i3i4P a5a4 c3c4C","bestmove":"d9e8"}
+{"history":"a3a4N a6a5p i3i4P a5a4 c3c4P","bestmove":"g6g5"}
+{"history":"a3a4N a6a5p i3i4P a5a4 c3c4R","bestmove":"b9c7"}
+{"history":"a3a4N a6a5p i3i4P a5a4 g3g4A","bestmove":"g6g5"}
+{"history":"a3a4N a6a5p i3i4P a5a4 g3g4B","bestmove":"e6e5"}
+{"history":"a3a4N a6a5p i3i4P a5a4 g3g4C","bestmove":"f9e8"}
+{"history":"a3a4N a6a5p i3i4P a5a4 g3g4P","bestmove":"c6c5"}
+{"history":"a3a4N a6a5p i3i4P a5a4 g3g4R","bestmove":"h9g7"}
+{"history":"a3a4N a6a5p i3i4R","bestmove":"h9g7"}
+{"history":"a3a4N a6a5p i3i4R h9g7p","bestmove":"b2b9"}
+{"history":"a3a4N a6a5r","bestmove":"c3c4"}
+{"history":"a3a4N a6a5r b0c2P","bestmove":"i6i5"}
+{"history":"a3a4N a6a5r c3c4A","bestmove":"b7b0"}
+{"history":"a3a4N a6a5r c3c4B","bestmove":"b7b0"}
+{"history":"a3a4N a6a5r c3c4C","bestmove":"c9e7"}
+{"history":"a3a4N a6a5r c3c4N","bestmove":"a5d5"}
+{"history":"a3a4N a6a5r c3c4N a5d5","bestmove":"e3e4"}
+{"history":"a3a4N a6a5r c3c4P","bestmove":"b7b0"}
+{"history":"a3a4N a6a5r c3c4R","bestmove":"b7b0"}
+{"history":"a3a4N a6a5r i3i4B g6g5p","bestmove":"b2b9"}
+{"history":"a3a4N a6a5r i3i4R","bestmove":"b7b0"}
+{"history":"a3a4N g6g5a i3i4B","bestmove":"a6a5"}
+{"history":"a3a4N g6g5a i3i4B a6a5p","bestmove":"c3c4"}
+{"history":"a3a4N g6g5n i3i4B","bestmove":"a6a5"}
+{"history":"a3a4N g6g5n i3i4B a6a5p","bestmove":"g3g4"}
+{"history":"a3a4N g6g5p i3i4A a6a5n","bestmove":"h0g2"}
+{"history":"a3a4N g6g5p i3i4B","bestmove":"a6a5"}
+{"history":"a3a4N g6g5p i3i4B a6a5a","bestmove":"e3e4"}
+{"history":"a3a4N g6g5p i3i4B a6a5b","bestmove":"c3c4"}
+{"history":"a3a4N g6g5p i3i4B a6a5c","bestmove":"c0a2"}
+{"history":"a3a4N g6g5p i3i4B a6a5n","bestmove":"e3e4"}
+{"history":"a3a4N g6g5p i3i4B a6a5p","bestmove":"c3c4"}
+{"history":"a3a4N g6g5p i3i4B a6a5r","bestmove":"b2b9"}
+{"history":"a3a4N g6g5p i3i4P a6a5a","bestmove":"e3e4"}
+{"history":"a3a4N g6g5p i3i4P a6a5n","bestmove":"e3e4"}
+{"history":"a3a4N g9i7p i3i4C a6a5p","bestmove":"c3c4"}
+{"history":"a3a4N h9g7p i3i4R a6a5p","bestmove":"b2b9"}
+{"history":"a3a4N h9i7a i3i4C","bestmove":"a6a5"}
+{"history":"a3a4N h9i7b i3i4C","bestmove":"a6a5"}
+{"history":"a3a4N h9i7c i3i4C","bestmove":"a6a5"}
+{"history":"a3a4N h9i7n i3i4C","bestmove":"a6a5"}
+{"history":"a3a4N h9i7p i3i4C","bestmove":"a6a5"}
+{"history":"a3a4N h9i7p i3i4C a6a5p","bestmove":"c3c4"}
+{"history":"a3a4N i6i5a","bestmove":"c3c4"}
+{"history":"a3a4N i6i5a i3i4N","bestmove":"a6a5"}
+{"history":"a3a4N i6i5b","bestmove":"g3g4"}
+{"history":"a3a4N i6i5c","bestmove":"h0i2"}
+{"history":"a3a4N i6i5n","bestmove":"i3i4"}
+{"history":"a3a4N i6i5n i3i4N","bestmove":"a6a5"}
+{"history":"a3a4N i6i5p","bestmove":"c3c4"}
+{"history":"a3a4N i6i5p c3c4P a6a5b","bestmove":"g3g4"}
+{"history":"a3a4N i6i5p c3c4P a6a5p","bestmove":"a4c3"}
+{"history":"a3a4N i6i5p i3i4N","bestmove":"a6a5"}
+{"history":"a3a4N i6i5r","bestmove":"c3c4"}
+{"history":"a3a4P","bestmove":"i6i5"}
+{"history":"a3a4P a6a5a i3i4A c6c5p","bestmove":"g3g4"}
+{"history":"a3a4P a6a5a i3i4A g6g5p","bestmove":"c3c4"}
+{"history":"a3a4P a6a5a i3i4P","bestmove":"c6c5"}
+{"history":"a3a4P a6a5n i3i4A","bestmove":"c6c5"}
+{"history":"a3a4P a6a5n i3i4A c6c5p","bestmove":"g3g4"}
+{"history":"a3a4P a6a5n i3i4P","bestmove":"c6c5"}
+{"history":"a3a4P a6a5n i3i4P c6c5a","bestmove":"a4a5"}
+{"history":"a3a4P a6a5n i3i4P c6c5b","bestmove":"e3e4"}
+{"history":"a3a4P a6a5n i3i4P c6c5c","bestmove":"c0e2"}
+{"history":"a3a4P a6a5n i3i4P c6c5p","bestmove":"a4a5"}
+{"history":"a3a4P a6a5n i3i4P c6c5r","bestmove":"e3e4"}
+{"history":"a3a4P a6a5n i3i4R","bestmove":"c6c5"}
+{"history":"a3a4P a6a5n i3i4R c6c5p","bestmove":"a4a5"}
+{"history":"a3a4P a6a5r i3i4A","bestmove":"a5d5"}
+{"history":"a3a4P a6a5r i3i4R","bestmove":"a5f5"}
+{"history":"a3a4P b9c7a g3g4P i6i5p","bestmove":"f0e1"}
+{"history":"a3a4P b9c7b g3g4P i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P b9c7c g3g4P i6i5p","bestmove":"d0e1"}
+{"history":"a3a4P b9c7n g3g4P i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P b9c7p g3g4P i6i5p","bestmove":"d0e1"}
+{"history":"a3a4P b9c7r g3g4P i6i5p","bestmove":"b0c2"}
+{"history":"a3a4P c6c5a g3g4A i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P c6c5a g3g4P i6i5b","bestmove":"e3e4"}
+{"history":"a3a4P c6c5a g3g4P i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P c6c5a h0i2P i6i5c","bestmove":"c3c4"}
+{"history":"a3a4P c6c5a i3i4B g6g5n","bestmove":"g3g4"}
+{"history":"a3a4P c6c5a i3i4P a6a5n","bestmove":"a4a5"}
+{"history":"a3a4P c6c5b g3g4A i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P c6c5b g3g4P i6i5b","bestmove":"e3e4"}
+{"history":"a3a4P c6c5b g3g4P i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P c6c5b h0i2P i6i5c","bestmove":"e3e4"}
+{"history":"a3a4P c6c5b i3i4B g6g5n","bestmove":"g3g4"}
+{"history":"a3a4P c6c5b i3i4P a6a5n","bestmove":"e3e4"}
+{"history":"a3a4P c6c5c g3g4A i6i5p","bestmove":"d0e1"}
+{"history":"a3a4P c6c5c g3g4P i6i5b","bestmove":"d0e1"}
+{"history":"a3a4P c6c5c g3g4P i6i5p","bestmove":"d0e1"}
+{"history":"a3a4P c6c5c i3i4B g6g5n","bestmove":"c0a2"}
+{"history":"a3a4P c6c5c i3i4P a6a5n","bestmove":"c0e2"}
+{"history":"a3a4P c6c5n g3g4A i6i5p","bestmove":"h0g2"}
+{"history":"a3a4P c6c5n g3g4P i6i5b","bestmove":"i3i4"}
+{"history":"a3a4P c6c5n g3g4P i6i5p","bestmove":"h0g2"}
+{"history":"a3a4P c6c5n h0i2P i6i5c","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p g3g4A i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P c6c5p g3g4P i6i5a","bestmove":"e3e4"}
+{"history":"a3a4P c6c5p g3g4P i6i5b","bestmove":"e3e4"}
+{"history":"a3a4P c6c5p g3g4P i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P c6c5p h0g2P i6i5r","bestmove":"b0c2"}
+{"history":"a3a4P c6c5p h0i2N i6i5c","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p h0i2P i6i5c","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p i3i4A a6a5a","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p i3i4A a6a5n","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p i3i4B g6g5a","bestmove":"e3e4"}
+{"history":"a3a4P c6c5p i3i4B g6g5n","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p i3i4B g6g5p","bestmove":"d0e1"}
+{"history":"a3a4P c6c5p i3i4C g9i7p","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p i3i4C h9i7p","bestmove":"g3g4"}
+{"history":"a3a4P c6c5p i3i4N i6i5a","bestmove":"e3e4"}
+{"history":"a3a4P c6c5p i3i4N i6i5n","bestmove":"e3e4"}
+{"history":"a3a4P c6c5p i3i4P a6a5n","bestmove":"a4a5"}
+{"history":"a3a4P c6c5p i3i4R a6a5n","bestmove":"a4a5"}
+{"history":"a3a4P c6c5r g3g4A i6i5p","bestmove":"b0c2"}
+{"history":"a3a4P c6c5r g3g4P i6i5b","bestmove":"e3e4"}
+{"history":"a3a4P c6c5r g3g4P i6i5p","bestmove":"b0c2"}
+{"history":"a3a4P c6c5r h0i2P i6i5c","bestmove":"e3e4"}
+{"history":"a3a4P c6c5r i3i4B g6g5n","bestmove":"g3g4"}
+{"history":"a3a4P c6c5r i3i4P a6a5n","bestmove":"e3e4"}
+{"history":"a3a4P c9e7p h0g2P i6i5r","bestmove":"b0c2"}
+{"history":"a3a4P d9e8a g3g4P i6i5p","bestmove":"b0c2"}
+{"history":"a3a4P d9e8b g3g4P i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P d9e8b g3g4P i6i5p","bestmove":"d0e1"}
+{"history":"a3a4P d9e8c g3g4P i6i5a","bestmove":"f0e1"}
+{"history":"a3a4P d9e8c g3g4P i6i5p","bestmove":"f0e1"}
+{"history":"a3a4P d9e8n g3g4P i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P d9e8n g3g4P i6i5p","bestmove":"b0c2"}
+{"history":"a3a4P d9e8p g3g4P i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P d9e8p g3g4P i6i5p","bestmove":"b0c2"}
+{"history":"a3a4P d9e8r g3g4P i6i5a","bestmove":"b0c2"}
+{"history":"a3a4P d9e8r g3g4P i6i5p","bestmove":"b0c2"}
+{"history":"a3a4P e6e5a g3g4A i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P e6e5a g3g4B i6i5b","bestmove":"c3c4"}
+{"history":"a3a4P e6e5a g3g4B i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P e6e5a g3g4R i6i5p","bestmove":"h2h9"}
+{"history":"a3a4P e6e5b g3g4A i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P e6e5b g3g4B i6i5a","bestmove":"c3c4"}
+{"history":"a3a4P e6e5b g3g4B i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P e6e5b g3g4R i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P e6e5c g3g4A i6i5p","bestmove":"c0e2"}
+{"history":"a3a4P e6e5c g3g4B i6i5a","bestmove":"c0e2"}
+{"history":"a3a4P e6e5c g3g4B i6i5b","bestmove":"c0e2"}
+{"history":"a3a4P e6e5c g3g4B i6i5p","bestmove":"c0e2"}
+{"history":"a3a4P e6e5c g3g4R i6i5p","bestmove":"g0e2"}
+{"history":"a3a4P e6e5n g3g4A i6i5p","bestmove":"c0e2"}
+{"history":"a3a4P e6e5n g3g4B i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P e6e5n g3g4B i6i5b","bestmove":"i3i4"}
+{"history":"a3a4P e6e5n g3g4B i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P e6e5n g3g4R i6i5p","bestmove":"g4e4"}
+{"history":"a3a4P e6e5p g3g4A i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P e6e5p g3g4B i6i5a","bestmove":"c3c4"}
+{"history":"a3a4P e6e5p g3g4B i6i5b","bestmove":"c3c4"}
+{"history":"a3a4P e6e5p g3g4B i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P e6e5p g3g4R i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P e6e5p g3g4R i6i5p","bestmove":"h2h9"}
+{"history":"a3a4P e6e5r g3g4A i6i5p","bestmove":"c0e2"}
+{"history":"a3a4P e6e5r g3g4B i6i5a","bestmove":"c0e2"}
+{"history":"a3a4P e6e5r g3g4B i6i5b","bestmove":"c0e2"}
+{"history":"a3a4P e6e5r g3g4B i6i5p","bestmove":"c0e2"}
+{"history":"a3a4P e6e5r g3g4R i6i5p","bestmove":"g0e2"}
+{"history":"a3a4P f9e8p g3g4C i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P g6g5a g3g4A i6i5b","bestmove":"i3i4"}
+{"history":"a3a4P g6g5a g3g4N i6i5b","bestmove":"c3c4"}
+{"history":"a3a4P g6g5a g3g4N i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P g6g5a i3i4A i6i5n","bestmove":"h0g2"}
+{"history":"a3a4P g6g5a i3i4B","bestmove":"e6e5"}
+{"history":"a3a4P g6g5a i3i4B c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P g6g5a i3i4B i6i5n","bestmove":"e3e4"}
+{"history":"a3a4P g6g5a i3i4B i6i5p","bestmove":"g3g4"}
+{"history":"a3a4P g6g5a i3i4P i6i5n","bestmove":"i4i5"}
+{"history":"a3a4P g6g5b g3g4A i6i5a","bestmove":"e3e4"}
+{"history":"a3a4P g6g5b g3g4N i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P g6g5b g3g4N i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P g6g5b i3i4A i6i5n","bestmove":"e3e4"}
+{"history":"a3a4P g6g5b i3i4B i6i5n","bestmove":"e3e4"}
+{"history":"a3a4P g6g5b i3i4P i6i5n","bestmove":"e3e4"}
+{"history":"a3a4P g6g5c g3g4A i6i5a","bestmove":"f0e1"}
+{"history":"a3a4P g6g5c g3g4A i6i5b","bestmove":"f0e1"}
+{"history":"a3a4P g6g5c g3g4N i6i5a","bestmove":"g0e2"}
+{"history":"a3a4P g6g5c g3g4N i6i5b","bestmove":"g0e2"}
+{"history":"a3a4P g6g5c g3g4N i6i5p","bestmove":"g0e2"}
+{"history":"a3a4P g6g5c i3i4A i6i5n","bestmove":"f0e1"}
+{"history":"a3a4P g6g5c i3i4B i6i5n","bestmove":"f0e1"}
+{"history":"a3a4P g6g5c i3i4P i6i5n","bestmove":"g0e2"}
+{"history":"a3a4P g6g5n g3g4A i6i5a","bestmove":"c3c4"}
+{"history":"a3a4P g6g5n g3g4A i6i5b","bestmove":"c3c4"}
+{"history":"a3a4P g6g5n g3g4N i6i5a","bestmove":"c3c4"}
+{"history":"a3a4P g6g5n g3g4N i6i5b","bestmove":"c3c4"}
+{"history":"a3a4P g6g5n g3g4N i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P g6g5n i3i4B","bestmove":"c6c5"}
+{"history":"a3a4P g6g5n i3i4B c6c5a","bestmove":"g3g4"}
+{"history":"a3a4P g6g5n i3i4B c6c5b","bestmove":"g3g4"}
+{"history":"a3a4P g6g5n i3i4B c6c5c","bestmove":"c0a2"}
+{"history":"a3a4P g6g5n i3i4B c6c5p","bestmove":"g3g4"}
+{"history":"a3a4P g6g5n i3i4B c6c5r","bestmove":"g3g4"}
+{"history":"a3a4P g6g5p c3c4P i6i5p e3e4P","bestmove":"d9e8"}
+{"history":"a3a4P g6g5p c3c4P i6i5p i3i4B","bestmove":"e6e5"}
+{"history":"a3a4P g6g5p e3e4P i6i5p c3c4P","bestmove":"d9e8"}
+{"history":"a3a4P g6g5p g3g4A i6i5a","bestmove":"i3i4"}
+{"history":"a3a4P g6g5p g3g4A i6i5b","bestmove":"c3c4"}
+{"history":"a3a4P g6g5p g3g4N i6i5a","bestmove":"g4f2"}
+{"history":"a3a4P g6g5p g3g4N i6i5b","bestmove":"g4f2"}
+{"history":"a3a4P g6g5p g3g4N i6i5p","bestmove":"g4f2"}
+{"history":"a3a4P g6g5p i3i4A a6a5a","bestmove":"c3c4"}
+{"history":"a3a4P g6g5p i3i4A i6i5n","bestmove":"c3c4"}
+{"history":"a3a4P g6g5p i3i4B","bestmove":"i6i5"}
+{"history":"a3a4P g6g5p i3i4B c6c5p","bestmove":"d0e1"}
+{"history":"a3a4P g6g5p i3i4B i6i5a","bestmove":"d0e1"}
+{"history":"a3a4P g6g5p i3i4B i6i5b","bestmove":"e3e4"}
+{"history":"a3a4P g6g5p i3i4B i6i5c","bestmove":"i4g6"}
+{"history":"a3a4P g6g5p i3i4B i6i5p","bestmove":"d0e1"}
+{"history":"a3a4P g6g5p i3i4B i6i5p c3c4P","bestmove":"e6e5"}
+{"history":"a3a4P g6g5p i3i4B i6i5r","bestmove":"h0g2"}
+{"history":"a3a4P g6g5p i3i4C g9i7p","bestmove":"c3c4"}
+{"history":"a3a4P g6g5p i3i4C h9i7a","bestmove":"c3c4"}
+{"history":"a3a4P g6g5p i3i4C h9i7p","bestmove":"c3c4"}
+{"history":"a3a4P g6g5p i3i4P i6i5n","bestmove":"i4i5"}
+{"history":"a3a4P g6g5r g3g4A i6i5a","bestmove":"h0g2"}
+{"history":"a3a4P g6g5r g3g4A i6i5b","bestmove":"h0g2"}
+{"history":"a3a4P g6g5r g3g4N i6i5a","bestmove":"g4f2"}
+{"history":"a3a4P g6g5r g3g4N i6i5b","bestmove":"g4f2"}
+{"history":"a3a4P g6g5r g3g4N i6i5p","bestmove":"g4f2"}
+{"history":"a3a4P g6g5r i3i4A i6i5n","bestmove":"h0g2"}
+{"history":"a3a4P g6g5r i3i4B","bestmove":"g5g3"}
+{"history":"a3a4P g6g5r i3i4B i6i5n","bestmove":"h0g2"}
+{"history":"a3a4P g6g5r i3i4P i6i5n","bestmove":"e3e4"}
+{"history":"a3a4P g9e7a g3g4C i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P g9e7b g3g4C i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P g9e7c g3g4C i6i5p","bestmove":"d0e1"}
+{"history":"a3a4P g9e7n g3g4C i6i5p","bestmove":"g4g1"}
+{"history":"a3a4P g9e7p g3g4C i6i5b","bestmove":"i3i4"}
+{"history":"a3a4P g9e7p g3g4C i6i5p","bestmove":"c3c4"}
+{"history":"a3a4P g9e7r g3g4C i6i5p","bestmove":"g4e4"}
+{"history":"a3a4P g9i7p i3i4C c6c5p","bestmove":"g3g4"}
+{"history":"a3a4P g9i7p i3i4C g6g5p","bestmove":"c3c4"}
+{"history":"a3a4P g9i7p i3i4C i6i5n","bestmove":"h0g2"}
+{"history":"a3a4P h7h3p h0i2B i6i5c","bestmove":"h2h9"}
+{"history":"a3a4P h9g7a g3g4R i6i5p","bestmove":"g4g6"}
+{"history":"a3a4P h9g7b g3g4R i6i5p","bestmove":"g4g6"}
+{"history":"a3a4P h9g7c g3g4R i6i5p","bestmove":"g4g6"}
+{"history":"a3a4P h9g7n g3g4R i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P h9g7p g3g4R i6i5b","bestmove":"e3e4"}
+{"history":"a3a4P h9g7p g3g4R i6i5p","bestmove":"e3e4"}
+{"history":"a3a4P h9g7p h0g2R i6i5r","bestmove":"b0c2"}
+{"history":"a3a4P h9g7p h0i2R i6i5c","bestmove":"c3c4"}
+{"history":"a3a4P h9g7r g3g4R i6i5p","bestmove":"h0g2"}
+{"history":"a3a4P h9i7a i3i4C","bestmove":"c6c5"}
+{"history":"a3a4P h9i7a i3i4C g6g5p","bestmove":"c3c4"}
+{"history":"a3a4P h9i7b i3i4C","bestmove":"g6g5"}
+{"history":"a3a4P h9i7c i3i4C","bestmove":"i7i4"}
+{"history":"a3a4P h9i7n i3i4C","bestmove":"c6c5"}
+{"history":"a3a4P h9i7p i3i4C","bestmove":"g6g5"}
+{"history":"a3a4P h9i7p i3i4C c6c5p","bestmove":"g3g4"}
+{"history":"a3a4P h9i7p i3i4C g6g5p","bestmove":"c3c4"}
+{"history":"a3a4P h9i7r i3i4C","bestmove":"h7h0"}
+{"history":"a3a4P i6i5a","bestmove":"g3g4"}
+{"history":"a3a4P i6i5a g3g4A","bestmove":"g6g5"}
+{"history":"a3a4P i6i5a g3g4A g6g5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5a g3g4A g6g5c","bestmove":"f0e1"}
+{"history":"a3a4P i6i5a g3g4A g6g5n","bestmove":"c3c4"}
+{"history":"a3a4P i6i5a g3g4A g6g5p","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a g3g4A g6g5r","bestmove":"h0g2"}
+{"history":"a3a4P i6i5a g3g4B","bestmove":"e6e5"}
+{"history":"a3a4P i6i5a g3g4B e6e5b","bestmove":"c3c4"}
+{"history":"a3a4P i6i5a g3g4B e6e5c","bestmove":"c0e2"}
+{"history":"a3a4P i6i5a g3g4B e6e5n","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a g3g4B e6e5p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5a g3g4B e6e5r","bestmove":"c0e2"}
+{"history":"a3a4P i6i5a g3g4C","bestmove":"f9e8"}
+{"history":"a3a4P i6i5a g3g4C f9e8p","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a g3g4N","bestmove":"g6g5"}
+{"history":"a3a4P i6i5a g3g4N g6g5b","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a g3g4N g6g5c","bestmove":"g0e2"}
+{"history":"a3a4P i6i5a g3g4N g6g5n","bestmove":"c3c4"}
+{"history":"a3a4P i6i5a g3g4N g6g5p","bestmove":"g4f2"}
+{"history":"a3a4P i6i5a g3g4N g6g5p g4f2","bestmove":"h9g7"}
+{"history":"a3a4P i6i5a g3g4N g6g5r","bestmove":"g4f2"}
+{"history":"a3a4P i6i5a g3g4P","bestmove":"c6c5"}
+{"history":"a3a4P i6i5a g3g4P c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5a g3g4P d9e8b","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a g3g4P d9e8c","bestmove":"f0e1"}
+{"history":"a3a4P i6i5a g3g4P d9e8n","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a g3g4P d9e8p","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a g3g4P d9e8r","bestmove":"b0c2"}
+{"history":"a3a4P i6i5a g3g4R","bestmove":"h9g7"}
+{"history":"a3a4P i6i5a g3g4R e6e5p","bestmove":"i3i4"}
+{"history":"a3a4P i6i5a i3i4A","bestmove":"g6g5"}
+{"history":"a3a4P i6i5a i3i4B","bestmove":"g6g5"}
+{"history":"a3a4P i6i5a i3i4B g6g5p","bestmove":"d0e1"}
+{"history":"a3a4P i6i5a i3i4C","bestmove":"i5h4"}
+{"history":"a3a4P i6i5a i3i4N","bestmove":"c6c5"}
+{"history":"a3a4P i6i5a i3i4N c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5a i3i4P","bestmove":"g6g5"}
+{"history":"a3a4P i6i5a i3i4R","bestmove":"h9g7"}
+{"history":"a3a4P i6i5b","bestmove":"g3g4"}
+{"history":"a3a4P i6i5b g3g4A","bestmove":"g6g5"}
+{"history":"a3a4P i6i5b g3g4A g6g5a","bestmove":"i3i4"}
+{"history":"a3a4P i6i5b g3g4A g6g5c","bestmove":"f0e1"}
+{"history":"a3a4P i6i5b g3g4A g6g5n","bestmove":"c3c4"}
+{"history":"a3a4P i6i5b g3g4A g6g5p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5b g3g4A g6g5r","bestmove":"h0g2"}
+{"history":"a3a4P i6i5b g3g4B","bestmove":"e6e5"}
+{"history":"a3a4P i6i5b g3g4B e6e5a","bestmove":"c3c4"}
+{"history":"a3a4P i6i5b g3g4B e6e5c","bestmove":"c0e2"}
+{"history":"a3a4P i6i5b g3g4B e6e5n","bestmove":"i3i4"}
+{"history":"a3a4P i6i5b g3g4B e6e5p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5b g3g4B e6e5r","bestmove":"c0e2"}
+{"history":"a3a4P i6i5b g3g4C","bestmove":"g9e7"}
+{"history":"a3a4P i6i5b g3g4C g9e7p","bestmove":"i3i4"}
+{"history":"a3a4P i6i5b g3g4C g9e7r g4e4","bestmove":"c6c5"}
+{"history":"a3a4P i6i5b g3g4C i5g7","bestmove":"h2h9"}
+{"history":"a3a4P i6i5b g3g4N","bestmove":"g6g5"}
+{"history":"a3a4P i6i5b g3g4N g6g5a","bestmove":"c3c4"}
+{"history":"a3a4P i6i5b g3g4N g6g5c","bestmove":"g0e2"}
+{"history":"a3a4P i6i5b g3g4N g6g5n","bestmove":"c3c4"}
+{"history":"a3a4P i6i5b g3g4N g6g5p","bestmove":"g4f2"}
+{"history":"a3a4P i6i5b g3g4N g6g5p g4f2","bestmove":"d9e8"}
+{"history":"a3a4P i6i5b g3g4N g6g5r","bestmove":"g4f2"}
+{"history":"a3a4P i6i5b g3g4N g6g5r g4f2","bestmove":"h7h0"}
+{"history":"a3a4P i6i5b g3g4P","bestmove":"c6c5"}
+{"history":"a3a4P i6i5b g3g4P c6c5a","bestmove":"e3e4"}
+{"history":"a3a4P i6i5b g3g4P c6c5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5b g3g4P c6c5c","bestmove":"d0e1"}
+{"history":"a3a4P i6i5b g3g4P c6c5n","bestmove":"i3i4"}
+{"history":"a3a4P i6i5b g3g4P c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5b g3g4P c6c5r","bestmove":"e3e4"}
+{"history":"a3a4P i6i5b g3g4R","bestmove":"h9g7"}
+{"history":"a3a4P i6i5b g3g4R h9g7p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5b i3i4B g6g5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5c","bestmove":"h0i2"}
+{"history":"a3a4P i6i5c h0i2A","bestmove":"c6c5"}
+{"history":"a3a4P i6i5c h0i2A i5e5","bestmove":"c0e2"}
+{"history":"a3a4P i6i5c h0i2B","bestmove":"h7h3"}
+{"history":"a3a4P i6i5c h0i2B h7h3p","bestmove":"h2h9"}
+{"history":"a3a4P i6i5c h0i2B i5e5","bestmove":"c0e2"}
+{"history":"a3a4P i6i5c h0i2C","bestmove":"i5i2"}
+{"history":"a3a4P i6i5c h0i2C i5e5","bestmove":"c0e2"}
+{"history":"a3a4P i6i5c h0i2C i5i2","bestmove":"g0i2"}
+{"history":"a3a4P i6i5c h0i2C i5i2 g0i2A","bestmove":"g6g5"}
+{"history":"a3a4P i6i5c h0i2C i5i2 g0i2B","bestmove":"c6c5"}
+{"history":"a3a4P i6i5c h0i2C i5i2 g0i2N","bestmove":"c6c5"}
+{"history":"a3a4P i6i5c h0i2C i5i2 g0i2P","bestmove":"g6g5"}
+{"history":"a3a4P i6i5c h0i2C i5i2 g0i2R","bestmove":"h9g7"}
+{"history":"a3a4P i6i5c h0i2N","bestmove":"c6c5"}
+{"history":"a3a4P i6i5c h0i2N c6c5p","bestmove":"g3g4"}
+{"history":"a3a4P i6i5c h0i2N i5e5","bestmove":"c0e2"}
+{"history":"a3a4P i6i5c h0i2P","bestmove":"g6g5"}
+{"history":"a3a4P i6i5c h0i2P c6c5a","bestmove":"c3c4"}
+{"history":"a3a4P i6i5c h0i2P c6c5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5c h0i2P c6c5n","bestmove":"g3g4"}
+{"history":"a3a4P i6i5c h0i2P c6c5p","bestmove":"g3g4"}
+{"history":"a3a4P i6i5c h0i2P c6c5r","bestmove":"e3e4"}
+{"history":"a3a4P i6i5c h0i2P i5e5","bestmove":"g0e2"}
+{"history":"a3a4P i6i5c h0i2R","bestmove":"i5i2"}
+{"history":"a3a4P i6i5c h0i2R h9g7p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5c h0i2R i5i2","bestmove":"g0i2"}
+{"history":"a3a4P i6i5c h0i2R i5i2 g0i2A","bestmove":"h9g7"}
+{"history":"a3a4P i6i5c h0i2R i5i2 g0i2B","bestmove":"h9g7"}
+{"history":"a3a4P i6i5c h0i2R i5i2 g0i2C","bestmove":"i9i3"}
+{"history":"a3a4P i6i5c h0i2R i5i2 g0i2N","bestmove":"h9g7"}
+{"history":"a3a4P i6i5c h0i2R i5i2 g0i2P","bestmove":"g6g5"}
+{"history":"a3a4P i6i5c i3i4B g6g5p","bestmove":"i4g6"}
+{"history":"a3a4P i6i5c i3i4N","bestmove":"i5i0"}
+{"history":"a3a4P i6i5n","bestmove":"i3i4"}
+{"history":"a3a4P i6i5n i3i4A","bestmove":"g6g5"}
+{"history":"a3a4P i6i5n i3i4A g6g5a","bestmove":"h0g2"}
+{"history":"a3a4P i6i5n i3i4A g6g5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5n i3i4A g6g5c","bestmove":"f0e1"}
+{"history":"a3a4P i6i5n i3i4A g6g5p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5n i3i4A g6g5r","bestmove":"h0g2"}
+{"history":"a3a4P i6i5n i3i4B","bestmove":"g6g5"}
+{"history":"a3a4P i6i5n i3i4B g6g5a","bestmove":"e3e4"}
+{"history":"a3a4P i6i5n i3i4B g6g5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5n i3i4B g6g5c","bestmove":"f0e1"}
+{"history":"a3a4P i6i5n i3i4B g6g5p","bestmove":"b0c2"}
+{"history":"a3a4P i6i5n i3i4B g6g5r","bestmove":"h0g2"}
+{"history":"a3a4P i6i5n i3i4C","bestmove":"g9i7"}
+{"history":"a3a4P i6i5n i3i4C g9i7p","bestmove":"h0g2"}
+{"history":"a3a4P i6i5n i3i4C g9i7p i4e4","bestmove":"f9e8"}
+{"history":"a3a4P i6i5n i3i4N","bestmove":"c6c5"}
+{"history":"a3a4P i6i5n i3i4N c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5n i3i4P","bestmove":"g6g5"}
+{"history":"a3a4P i6i5n i3i4P g6g5a","bestmove":"i4i5"}
+{"history":"a3a4P i6i5n i3i4P g6g5a i4i5","bestmove":"e6e5"}
+{"history":"a3a4P i6i5n i3i4P g6g5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5n i3i4P g6g5c","bestmove":"g0e2"}
+{"history":"a3a4P i6i5n i3i4P g6g5p","bestmove":"i4i5"}
+{"history":"a3a4P i6i5n i3i4P g6g5p i4i5","bestmove":"c6c5"}
+{"history":"a3a4P i6i5n i3i4P g6g5p i4i5 c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5n i3i4P g6g5r","bestmove":"e3e4"}
+{"history":"a3a4P i6i5n i3i4R","bestmove":"h7h0"}
+{"history":"a3a4P i6i5p","bestmove":"g3g4"}
+{"history":"a3a4P i6i5p c3c4A","bestmove":"g6g5"}
+{"history":"a3a4P i6i5p c3c4B","bestmove":"e6e5"}
+{"history":"a3a4P i6i5p c3c4C","bestmove":"d9e8"}
+{"history":"a3a4P i6i5p c3c4N","bestmove":"g6g5"}
+{"history":"a3a4P i6i5p c3c4P","bestmove":"g6g5"}
+{"history":"a3a4P i6i5p c3c4P g6g5p e3e4P","bestmove":"d9e8"}
+{"history":"a3a4P i6i5p c3c4P g6g5p i3i4B","bestmove":"e6e5"}
+{"history":"a3a4P i6i5p c3c4R","bestmove":"b9c7"}
+{"history":"a3a4P i6i5p e3e4P g6g5p c3c4P","bestmove":"d9e8"}
+{"history":"a3a4P i6i5p g3g4A","bestmove":"g6g5"}
+{"history":"a3a4P i6i5p g3g4A c6c5a","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4A c6c5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4A c6c5c","bestmove":"d0e1"}
+{"history":"a3a4P i6i5p g3g4A c6c5n","bestmove":"h0g2"}
+{"history":"a3a4P i6i5p g3g4A c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4A c6c5r","bestmove":"b0c2"}
+{"history":"a3a4P i6i5p g3g4A e6e5a","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4A e6e5b","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4A e6e5c","bestmove":"c0e2"}
+{"history":"a3a4P i6i5p g3g4A e6e5n","bestmove":"c0e2"}
+{"history":"a3a4P i6i5p g3g4A e6e5p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4A e6e5r","bestmove":"c0e2"}
+{"history":"a3a4P i6i5p g3g4B","bestmove":"e6e5"}
+{"history":"a3a4P i6i5p g3g4B e6e5a","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4B e6e5b","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4B e6e5c","bestmove":"c0e2"}
+{"history":"a3a4P i6i5p g3g4B e6e5n","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4B e6e5p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4B e6e5r","bestmove":"c0e2"}
+{"history":"a3a4P i6i5p g3g4C","bestmove":"f9e8"}
+{"history":"a3a4P i6i5p g3g4C g9e7a","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4C g9e7b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4C g9e7c","bestmove":"d0e1"}
+{"history":"a3a4P i6i5p g3g4C g9e7n","bestmove":"g4g1"}
+{"history":"a3a4P i6i5p g3g4C g9e7p","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4C g9e7r","bestmove":"g4e4"}
+{"history":"a3a4P i6i5p g3g4N","bestmove":"g6g5"}
+{"history":"a3a4P i6i5p g3g4N g6g5a","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4N g6g5b","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4N g6g5c","bestmove":"g0e2"}
+{"history":"a3a4P i6i5p g3g4N g6g5n","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4N g6g5p","bestmove":"g4f2"}
+{"history":"a3a4P i6i5p g3g4N g6g5p g4f2","bestmove":"f9e8"}
+{"history":"a3a4P i6i5p g3g4N g6g5p g4i5","bestmove":"i9i5"}
+{"history":"a3a4P i6i5p g3g4N g6g5r","bestmove":"g4f2"}
+{"history":"a3a4P i6i5p g3g4N g6g5r g4f2","bestmove":"b9c7"}
+{"history":"a3a4P i6i5p g3g4P","bestmove":"d9e8"}
+{"history":"a3a4P i6i5p g3g4P b9c7a","bestmove":"f0e1"}
+{"history":"a3a4P i6i5p g3g4P b9c7b","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4P b9c7c","bestmove":"d0e1"}
+{"history":"a3a4P i6i5p g3g4P b9c7n","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4P b9c7p","bestmove":"d0e1"}
+{"history":"a3a4P i6i5p g3g4P b9c7r","bestmove":"b0c2"}
+{"history":"a3a4P i6i5p g3g4P c6c5a","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4P c6c5b","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4P c6c5c","bestmove":"d0e1"}
+{"history":"a3a4P i6i5p g3g4P c6c5n","bestmove":"h0g2"}
+{"history":"a3a4P i6i5p g3g4P c6c5p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4P c6c5r","bestmove":"b0c2"}
+{"history":"a3a4P i6i5p g3g4P d9e8a","bestmove":"b0c2"}
+{"history":"a3a4P i6i5p g3g4P d9e8b","bestmove":"d0e1"}
+{"history":"a3a4P i6i5p g3g4P d9e8c","bestmove":"f0e1"}
+{"history":"a3a4P i6i5p g3g4P d9e8n","bestmove":"b0c2"}
+{"history":"a3a4P i6i5p g3g4P d9e8p","bestmove":"b0c2"}
+{"history":"a3a4P i6i5p g3g4P d9e8r","bestmove":"b0c2"}
+{"history":"a3a4P i6i5p g3g4R","bestmove":"h9g7"}
+{"history":"a3a4P i6i5p g3g4R e6e5a","bestmove":"h2h9"}
+{"history":"a3a4P i6i5p g3g4R e6e5b","bestmove":"c3c4"}
+{"history":"a3a4P i6i5p g3g4R e6e5c","bestmove":"g0e2"}
+{"history":"a3a4P i6i5p g3g4R e6e5n","bestmove":"g4e4"}
+{"history":"a3a4P i6i5p g3g4R e6e5p","bestmove":"h2h9"}
+{"history":"a3a4P i6i5p g3g4R e6e5r","bestmove":"g0e2"}
+{"history":"a3a4P i6i5p g3g4R h9g7a","bestmove":"g4g6"}
+{"history":"a3a4P i6i5p g3g4R h9g7b","bestmove":"g4g6"}
+{"history":"a3a4P i6i5p g3g4R h9g7c","bestmove":"g4g6"}
+{"history":"a3a4P i6i5p g3g4R h9g7n","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4R h9g7p","bestmove":"e3e4"}
+{"history":"a3a4P i6i5p g3g4R h9g7r","bestmove":"h0g2"}
+{"history":"a3a4P i6i5p i3i4B g6g5a","bestmove":"g3g4"}
+{"history":"a3a4P i6i5p i3i4B g6g5p","bestmove":"d0e1"}
+{"history":"a3a4P i6i5p i3i4B g6g5p c3c4P","bestmove":"e6e5"}
+{"history":"a3a4P i6i5p i3i4N","bestmove":"i5i4"}
+{"history":"a3a4P i6i5r","bestmove":"h0g2"}
+{"history":"a3a4P i6i5r h0g2A","bestmove":"b7b0"}
+{"history":"a3a4P i6i5r h0g2A i5g5","bestmove":"e3e4"}
+{"history":"a3a4P i6i5r h0g2B","bestmove":"i5g5"}
+{"history":"a3a4P i6i5r h0g2B i5g5","bestmove":"e3e4"}
+{"history":"a3a4P i6i5r h0g2B i5g5 e3e4A","bestmove":"c6c5"}
+{"history":"a3a4P i6i5r h0g2B i5g5 e3e4C","bestmove":"c9e7"}
+{"history":"a3a4P i6i5r h0g2B i5g5 e3e4N","bestmove":"g5h5"}
+{"history":"a3a4P i6i5r h0g2B i5g5 e3e4P","bestmove":"c6c5"}
+{"history":"a3a4P i6i5r h0g2B i5g5 e3e4R","bestmove":"c9e7"}
+{"history":"a3a4P i6i5r h0g2C","bestmove":"c9e7"}
+{"history":"a3a4P i6i5r h0g2C i5c5","bestmove":"b0c2"}
+{"history":"a3a4P i6i5r h0g2C i5e5","bestmove":"c3c4"}
+{"history":"a3a4P i6i5r h0g2N","bestmove":"c6c5"}
+{"history":"a3a4P i6i5r h0g2N i5g5","bestmove":"b0c2"}
+{"history":"a3a4P i6i5r h0g2P","bestmove":"c6c5"}
+{"history":"a3a4P i6i5r h0g2P c6c5p","bestmove":"b0c2"}
+{"history":"a3a4P i6i5r h0g2P c9e7p","bestmove":"b0c2"}
+{"history":"a3a4P i6i5r h0g2R","bestmove":"h9g7"}
+{"history":"a3a4P i6i5r h0g2R h9g7p","bestmove":"b0c2"}
+{"history":"a3a4P i6i5r i3i4B g6g5p","bestmove":"h0g2"}
+{"history":"a3a4R","bestmove":"i6i5"}
+{"history":"a3a4R a6a5a i3i4A b9c7p","bestmove":"g3g4"}
+{"history":"a3a4R a6a5a i3i4P","bestmove":"b9c7"}
+{"history":"a3a4R a6a5n i3i4A","bestmove":"b7b0"}
+{"history":"a3a4R a6a5n i3i4P","bestmove":"b7b0"}
+{"history":"a3a4R a6a5n i3i4R","bestmove":"c6c5"}
+{"history":"a3a4R b9c7a","bestmove":"i3i4"}
+{"history":"a3a4R b9c7a i3i4B g6g5p","bestmove":"h2h9"}
+{"history":"a3a4R b9c7b","bestmove":"i3i4"}
+{"history":"a3a4R b9c7b i3i4B g6g5p","bestmove":"h2h9"}
+{"history":"a3a4R b9c7c","bestmove":"i3i4"}
+{"history":"a3a4R b9c7c i3i4B g6g5p","bestmove":"b0c2"}
+{"history":"a3a4R b9c7n","bestmove":"i3i4"}
+{"history":"a3a4R b9c7n i3i4B g6g5p","bestmove":"h2h9"}
+{"history":"a3a4R b9c7p","bestmove":"i3i4"}
+{"history":"a3a4R b9c7p g3g4P i6i5b","bestmove":"c0e2"}
+{"history":"a3a4R b9c7p i3i4A a6a5a","bestmove":"g3g4"}
+{"history":"a3a4R b9c7p i3i4B g6g5p","bestmove":"h2h9"}
+{"history":"a3a4R b9c7p i3i4N i6i5p","bestmove":"h2h9"}
+{"history":"a3a4R b9c7r","bestmove":"i3i4"}
+{"history":"a3a4R b9c7r i3i4B g6g5p","bestmove":"b0c2"}
+{"history":"a3a4R g6g5a i3i4B","bestmove":"b9c7"}
+{"history":"a3a4R g6g5n i3i4B","bestmove":"b9c7"}
+{"history":"a3a4R g6g5p i3i4B","bestmove":"b9c7"}
+{"history":"a3a4R g6g5p i3i4B b9c7a","bestmove":"h2h9"}
+{"history":"a3a4R g6g5p i3i4B b9c7b","bestmove":"h2h9"}
+{"history":"a3a4R g6g5p i3i4B b9c7c","bestmove":"b0c2"}
+{"history":"a3a4R g6g5p i3i4B b9c7n","bestmove":"h2h9"}
+{"history":"a3a4R g6g5p i3i4B b9c7p","bestmove":"h2h9"}
+{"history":"a3a4R g6g5p i3i4B b9c7r","bestmove":"b0c2"}
+{"history":"a3a4R g6g5p i3i4P i6i5n","bestmove":"i4i5"}
+{"history":"a3a4R h9i7a i3i4C","bestmove":"b9c7"}
+{"history":"a3a4R h9i7b i3i4C","bestmove":"b9c7"}
+{"history":"a3a4R h9i7c i3i4C","bestmove":"b9c7"}
+{"history":"a3a4R h9i7n i3i4C","bestmove":"b9c7"}
+{"history":"a3a4R h9i7p i3i4C","bestmove":"b9c7"}
+{"history":"a3a4R i6i5a","bestmove":"b2b9"}
+{"history":"a3a4R i6i5a c0e2P","bestmove":"b9c7"}
+{"history":"a3a4R i6i5a i3i4N","bestmove":"b9c7"}
+{"history":"a3a4R i6i5b","bestmove":"g3g4"}
+{"history":"a3a4R i6i5b g3g4A","bestmove":"b9c7"}
+{"history":"a3a4R i6i5b g3g4B","bestmove":"e6e5"}
+{"history":"a3a4R i6i5b g3g4C","bestmove":"g9e7"}
+{"history":"a3a4R i6i5b g3g4N","bestmove":"b9c7"}
+{"history":"a3a4R i6i5b g3g4P","bestmove":"b9c7"}
+{"history":"a3a4R i6i5b g3g4P b9c7p","bestmove":"c0e2"}
+{"history":"a3a4R i6i5b g3g4R","bestmove":"h9g7"}
+{"history":"a3a4R i6i5c","bestmove":"g0i2"}
+{"history":"a3a4R i6i5c g0i2C i5i2","bestmove":"h0i2"}
+{"history":"a3a4R i6i5c h0i2A","bestmove":"b9c7"}
+{"history":"a3a4R i6i5c h0i2B","bestmove":"b9c7"}
+{"history":"a3a4R i6i5c h0i2C","bestmove":"i5i2"}
+{"history":"a3a4R i6i5c h0i2C i5i2 g0i2P","bestmove":"b9c7"}
+{"history":"a3a4R i6i5c h0i2N","bestmove":"b9c7"}
+{"history":"a3a4R i6i5c h0i2P","bestmove":"b9c7"}
+{"history":"a3a4R i6i5c h0i2P b9c7r a4e4","bestmove":"g6g5"}
+{"history":"a3a4R i6i5c h0i2R","bestmove":"i5i2"}
+{"history":"a3a4R i6i5n","bestmove":"i3i4"}
+{"history":"a3a4R i6i5n i3i4A","bestmove":"b9c7"}
+{"history":"a3a4R i6i5n i3i4B","bestmove":"g6g5"}
+{"history":"a3a4R i6i5n i3i4C","bestmove":"h9i7"}
+{"history":"a3a4R i6i5n i3i4N","bestmove":"b9c7"}
+{"history":"a3a4R i6i5n i3i4P","bestmove":"g6g5"}
+{"history":"a3a4R i6i5n i3i4P g6g5p","bestmove":"i4i5"}
+{"history":"a3a4R i6i5n i3i4R","bestmove":"g6g5"}
+{"history":"a3a4R i6i5p","bestmove":"b2b9"}
+{"history":"a3a4R i6i5p i3i4N","bestmove":"b9c7"}
+{"history":"a3a4R i6i5p i3i4N b9c7p","bestmove":"h2h9"}
+{"history":"a3a4R i6i5r","bestmove":"h0g2"}
+{"history":"a3a4R i6i5r a4f4","bestmove":"e6e5"}
+{"history":"a3a4R i6i5r h0g2A i5d5","bestmove":"b0c2"}
+{"history":"a3a4R i6i5r h0g2P","bestmove":"b7b0"}
+{"history":"a3a4R i6i5r i3i4A","bestmove":"h7h0"}
+{"history":"a3a4R i6i5r i3i4B","bestmove":"b9c7"}
+{"history":"a3a4R i6i5r i3i4C","bestmove":"i5e5"}
+{"history":"a3a4R i6i5r i3i4N","bestmove":"h7h0"}
+{"history":"a3a4R i6i5r i3i4P","bestmove":"i5d5"}
+{"history":"a3a4R i6i5r i3i4P i5d5 b0c2P","bestmove":"a6a5"}
+{"history":"b0a2A a6a5c i3i4P","bestmove":"g6g5"}
+{"history":"b0a2A a6a5c i3i4R","bestmove":"h9g7"}
+{"history":"b0a2B a6a5c i3i4A","bestmove":"a5i5"}
+{"history":"b0a2B a6a5c i3i4P","bestmove":"b7b3"}
+{"history":"b0a2B a6a5c i3i4P b7b3p","bestmove":"b2b9"}
+{"history":"b0a2B a6a5c i3i4R","bestmove":"h9g7"}
+{"history":"b0a2B b7b3p i3i4P a6a5c","bestmove":"b2b9"}
+{"history":"b0a2C a6a5c i3i4A","bestmove":"a5a2"}
+{"history":"b0a2C a6a5c i3i4P","bestmove":"a5a2"}
+{"history":"b0a2C a6a5c i3i4R","bestmove":"a5a2"}
+{"history":"b0a2N a6a5c i3i4A","bestmove":"a5i5"}
+{"history":"b0a2N a6a5c i3i4P","bestmove":"g6g5"}
+{"history":"b0a2N a6a5c i3i4P g6g5p","bestmove":"c3c4"}
+{"history":"b0a2N a6a5c i3i4R","bestmove":"h9g7"}
+{"history":"b0a2N g6g5p i3i4P a6a5c","bestmove":"c3c4"}
+{"history":"b0a2P a6a5c i3i4A","bestmove":"a5i5"}
+{"history":"b0a2P a6a5c i3i4P","bestmove":"c6c5"}
+{"history":"b0a2P a6a5c i3i4P g6g5a","bestmove":"g3g4"}
+{"history":"b0a2P a6a5c i3i4P g6g5b","bestmove":"e3e4"}
+{"history":"b0a2P a6a5c i3i4P g6g5n","bestmove":"c3c4"}
+{"history":"b0a2P a6a5c i3i4P g6g5p","bestmove":"c3c4"}
+{"history":"b0a2P a6a5c i3i4P g6g5r","bestmove":"e3e4"}
+{"history":"b0a2P a6a5c i3i4R","bestmove":"h9g7"}
+{"history":"b0a2P g6g5a i3i4P a6a5c","bestmove":"g3g4"}
+{"history":"b0a2P g6g5b i3i4P a6a5c","bestmove":"e3e4"}
+{"history":"b0a2P g6g5n i3i4P a6a5c","bestmove":"c3c4"}
+{"history":"b0a2P g6g5p i3i4P a6a5c","bestmove":"c3c4"}
+{"history":"b0a2P g6g5r i3i4P a6a5c","bestmove":"e3e4"}
+{"history":"b0a2R a6a5c i3i4A","bestmove":"a5a2"}
+{"history":"b0a2R a6a5c i3i4P","bestmove":"a5a2"}
+{"history":"b0a2R a6a5c i3i4P b9c7p","bestmove":"g3g4"}
+{"history":"b0a2R a6a5c i3i4R","bestmove":"a5a2"}
+{"history":"b0a2R b9c7p i3i4P a6a5c","bestmove":"g3g4"}
+{"history":"b0c2A a6a5r i3i4A","bestmove":"h7h0"}
+{"history":"b0c2A a6a5r i3i4P","bestmove":"h7h0"}
+{"history":"b0c2A c6c5r a3a4B","bestmove":"i6i5"}
+{"history":"b0c2B a6a5r i3i4A","bestmove":"i6i5"}
+{"history":"b0c2B a6a5r i3i4P","bestmove":"a5c5"}
+{"history":"b0c2C a6a5r i3i4A","bestmove":"g6g5"}
+{"history":"b0c2C a6a5r i3i4P","bestmove":"g9e7"}
+{"history":"b0c2C c6c5r a3a4B","bestmove":"c5c3"}
+{"history":"b0c2N a6a5r i3i4A","bestmove":"a5c5"}
+{"history":"b0c2N a6a5r i3i4P","bestmove":"g6g5"}
+{"history":"b0c2N c6c5r a3a4B","bestmove":"i6i5"}
+{"history":"b0c2P a6a5r a3a4N","bestmove":"i6i5"}
+{"history":"b0c2P a6a5r i3i4A","bestmove":"g6g5"}
+{"history":"b0c2P a6a5r i3i4A i6i5p","bestmove":"a3a4"}
+{"history":"b0c2P a6a5r i3i4P","bestmove":"g6g5"}
+{"history":"b0c2P a6a5r i3i4P g6g5p","bestmove":"h0g2"}
+{"history":"b0c2P a6a5r i3i4P g9e7p","bestmove":"h0g2"}
+{"history":"b0c2P a6a5r i3i4R","bestmove":"h7h0"}
+{"history":"b0c2P c6c5r a3a4B","bestmove":"i6i5"}
+{"history":"b0c2P g6g5p i3i4P a6a5r","bestmove":"h0g2"}
+{"history":"b0c2P g9e7p i3i4P a6a5r","bestmove":"h0g2"}
+{"history":"b0c2P i6i5p i3i4A a6a5r","bestmove":"a3a4"}
+{"history":"b0c2R a6a5r i3i4A","bestmove":"b9c7"}
+{"history":"b0c2R a6a5r i3i4P","bestmove":"b9c7"}
+{"history":"b0c2R a6a5r i3i4P b9c7p","bestmove":"h0g2"}
+{"history":"b0c2R b9c7p i3i4P a6a5r","bestmove":"h0g2"}
+{"history":"b0c2R c6c5r a3a4B","bestmove":"i6i5"}
+{"history":"c0a2A a6a5c a3a4N","bestmove":"a5i5"}
+{"history":"c0a2B a6a5c a3a4N","bestmove":"a5i5"}
+{"history":"c0a2B a6a5c i3i4A","bestmove":"a5i5"}
+{"history":"c0a2C a6a5c a3a4N","bestmove":"a5a2"}
+{"history":"c0a2C a6a5c i3i4A","bestmove":"a5a2"}
+{"history":"c0a2N a6a5c i3i4A","bestmove":"a5i5"}
+{"history":"c0a2P a6a5c a3a4N","bestmove":"a5i5"}
+{"history":"c0a2P a6a5c i3i4A","bestmove":"a5i5"}
+{"history":"c0a2R a6a5c a3a4N","bestmove":"a5a2"}
+{"history":"c0a2R a6a5c i3i4A","bestmove":"b9c7"}
+{"history":"c0e2A c6c5c a3a4B","bestmove":"i6i5"}
+{"history":"c0e2C c6c5c a3a4B","bestmove":"f9e8"}
+{"history":"c0e2N c6c5c a3a4B","bestmove":"i6i5"}
+{"history":"c0e2P c6c5c a3a4B","bestmove":"i6i5"}
+{"history":"c0e2P i6i5a a3a4R","bestmove":"b9c7"}
+{"history":"c0e2R c6c5c a3a4B","bestmove":"c5e5"}
+{"history":"c3c4A a6a5a i3i4P","bestmove":"c6c5"}
+{"history":"c3c4A a6a5a i3i4P c6c5b","bestmove":"e3e4"}
+{"history":"c3c4A a6a5a i3i4P c6c5c","bestmove":"d0e1"}
+{"history":"c3c4A a6a5a i3i4P c6c5n","bestmove":"g3g4"}
+{"history":"c3c4A a6a5a i3i4P c6c5p","bestmove":"a3a4"}
+{"history":"c3c4A a6a5a i3i4P c6c5r","bestmove":"b0c2"}
+{"history":"c3c4A a6a5b a3a4N","bestmove":"i6i5"}
+{"history":"c3c4A a6a5b i3i4A","bestmove":"c6c5"}
+{"history":"c3c4A a6a5b i3i4P","bestmove":"c6c5"}
+{"history":"c3c4A a6a5b i3i4P c6c5a","bestmove":"a3a4"}
+{"history":"c3c4A a6a5b i3i4P c6c5c","bestmove":"d0e1"}
+{"history":"c3c4A a6a5b i3i4P c6c5n","bestmove":"g3g4"}
+{"history":"c3c4A a6a5b i3i4P c6c5p","bestmove":"g3g4"}
+{"history":"c3c4A a6a5b i3i4P c6c5r","bestmove":"b0c2"}
+{"history":"c3c4A a6a5b i3i4R","bestmove":"h9g7"}
+{"history":"c3c4A a6a5p i3i4P","bestmove":"c6c5"}
+{"history":"c3c4A a6a5p i3i4P e6e5a","bestmove":"e3e4"}
+{"history":"c3c4A a6a5p i3i4P e6e5b","bestmove":"g3g4"}
+{"history":"c3c4A a6a5p i3i4P e6e5c","bestmove":"g0e2"}
+{"history":"c3c4A a6a5p i3i4P e6e5n","bestmove":"g0e2"}
+{"history":"c3c4A a6a5p i3i4P e6e5p","bestmove":"g3g4"}
+{"history":"c3c4A a6a5p i3i4P e6e5r","bestmove":"g0e2"}
+{"history":"c3c4A a6a5p i3i4P g6g5a","bestmove":"e3e4"}
+{"history":"c3c4A a6a5p i3i4P g6g5b","bestmove":"e3e4"}
+{"history":"c3c4A a6a5p i3i4P g6g5c","bestmove":"f0e1"}
+{"history":"c3c4A a6a5p i3i4P g6g5n","bestmove":"b0c2"}
+{"history":"c3c4A a6a5p i3i4P g6g5p","bestmove":"e3e4"}
+{"history":"c3c4A a6a5p i3i4P g6g5r","bestmove":"h0g2"}
+{"history":"c3c4A a6a5r a3a4N","bestmove":"b7b0"}
+{"history":"c3c4A c6c5a i3i4P a6a5b","bestmove":"a3a4"}
+{"history":"c3c4A c6c5b i3i4P a6a5a","bestmove":"e3e4"}
+{"history":"c3c4A c6c5c i3i4P a6a5a","bestmove":"d0e1"}
+{"history":"c3c4A c6c5c i3i4P a6a5b","bestmove":"d0e1"}
+{"history":"c3c4A c6c5n a3a4B","bestmove":"i6i5"}
+{"history":"c3c4A c6c5n i3i4P a6a5a","bestmove":"g3g4"}
+{"history":"c3c4A c6c5n i3i4P a6a5b","bestmove":"g3g4"}
+{"history":"c3c4A c6c5p i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4A c6c5p i3i4P a6a5b","bestmove":"g3g4"}
+{"history":"c3c4A c6c5r i3i4P a6a5a","bestmove":"b0c2"}
+{"history":"c3c4A c6c5r i3i4P a6a5b","bestmove":"b0c2"}
+{"history":"c3c4A e6e5a i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4A e6e5b i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4A e6e5c i3i4P a6a5p","bestmove":"g0e2"}
+{"history":"c3c4A e6e5n i3i4P a6a5p","bestmove":"g0e2"}
+{"history":"c3c4A e6e5p i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4A e6e5r i3i4P a6a5p","bestmove":"g0e2"}
+{"history":"c3c4A g6g5a i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4A g6g5b i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4A g6g5c i3i4P a6a5p","bestmove":"f0e1"}
+{"history":"c3c4A g6g5n i3i4P a6a5p","bestmove":"b0c2"}
+{"history":"c3c4A g6g5p i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4A g6g5r i3i4P a6a5p","bestmove":"h0g2"}
+{"history":"c3c4A i6i5p a3a4A","bestmove":"a6a5"}
+{"history":"c3c4A i6i5p a3a4P","bestmove":"g6g5"}
+{"history":"c3c4B a6a5a i3i4A","bestmove":"e6e5"}
+{"history":"c3c4B a6a5a i3i4P","bestmove":"e6e5"}
+{"history":"c3c4B a6a5a i3i4P e6e5b","bestmove":"g3g4"}
+{"history":"c3c4B a6a5a i3i4P e6e5c","bestmove":"g0e2"}
+{"history":"c3c4B a6a5a i3i4P e6e5n","bestmove":"a3a4"}
+{"history":"c3c4B a6a5a i3i4P e6e5p","bestmove":"g3g4"}
+{"history":"c3c4B a6a5a i3i4P e6e5r","bestmove":"g0e2"}
+{"history":"c3c4B a6a5b a3a4N","bestmove":"e6e5"}
+{"history":"c3c4B a6a5b i3i4A","bestmove":"e6e5"}
+{"history":"c3c4B a6a5b i3i4A e6e5p","bestmove":"g3g4"}
+{"history":"c3c4B a6a5b i3i4P","bestmove":"e6e5"}
+{"history":"c3c4B a6a5b i3i4P e6e5a","bestmove":"g3g4"}
+{"history":"c3c4B a6a5b i3i4P e6e5c","bestmove":"g0e2"}
+{"history":"c3c4B a6a5b i3i4P e6e5n","bestmove":"a3a4"}
+{"history":"c3c4B a6a5b i3i4P e6e5p","bestmove":"g3g4"}
+{"history":"c3c4B a6a5b i3i4P e6e5r","bestmove":"g0e2"}
+{"history":"c3c4B a6a5b i3i4R","bestmove":"e6e5"}
+{"history":"c3c4B a6a5p a3a4A i6i5p","bestmove":"c4e6"}
+{"history":"c3c4B a6a5p i3i4A","bestmove":"e6e5"}
+{"history":"c3c4B a6a5p i3i4P","bestmove":"e6e5"}
+{"history":"c3c4B a6a5p i3i4P e6e5a","bestmove":"g3g4"}
+{"history":"c3c4B a6a5p i3i4P e6e5b","bestmove":"g3g4"}
+{"history":"c3c4B a6a5p i3i4P e6e5c","bestmove":"g0e2"}
+{"history":"c3c4B a6a5p i3i4P e6e5n","bestmove":"e3e4"}
+{"history":"c3c4B a6a5p i3i4P e6e5p","bestmove":"g3g4"}
+{"history":"c3c4B a6a5p i3i4P e6e5r","bestmove":"g0e2"}
+{"history":"c3c4B a6a5r a3a4N","bestmove":"b7b0"}
+{"history":"c3c4B e6e5a i3i4P a6a5b","bestmove":"g3g4"}
+{"history":"c3c4B e6e5a i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4B e6e5b i3i4P a6a5a","bestmove":"g3g4"}
+{"history":"c3c4B e6e5b i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4B e6e5c i3i4P a6a5a","bestmove":"g0e2"}
+{"history":"c3c4B e6e5c i3i4P a6a5b","bestmove":"g0e2"}
+{"history":"c3c4B e6e5c i3i4P a6a5p","bestmove":"g0e2"}
+{"history":"c3c4B e6e5n i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4B e6e5n i3i4P a6a5b","bestmove":"a3a4"}
+{"history":"c3c4B e6e5n i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4B e6e5p a3a4A i6i5p","bestmove":"c4a6"}
+{"history":"c3c4B e6e5p i3i4A a6a5b","bestmove":"g3g4"}
+{"history":"c3c4B e6e5p i3i4P a6a5a","bestmove":"g3g4"}
+{"history":"c3c4B e6e5p i3i4P a6a5b","bestmove":"g3g4"}
+{"history":"c3c4B e6e5p i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4B e6e5r i3i4P a6a5a","bestmove":"g0e2"}
+{"history":"c3c4B e6e5r i3i4P a6a5b","bestmove":"g0e2"}
+{"history":"c3c4B e6e5r i3i4P a6a5p","bestmove":"g0e2"}
+{"history":"c3c4B i6i5a a3a4A","bestmove":"e6e5"}
+{"history":"c3c4B i6i5p a3a4A","bestmove":"e6e5"}
+{"history":"c3c4B i6i5p a3a4A a6a5p","bestmove":"c4e6"}
+{"history":"c3c4B i6i5p a3a4A e6e5p","bestmove":"c4a6"}
+{"history":"c3c4B i6i5p a3a4P","bestmove":"e6e5"}
+{"history":"c3c4C a6a5a i3i4A","bestmove":"c9e7"}
+{"history":"c3c4C a6a5a i3i4P","bestmove":"d9e8"}
+{"history":"c3c4C a6a5a i3i4P d9e8p","bestmove":"a3a4"}
+{"history":"c3c4C a6a5b a3a4N","bestmove":"d9e8"}
+{"history":"c3c4C a6a5b i3i4A","bestmove":"c9e7"}
+{"history":"c3c4C a6a5b i3i4P","bestmove":"c9e7"}
+{"history":"c3c4C a6a5b i3i4P c9e7p","bestmove":"a3a4"}
+{"history":"c3c4C a6a5b i3i4R","bestmove":"c9e7"}
+{"history":"c3c4C a6a5p i3i4A","bestmove":"d9e8"}
+{"history":"c3c4C a6a5p i3i4P","bestmove":"d9e8"}
+{"history":"c3c4C a6a5p i3i4P c9e7a","bestmove":"g3g4"}
+{"history":"c3c4C a6a5p i3i4P c9e7b","bestmove":"e3e4"}
+{"history":"c3c4C a6a5p i3i4P c9e7c","bestmove":"f0e1"}
+{"history":"c3c4C a6a5p i3i4P c9e7n","bestmove":"c4c1"}
+{"history":"c3c4C a6a5p i3i4P c9e7p","bestmove":"g3g4"}
+{"history":"c3c4C a6a5p i3i4P c9e7r","bestmove":"c4e4"}
+{"history":"c3c4C a6a5r a3a4N","bestmove":"c9e7"}
+{"history":"c3c4C c6c5n a3a4B","bestmove":"c9e7"}
+{"history":"c3c4C c9e7a a3a4A i6i5p","bestmove":"g3g4"}
+{"history":"c3c4C c9e7a i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4C c9e7b a3a4A i6i5p","bestmove":"e3e4"}
+{"history":"c3c4C c9e7b i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4C c9e7c a3a4A i6i5p","bestmove":"f0e1"}
+{"history":"c3c4C c9e7c i3i4P a6a5p","bestmove":"f0e1"}
+{"history":"c3c4C c9e7n a3a4A i6i5p","bestmove":"b0c2"}
+{"history":"c3c4C c9e7n i3i4P a6a5p","bestmove":"c4c1"}
+{"history":"c3c4C c9e7p a3a4A i6i5p","bestmove":"g3g4"}
+{"history":"c3c4C c9e7p i3i4P a6a5b","bestmove":"a3a4"}
+{"history":"c3c4C c9e7p i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4C c9e7r a3a4A i6i5p","bestmove":"c4e4"}
+{"history":"c3c4C c9e7r i3i4P a6a5p","bestmove":"c4e4"}
+{"history":"c3c4C d9e8p i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4C i6i5a a3a4A","bestmove":"c9e7"}
+{"history":"c3c4C i6i5p a3a4A","bestmove":"d9e8"}
+{"history":"c3c4C i6i5p a3a4A c9e7a","bestmove":"g3g4"}
+{"history":"c3c4C i6i5p a3a4A c9e7b","bestmove":"e3e4"}
+{"history":"c3c4C i6i5p a3a4A c9e7c","bestmove":"f0e1"}
+{"history":"c3c4C i6i5p a3a4A c9e7n","bestmove":"b0c2"}
+{"history":"c3c4C i6i5p a3a4A c9e7p","bestmove":"g3g4"}
+{"history":"c3c4C i6i5p a3a4A c9e7r","bestmove":"c4e4"}
+{"history":"c3c4C i6i5p a3a4P","bestmove":"d9e8"}
+{"history":"c3c4N a6a5a i3i4A","bestmove":"c6c5"}
+{"history":"c3c4N a6a5a i3i4P","bestmove":"c6c5"}
+{"history":"c3c4N a6a5a i3i4P c6c5b","bestmove":"a3a4"}
+{"history":"c3c4N a6a5a i3i4P c6c5c","bestmove":"c0e2"}
+{"history":"c3c4N a6a5a i3i4P c6c5n","bestmove":"g3g4"}
+{"history":"c3c4N a6a5a i3i4P c6c5p","bestmove":"c4d2"}
+{"history":"c3c4N a6a5a i3i4P c6c5r","bestmove":"c4d2"}
+{"history":"c3c4N a6a5b a3a4N","bestmove":"i6i5"}
+{"history":"c3c4N a6a5b i3i4A","bestmove":"c6c5"}
+{"history":"c3c4N a6a5b i3i4P","bestmove":"c6c5"}
+{"history":"c3c4N a6a5b i3i4P c6c5a","bestmove":"g3g4"}
+{"history":"c3c4N a6a5b i3i4P c6c5c","bestmove":"c0e2"}
+{"history":"c3c4N a6a5b i3i4P c6c5n","bestmove":"g3g4"}
+{"history":"c3c4N a6a5b i3i4P c6c5p","bestmove":"c4d2"}
+{"history":"c3c4N a6a5b i3i4P c6c5r","bestmove":"c4d2"}
+{"history":"c3c4N a6a5b i3i4R","bestmove":"h9g7"}
+{"history":"c3c4N a6a5p i3i4A","bestmove":"i6i5"}
+{"history":"c3c4N a6a5p i3i4P","bestmove":"c6c5"}
+{"history":"c3c4N a6a5p i3i4P c6c5a","bestmove":"g3g4"}
+{"history":"c3c4N a6a5p i3i4P c6c5b","bestmove":"g3g4"}
+{"history":"c3c4N a6a5p i3i4P c6c5c","bestmove":"c0e2"}
+{"history":"c3c4N a6a5p i3i4P c6c5n","bestmove":"g3g4"}
+{"history":"c3c4N a6a5p i3i4P c6c5p","bestmove":"c4d2"}
+{"history":"c3c4N a6a5p i3i4P c6c5r","bestmove":"c4d2"}
+{"history":"c3c4N a6a5r a3a4N","bestmove":"a5d5"}
+{"history":"c3c4N c6c5a a3a4A i6i5p","bestmove":"g3g4"}
+{"history":"c3c4N c6c5a i3i4P a6a5b","bestmove":"g3g4"}
+{"history":"c3c4N c6c5a i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4N c6c5b a3a4A i6i5p","bestmove":"g3g4"}
+{"history":"c3c4N c6c5b i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4N c6c5b i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4N c6c5c a3a4A i6i5p","bestmove":"c0e2"}
+{"history":"c3c4N c6c5c i3i4P a6a5a","bestmove":"c0e2"}
+{"history":"c3c4N c6c5c i3i4P a6a5b","bestmove":"c0e2"}
+{"history":"c3c4N c6c5c i3i4P a6a5p","bestmove":"c0e2"}
+{"history":"c3c4N c6c5n a3a4A i6i5p","bestmove":"g3g4"}
+{"history":"c3c4N c6c5n a3a4B","bestmove":"i6i5"}
+{"history":"c3c4N c6c5n i3i4P a6a5a","bestmove":"g3g4"}
+{"history":"c3c4N c6c5n i3i4P a6a5b","bestmove":"g3g4"}
+{"history":"c3c4N c6c5n i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4N c6c5p a3a4A i6i5p","bestmove":"c4d2"}
+{"history":"c3c4N c6c5p i3i4P a6a5a","bestmove":"c4d2"}
+{"history":"c3c4N c6c5p i3i4P a6a5b","bestmove":"c4d2"}
+{"history":"c3c4N c6c5p i3i4P a6a5p","bestmove":"c4d2"}
+{"history":"c3c4N c6c5r a3a4A i6i5p","bestmove":"a4b3"}
+{"history":"c3c4N c6c5r i3i4P a6a5a","bestmove":"c4d2"}
+{"history":"c3c4N c6c5r i3i4P a6a5b","bestmove":"c4d2"}
+{"history":"c3c4N c6c5r i3i4P a6a5p","bestmove":"c4d2"}
+{"history":"c3c4N i6i5a a3a4A","bestmove":"c6c5"}
+{"history":"c3c4N i6i5p a3a4A","bestmove":"c6c5"}
+{"history":"c3c4N i6i5p a3a4A c6c5a","bestmove":"g3g4"}
+{"history":"c3c4N i6i5p a3a4A c6c5b","bestmove":"g3g4"}
+{"history":"c3c4N i6i5p a3a4A c6c5c","bestmove":"c0e2"}
+{"history":"c3c4N i6i5p a3a4A c6c5n","bestmove":"g3g4"}
+{"history":"c3c4N i6i5p a3a4A c6c5p","bestmove":"c4d2"}
+{"history":"c3c4N i6i5p a3a4A c6c5r","bestmove":"a4b3"}
+{"history":"c3c4N i6i5p a3a4P","bestmove":"g6g5"}
+{"history":"c3c4P a6a5a a3a4A i6i5p","bestmove":"f0e1"}
+{"history":"c3c4P a6a5a i3i4A","bestmove":"i6i5"}
+{"history":"c3c4P a6a5a i3i4P","bestmove":"g6g5"}
+{"history":"c3c4P a6a5a i3i4P f9e8b","bestmove":"a3a4"}
+{"history":"c3c4P a6a5a i3i4P f9e8c","bestmove":"d0e1"}
+{"history":"c3c4P a6a5a i3i4P f9e8n","bestmove":"a3a4"}
+{"history":"c3c4P a6a5a i3i4P f9e8p","bestmove":"a3a4"}
+{"history":"c3c4P a6a5a i3i4P f9e8r","bestmove":"h0g2"}
+{"history":"c3c4P a6a5a i3i4P g6g5p","bestmove":"e3e4"}
+{"history":"c3c4P a6a5b a3a4A i6i5p","bestmove":"d0e1"}
+{"history":"c3c4P a6a5b a3a4N","bestmove":"i6i5"}
+{"history":"c3c4P a6a5b a3a4N i6i5p","bestmove":"g3g4"}
+{"history":"c3c4P a6a5b i3i4A","bestmove":"i6i5"}
+{"history":"c3c4P a6a5b i3i4A g6g5p","bestmove":"e3e4"}
+{"history":"c3c4P a6a5b i3i4A i6i5p","bestmove":"g3g4"}
+{"history":"c3c4P a6a5b i3i4P","bestmove":"g6g5"}
+{"history":"c3c4P a6a5b i3i4P g6g5a","bestmove":"e3e4"}
+{"history":"c3c4P a6a5b i3i4P g6g5b","bestmove":"e3e4"}
+{"history":"c3c4P a6a5b i3i4P g6g5c","bestmove":"f0e1"}
+{"history":"c3c4P a6a5b i3i4P g6g5n","bestmove":"a3a4"}
+{"history":"c3c4P a6a5b i3i4P g6g5p","bestmove":"e3e4"}
+{"history":"c3c4P a6a5b i3i4P g6g5r","bestmove":"e3e4"}
+{"history":"c3c4P a6a5b i3i4R","bestmove":"h9g7"}
+{"history":"c3c4P a6a5b i3i4R h9g7p","bestmove":"g0e2"}
+{"history":"c3c4P a6a5c a3a4A i6i5p","bestmove":"b0a2"}
+{"history":"c3c4P a6a5n a3a4A i6i5p","bestmove":"b2b5"}
+{"history":"c3c4P a6a5p a3a4A i6i5p","bestmove":"g3g4"}
+{"history":"c3c4P a6a5p a3a4A i6i5p f0e1P","bestmove":"d9e8"}
+{"history":"c3c4P a6a5p a3a4N i6i5p","bestmove":"a4c3"}
+{"history":"c3c4P a6a5p f0e1P i6i5p a3a4A","bestmove":"d9e8"}
+{"history":"c3c4P a6a5p i3i4A","bestmove":"i6i5"}
+{"history":"c3c4P a6a5p i3i4P","bestmove":"f9e8"}
+{"history":"c3c4P a6a5p i3i4P f9e8a","bestmove":"h0g2"}
+{"history":"c3c4P a6a5p i3i4P f9e8b","bestmove":"f0e1"}
+{"history":"c3c4P a6a5p i3i4P f9e8c","bestmove":"d0e1"}
+{"history":"c3c4P a6a5p i3i4P f9e8n","bestmove":"h0g2"}
+{"history":"c3c4P a6a5p i3i4P f9e8p","bestmove":"h0g2"}
+{"history":"c3c4P a6a5p i3i4P f9e8r","bestmove":"h0g2"}
+{"history":"c3c4P a6a5p i3i4P g6g5a","bestmove":"e3e4"}
+{"history":"c3c4P a6a5p i3i4P g6g5b","bestmove":"e3e4"}
+{"history":"c3c4P a6a5p i3i4P g6g5c","bestmove":"f0e1"}
+{"history":"c3c4P a6a5p i3i4P g6g5n","bestmove":"b0c2"}
+{"history":"c3c4P a6a5p i3i4P g6g5p","bestmove":"e3e4"}
+{"history":"c3c4P a6a5p i3i4P g6g5r","bestmove":"h0g2"}
+{"history":"c3c4P a6a5p i3i4P h9g7a","bestmove":"d0e1"}
+{"history":"c3c4P a6a5p i3i4P h9g7b","bestmove":"g3g4"}
+{"history":"c3c4P a6a5p i3i4P h9g7c","bestmove":"f0e1"}
+{"history":"c3c4P a6a5p i3i4P h9g7n","bestmove":"g3g4"}
+{"history":"c3c4P a6a5p i3i4P h9g7p","bestmove":"f0e1"}
+{"history":"c3c4P a6a5p i3i4P h9g7r","bestmove":"h0g2"}
+{"history":"c3c4P a6a5r a3a4A i6i5p","bestmove":"b0c2"}
+{"history":"c3c4P a6a5r a3a4N","bestmove":"b7b0"}
+{"history":"c3c4P c6c5n a3a4B","bestmove":"c5a4"}
+{"history":"c3c4P f9e8a i3i4P a6a5p","bestmove":"h0g2"}
+{"history":"c3c4P f9e8b i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4P f9e8b i3i4P a6a5p","bestmove":"f0e1"}
+{"history":"c3c4P f9e8c i3i4P a6a5a","bestmove":"d0e1"}
+{"history":"c3c4P f9e8c i3i4P a6a5p","bestmove":"d0e1"}
+{"history":"c3c4P f9e8n i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4P f9e8n i3i4P a6a5p","bestmove":"h0g2"}
+{"history":"c3c4P f9e8p i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4P f9e8p i3i4P a6a5p","bestmove":"h0g2"}
+{"history":"c3c4P f9e8r i3i4P a6a5a","bestmove":"h0g2"}
+{"history":"c3c4P f9e8r i3i4P a6a5p","bestmove":"h0g2"}
+{"history":"c3c4P g6g5a i3i4P a6a5b","bestmove":"e3e4"}
+{"history":"c3c4P g6g5a i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4P g6g5b i3i4P a6a5b","bestmove":"e3e4"}
+{"history":"c3c4P g6g5b i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4P g6g5c i3i4P a6a5b","bestmove":"f0e1"}
+{"history":"c3c4P g6g5c i3i4P a6a5p","bestmove":"f0e1"}
+{"history":"c3c4P g6g5n i3i4P a6a5b","bestmove":"a3a4"}
+{"history":"c3c4P g6g5n i3i4P a6a5p","bestmove":"b0c2"}
+{"history":"c3c4P g6g5p a3a4P i6i5p e3e4P","bestmove":"d9e8"}
+{"history":"c3c4P g6g5p a3a4P i6i5p i3i4B","bestmove":"e6e5"}
+{"history":"c3c4P g6g5p e3e4P i6i5p a3a4P","bestmove":"d9e8"}
+{"history":"c3c4P g6g5p i3i4A a6a5b","bestmove":"e3e4"}
+{"history":"c3c4P g6g5p i3i4B i6i5p a3a4P","bestmove":"e6e5"}
+{"history":"c3c4P g6g5p i3i4P a6a5a","bestmove":"e3e4"}
+{"history":"c3c4P g6g5p i3i4P a6a5b","bestmove":"e3e4"}
+{"history":"c3c4P g6g5p i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4P g6g5r i3i4P a6a5b","bestmove":"e3e4"}
+{"history":"c3c4P g6g5r i3i4P a6a5p","bestmove":"h0g2"}
+{"history":"c3c4P h9g7a i3i4P a6a5p","bestmove":"d0e1"}
+{"history":"c3c4P h9g7b i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4P h9g7c i3i4P a6a5p","bestmove":"f0e1"}
+{"history":"c3c4P h9g7n i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4P h9g7p i3i4P a6a5p","bestmove":"f0e1"}
+{"history":"c3c4P h9g7p i3i4R a6a5b","bestmove":"g0e2"}
+{"history":"c3c4P h9g7r i3i4P a6a5p","bestmove":"h0g2"}
+{"history":"c3c4P i6i5a a3a4A","bestmove":"a6a5"}
+{"history":"c3c4P i6i5p a3a4A","bestmove":"a6a5"}
+{"history":"c3c4P i6i5p a3a4A a6a5a","bestmove":"f0e1"}
+{"history":"c3c4P i6i5p a3a4A a6a5b","bestmove":"d0e1"}
+{"history":"c3c4P i6i5p a3a4A a6a5c","bestmove":"b0a2"}
+{"history":"c3c4P i6i5p a3a4A a6a5n","bestmove":"b2b5"}
+{"history":"c3c4P i6i5p a3a4A a6a5p","bestmove":"g3g4"}
+{"history":"c3c4P i6i5p a3a4A a6a5p f0e1P","bestmove":"d9e8"}
+{"history":"c3c4P i6i5p a3a4A a6a5r","bestmove":"b0c2"}
+{"history":"c3c4P i6i5p a3a4N a6a5b","bestmove":"g3g4"}
+{"history":"c3c4P i6i5p a3a4N a6a5p","bestmove":"a4c3"}
+{"history":"c3c4P i6i5p a3a4P","bestmove":"g6g5"}
+{"history":"c3c4P i6i5p a3a4P g6g5p e3e4P","bestmove":"d9e8"}
+{"history":"c3c4P i6i5p a3a4P g6g5p i3i4B","bestmove":"e6e5"}
+{"history":"c3c4P i6i5p e3e4P g6g5p a3a4P","bestmove":"d9e8"}
+{"history":"c3c4P i6i5p f0e1P a6a5p a3a4A","bestmove":"d9e8"}
+{"history":"c3c4P i6i5p i3i4A a6a5b","bestmove":"g3g4"}
+{"history":"c3c4P i6i5p i3i4B g6g5p a3a4P","bestmove":"e6e5"}
+{"history":"c3c4R a6a5a i3i4A","bestmove":"b9c7"}
+{"history":"c3c4R a6a5a i3i4P","bestmove":"b9c7"}
+{"history":"c3c4R a6a5a i3i4P e6e5p","bestmove":"a3a4"}
+{"history":"c3c4R a6a5b a3a4N","bestmove":"i6i5"}
+{"history":"c3c4R a6a5b i3i4A","bestmove":"b9c7"}
+{"history":"c3c4R a6a5b i3i4P","bestmove":"b9c7"}
+{"history":"c3c4R a6a5b i3i4P b9c7p","bestmove":"e3e4"}
+{"history":"c3c4R a6a5b i3i4R","bestmove":"b9c7"}
+{"history":"c3c4R a6a5p a3a4A i6i5p","bestmove":"b2b9"}
+{"history":"c3c4R a6a5p i3i4A","bestmove":"e6e5"}
+{"history":"c3c4R a6a5p i3i4P","bestmove":"b9c7"}
+{"history":"c3c4R a6a5p i3i4P b9c7a","bestmove":"c4c6"}
+{"history":"c3c4R a6a5p i3i4P b9c7b","bestmove":"c4c6"}
+{"history":"c3c4R a6a5p i3i4P b9c7c","bestmove":"c4c6"}
+{"history":"c3c4R a6a5p i3i4P b9c7n","bestmove":"e3e4"}
+{"history":"c3c4R a6a5p i3i4P b9c7p","bestmove":"e3e4"}
+{"history":"c3c4R a6a5p i3i4P b9c7r","bestmove":"b0c2"}
+{"history":"c3c4R a6a5p i3i4P e6e5a","bestmove":"b2b9"}
+{"history":"c3c4R a6a5p i3i4P e6e5b","bestmove":"g3g4"}
+{"history":"c3c4R a6a5p i3i4P e6e5c","bestmove":"c0e2"}
+{"history":"c3c4R a6a5p i3i4P e6e5n","bestmove":"c4e4"}
+{"history":"c3c4R a6a5p i3i4P e6e5p","bestmove":"b2b9"}
+{"history":"c3c4R a6a5p i3i4P e6e5r","bestmove":"c0e2"}
+{"history":"c3c4R a6a5r a3a4N","bestmove":"b7b0"}
+{"history":"c3c4R b9c7a i3i4P a6a5p","bestmove":"c4c6"}
+{"history":"c3c4R b9c7b i3i4P a6a5p","bestmove":"c4c6"}
+{"history":"c3c4R b9c7c i3i4P a6a5p","bestmove":"c4c6"}
+{"history":"c3c4R b9c7n i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4R b9c7p i3i4P a6a5b","bestmove":"e3e4"}
+{"history":"c3c4R b9c7p i3i4P a6a5p","bestmove":"e3e4"}
+{"history":"c3c4R b9c7r i3i4P a6a5p","bestmove":"b0c2"}
+{"history":"c3c4R c6c5n a3a4B","bestmove":"c5d7"}
+{"history":"c3c4R e6e5a i3i4P a6a5p","bestmove":"b2b9"}
+{"history":"c3c4R e6e5b i3i4P a6a5p","bestmove":"g3g4"}
+{"history":"c3c4R e6e5c i3i4P a6a5p","bestmove":"c0e2"}
+{"history":"c3c4R e6e5n i3i4P a6a5p","bestmove":"c4e4"}
+{"history":"c3c4R e6e5p i3i4P a6a5a","bestmove":"a3a4"}
+{"history":"c3c4R e6e5p i3i4P a6a5p","bestmove":"b2b9"}
+{"history":"c3c4R e6e5r i3i4P a6a5p","bestmove":"c0e2"}
+{"history":"c3c4R i6i5a a3a4A","bestmove":"e6e5"}
+{"history":"c3c4R i6i5p a3a4A","bestmove":"e6e5"}
+{"history":"c3c4R i6i5p a3a4A a6a5p","bestmove":"b2b9"}
+{"history":"c3c4R i6i5p a3a4P","bestmove":"b9c7"}
+{"history":"d0e1P a6a5p g3g4P i6i5p i3i4A","bestmove":"f9e8"}
+{"history":"d0e1P a6a5p i3i4A i6i5p g3g4P","bestmove":"f9e8"}
+{"history":"d0e1P c6c5c a3a4B","bestmove":"i6i5"}
+{"history":"d0e1P c6c5c a3a4B g6g5p","bestmove":"i3i4"}
+{"history":"d0e1P c6c5c a3a4B i6i5p","bestmove":"c0e2"}
+{"history":"d0e1P g6g5p a3a4B c6c5c","bestmove":"i3i4"}
+{"history":"d0e1P i6i5p a3a4B c6c5c","bestmove":"c0e2"}
+{"history":"d0e1P i6i5p g3g4P a6a5p i3i4A","bestmove":"f9e8"}
+{"history":"d0e1P i6i5p i3i4A a6a5p g3g4P","bestmove":"f9e8"}
+{"history":"e3e4A a6a5p i3i4B g6g5b","bestmove":"c3c4"}
+{"history":"e3e4A c6c5b a3a4B","bestmove":"i6i5"}
+{"history":"e3e4A c6c5b a3a4B i6i5p","bestmove":"g3g4"}
+{"history":"e3e4B c6c5b a3a4B","bestmove":"i6i5"}
+{"history":"e3e4C c6c5b a3a4B","bestmove":"g9e7"}
+{"history":"e3e4N a6a5p i3i4B g6g5b","bestmove":"d0e1"}
+{"history":"e3e4N c6c5b a3a4B","bestmove":"i6i5"}
+{"history":"e3e4N c6c5b a3a4B i6i5p","bestmove":"f0e1"}
+{"history":"e3e4P a6a5a i3i4B g6g5b","bestmove":"c3c4"}
+{"history":"e3e4P a6a5c i3i4B g6g5b","bestmove":"c0a2"}
+{"history":"e3e4P a6a5n i3i4B g6g5b","bestmove":"a3a4"}
+{"history":"e3e4P a6a5p g3g4P c6c5p i3i4P","bestmove":"f9e8"}
+{"history":"e3e4P a6a5p i3i4B g6g5b","bestmove":"c3c4"}
+{"history":"e3e4P a6a5p i3i4P c6c5p g3g4P","bestmove":"f9e8"}
+{"history":"e3e4P a6a5r i3i4B g6g5b","bestmove":"b0c2"}
+{"history":"e3e4P c6c5b a3a4B","bestmove":"i6i5"}
+{"history":"e3e4P c6c5b a3a4B i6i5a","bestmove":"g3g4"}
+{"history":"e3e4P c6c5b a3a4B i6i5c","bestmove":"g0i2"}
+{"history":"e3e4P c6c5b a3a4B i6i5n","bestmove":"i3i4"}
+{"history":"e3e4P c6c5b a3a4B i6i5p","bestmove":"g3g4"}
+{"history":"e3e4P c6c5b a3a4B i6i5r","bestmove":"h0g2"}
+{"history":"e3e4P c6c5p g3g4P a6a5p i3i4P","bestmove":"f9e8"}
+{"history":"e3e4P c6c5p i3i4P a6a5p g3g4P","bestmove":"f9e8"}
+{"history":"e3e4P c6c5r a3a4B","bestmove":"b7b0"}
+{"history":"e3e4R c6c5b a3a4B","bestmove":"g6g5"}
+{"history":"e3e4R c6c5b a3a4B g9e7p","bestmove":"i3i4"}
+{"history":"e3e4R c9e7p i3i4B g6g5b","bestmove":"a3a4"}

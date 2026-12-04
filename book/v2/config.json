@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "sha256": {
+    "teacher": "2f6a86383db4b7546c7d367018f87259315a05cd5e003da1f94db8f3f3519a97",
+    "teacher_net": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+    "baseline": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "baseline_net": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+  },
+  "depth": 6,
+  "teacher_nodes": 300000,
+  "reply_nodes": [
+    40000,
+    105000
+  ]
+}

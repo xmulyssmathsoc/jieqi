@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/../.."
+exec python3 -m book.play --book book/v2/policy.jsonl -- .cache/native-abj-policy/bin/abjchess-x86-64-avx512icl

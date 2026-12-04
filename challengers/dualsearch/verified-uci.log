@@ -1,0 +1,30 @@
+AB JChess by Huorongrong,Laoxu(Kouza)
+AB JChess is free of charge. Resale is prohibited.
+info string ERROR default net abjchess-20261127.nnue not found (looked in /workspace/jieqi/.cache/dualsearch/bin/abjchess-20261127.nnue, ./abjchess-20261127.nnue); set EvalFile to a net file; search refused until a net is loaded
+id name Jieqi DualProbe 1 (AB-JChess derivative)
+id author Huorongrong,Laoxu(Kouza)
+option name Hash type spin default 64 min 1 max 16384
+option name Threads type spin default 1 min 1 max 256
+option name EvalFile type string default abjchess-20261127.nnue
+option name EvalFileSmall type string default <empty>
+option name Clear Hash type button
+option name ChaseRule type combo default default var none var default var skyrule
+uciok
+info string EvalFile loaded /workspace/jieqi/.cache/AB-JChess-20261127/abjchess-20261127.nnue
+info string net file raw 25804928 bytes
+info string net type big (HNN W 768, JQT1 threat features width 128)
+info string EvalFileSmall loaded /workspace/jieqi/.cache/dualsearch/abjchess-20261030.nnue md5 75c231853a486f171e3093caf3408662
+info string ISA tier x86-64-avx512icl (linux x86_64)
+info string net type big (HNN W 768, JQT1 threat features width 128) (/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-20261127.nnue, raw 25804928 bytes)
+readyok
+dualhnn big 78 small 78 mat 0 hidden 30
+info depth 1 seldepth 3 multipv 1 score cp 67 nodes 306 nps 306000 hashfull 0 time 1 pv a3a4
+info depth 2 seldepth 4 multipv 1 score cp 86 nodes 871 nps 871000 hashfull 0 time 1 pv a3a4
+info depth 3 seldepth 4 multipv 1 score cp 79 nodes 1340 nps 1340000 hashfull 0 time 1 pv a3a4
+info depth 4 seldepth 5 multipv 1 score cp 81 nodes 1956 nps 1956000 hashfull 0 time 1 pv a3a4
+info depth 5 seldepth 8 multipv 1 score cp 73 nodes 3729 nps 1864500 hashfull 0 time 2 pv a3a4
+info depth 6 seldepth 8 multipv 1 score cp 73 nodes 5146 nps 2573000 hashfull 0 time 2 pv a3a4
+info depth 7 seldepth 11 multipv 1 score cp 74 nodes 9240 nps 2310000 hashfull 3 time 4 pv a3a4
+info depth 8 seldepth 11 multipv 1 score cp 87 nodes 15414 nps 2569000 hashfull 3 time 6 pv a3a4
+bestmove a3a4
+dualstats big 1756 small 9972 smallRejected 0 smallFrac 0.8503

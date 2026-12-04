@@ -1,0 +1,15 @@
+{
+  "labels": 650,
+  "opponent_positions": 733,
+  "teacher_nodes_target": 288300000,
+  "baseline_nodes_target": 212570000,
+  "label_counts_by_ply": {
+    "0": 1,
+    "1": 6,
+    "2": 54,
+    "3": 236,
+    "4": 292,
+    "5": 59,
+    "6": 2
+  }
+}

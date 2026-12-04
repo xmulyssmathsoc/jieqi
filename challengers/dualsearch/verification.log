@@ -1,0 +1,6 @@
+assertions=full-vs-incremental ply=0 bestmove=a3a4 nodes=15419
+assertions=full-vs-incremental ply=8 bestmove=e4e8 nodes=14564
+assertions=full-vs-incremental ply=19 bestmove=d5e5 nodes=13452
+assertions=full-vs-incremental ply=40 bestmove=e3e4 nodes=11951
+assertions=full-vs-incremental ply=63 bestmove=h6h1 nodes=10442
+assertions=full-vs-incremental ply=90 bestmove=e6c6 nodes=14096

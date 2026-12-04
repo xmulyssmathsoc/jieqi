@@ -1,0 +1,89 @@
+{
+  "compact": {
+    "ChanceXDepth": 0,
+    "ChanceMixSkip": 1,
+    "QsDarkPly": 2,
+    "QsTTMove": 1
+  },
+  "initiative": {
+    "RootDarkPen": -60,
+    "ThreatRevScale": 40,
+    "ThreatRevOrder": 3500
+  },
+  "selective": {
+    "RazorMargin": 280,
+    "QsDarkPly": 1,
+    "QsTTMove": 1,
+    "CapLmr": 1,
+    "CorrHist": 60,
+    "ChanceMixSkip": 1
+  },
+  "distribution": {
+    "ChanceMixRho": 70,
+    "ChanceMixPvR": 2,
+    "ChanceMixPvPly": 1,
+    "RepMode": 2
+  },
+  "rapid": {
+    "ChanceMixSkip": 1,
+    "QsDarkPly": 1,
+    "QsTTMove": 1,
+    "DeltaMargin": 110,
+    "RfpMargin": 65,
+    "FutBase": 70,
+    "FutMul": 90,
+    "AspDelta": 70,
+    "LmrDiv": 205
+  },
+  "precision": {
+    "ChanceMixSkip": 1,
+    "QsTTMove": 1,
+    "AspDelta": 115,
+    "LmpBase": 6,
+    "FutBase": 145,
+    "RfpMargin": 125,
+    "QsSeeMargin": 80,
+    "LmrDiv": 255
+  },
+  "cautious": {
+    "ChanceMixSkip": 1,
+    "QsDarkPly": 1,
+    "QsTTMove": 1,
+    "RootDarkPen": 48,
+    "ChanceK": 330
+  },
+  "lean": {
+    "ChanceMixSkip": 1,
+    "QsDarkPly": 0,
+    "QsTTMove": 1,
+    "CheckExt": 2,
+    "SeeQuietOrder": 100
+  },
+  "expand_value": {
+    "HNNScale": 1500,
+    "ChanceK": 645,
+    "ChanceMixSkip": 1,
+    "QsTTMove": 1
+  },
+  "compress_value": {
+    "HNNScale": 720,
+    "ChanceK": 310,
+    "ChanceMixSkip": 1,
+    "QsTTMove": 1
+  },
+  "distribution_tail": {
+    "ChanceMixSkip": 1,
+    "QsDarkPly": 1,
+    "ChanceMixTop": 2,
+    "ChanceK": 760
+  },
+  "dynamic_reveals": {
+    "ChanceMixSkip": 1,
+    "QsDarkPly": 2,
+    "RootDarkPen": -15,
+    "RootDarkHid": 4,
+    "ThreatRevRoot": 8,
+    "DarkLmr": 122,
+    "QsTTMove": 1
+  }
+}

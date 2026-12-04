@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "path": "/tmp/jieqi-ab-bin/abjchess-android-x86_64",
+    "options": {
+      "EvalFile": "/tmp/jieqi-ab-bin/abjchess-20261127.nnue"
+    },
+    "sha256": {
+      "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+      "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+    }
+  },
+  "candidate": {
+    "path": "/workspace/jieqi/.cache/maskfish-261201/maskfish",
+    "options": {
+      "EvalFile": "/workspace/jieqi/.cache/maskfish-261201/maskfish.nnue"
+    },
+    "sha256": {
+      "engine": "75f0ba382c00ae4c336c3f932cf9d51940ffee7ca4f92df77bda65c941e0f743",
+      "EvalFile": "24dba30eb2dd8fcdbfe96b1705873264759fd175b8c3e1dfc768af73661cbc5b"
+    }
+  },
+  "go": "movetime 50",
+  "hash_mb": 16,
+  "threads": 1,
+  "ponder": false,
+  "jobs": 1,
+  "pairs": 12,
+  "seed": 41001,
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "runner_sha256": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6"
+}

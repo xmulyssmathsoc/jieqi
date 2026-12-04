@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/jieqi/arena/match.py", line 232, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/jieqi/arena/match.py", line 187, in main
+    cfg = {side: engine_spec(getattr(args, side), getattr(args, side + "_option")) for side in ("baseline", "candidate")}
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/jieqi/arena/match.py", line 40, in engine_spec
+    value = str(Path(value).resolve(strict=True))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1240, in resolve
+    s = self._flavour.realpath(self, strict=strict)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 424, in realpath
+  File "<frozen posixpath>", line 468, in _joinrealpath
+FileNotFoundError: [Errno 2] No such file or directory: '.cache/AB-JChess-20261127/abjchess.nnue'

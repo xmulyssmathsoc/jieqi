@@ -1,0 +1,18 @@
+{
+  "ChanceK": 407,
+  "RfpMargin": 107,
+  "RfpDepth": 4,
+  "NullDiv": 162,
+  "FutBase": 78,
+  "FutMul": 121,
+  "LmpBase": 5,
+  "LmrBase": 51,
+  "LmrDiv": 263,
+  "AspDelta": 29,
+  "HistDiv": 6818,
+  "DeltaMargin": 207,
+  "BadCapMargin": 42,
+  "SeeCap": 95,
+  "SeeQuiet": 29,
+  "ChanceFutPre": 25
+}

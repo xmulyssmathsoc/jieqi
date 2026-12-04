@@ -1,0 +1,400 @@
+{"history":"","frequency":6000,"target_nodes":240000,"bestmove":"a3a4","info":"info depth 9 seldepth 13 multipv 1 score cp 96 nodes 240148 nps 1691183 hashfull 65 time 142 pv a3a4"}
+{"history":"a3a4P","frequency":1441,"target_nodes":60000,"bestmove":"i6i5","info":"info depth 9 seldepth 15 multipv 1 score cp -39 nodes 60582 nps 1730914 hashfull 14 time 35 pv i6i5"}
+{"history":"a3a4N","frequency":624,"target_nodes":60000,"bestmove":"a6a5","info":"info depth 9 seldepth 12 multipv 1 score cp -13 nodes 60768 nps 1787294 hashfull 15 time 34 pv a6a5"}
+{"history":"a3a4A","frequency":592,"target_nodes":60000,"bestmove":"i6i5","info":"info depth 8 seldepth 13 multipv 1 score cp 43 nodes 60609 nps 1731685 hashfull 11 time 35 pv i6i5"}
+{"history":"a3a4C","frequency":528,"target_nodes":60000,"bestmove":"c9a7","info":"info depth 8 seldepth 13 multipv 1 score cp -217 nodes 60861 nps 1644891 hashfull 13 time 37 pv c9a7"}
+{"history":"a3a4B","frequency":479,"target_nodes":60000,"bestmove":"c6c5","info":"info depth 9 seldepth 11 multipv 1 score cp -46 nodes 60876 nps 1484780 hashfull 13 time 41 pv c6c5"}
+{"history":"a3a4R","frequency":466,"target_nodes":60000,"bestmove":"b9c7","info":"info depth 8 seldepth 11 multipv 1 score cp -230 nodes 60327 nps 1508175 hashfull 21 time 40 pv b9c7"}
+{"history":"a3a4P i6i5p","frequency":290,"target_nodes":60000,"bestmove":"g3g4","info":"info depth 9 seldepth 11 multipv 1 score cp 75 nodes 60890 nps 1449761 hashfull 18 time 42 pv g3g4"}
+{"history":"e3e4P","frequency":270,"target_nodes":60000,"bestmove":"a6a5","info":"info depth 8 seldepth 10 multipv 1 score cp 7 nodes 60373 nps 1548025 hashfull 16 time 39 pv a6a5"}
+{"history":"a3a4N a6a5p","frequency":176,"target_nodes":60000,"bestmove":"c3c4","info":"info depth 8 seldepth 11 multipv 1 score cp 4 nodes 60649 nps 1479243 hashfull 16 time 41 pv c3c4"}
+{"history":"a3a4P i6i5r","frequency":128,"target_nodes":60000,"bestmove":"h0g2","info":"info depth 9 seldepth 12 multipv 1 score cp -136 nodes 60095 nps 1201900 hashfull 24 time 50 pv h0g2"}
+{"history":"a3a4B c6c5p","frequency":123,"target_nodes":60000,"bestmove":"i3i4","info":"info depth 9 seldepth 14 multipv 1 score cp 94 nodes 60471 nps 1439785 hashfull 28 time 42 pv i3i4"}
+{"history":"a3a4P i6i5a","frequency":120,"target_nodes":60000,"bestmove":"g3g4","info":"info depth 9 seldepth 13 multipv 1 score cp 131 nodes 60232 nps 1400744 hashfull 13 time 43 pv g3g4"}
+{"history":"a3a4P i6i5c","frequency":119,"target_nodes":60000,"bestmove":"h0i2","info":"info depth 8 seldepth 11 multipv 1 score cp -90 nodes 60337 nps 1340822 hashfull 27 time 45 pv h0i2"}
+{"history":"e3e4C","frequency":118,"target_nodes":60000,"bestmove":"f9e8","info":"info depth 7 seldepth 14 multipv 1 score cp -104 nodes 60662 nps 1166576 hashfull 26 time 52 pv f9e8"}
+{"history":"a3a4P i6i5n","frequency":117,"target_nodes":60000,"bestmove":"i3i4","info":"info depth 9 seldepth 15 multipv 1 score cp 112 nodes 60834 nps 1322478 hashfull 21 time 46 pv i3i4"}
+{"history":"b2b9P","frequency":117,"target_nodes":60000,"bestmove":"i6i5","info":"info depth 9 seldepth 12 multipv 1 score cp -135 nodes 60270 nps 1506750 hashfull 15 time 40 pv i6i5"}
+{"history":"e3e4A","frequency":115,"target_nodes":60000,"bestmove":"a6a5","info":"info depth 9 seldepth 12 multipv 1 score cp 56 nodes 60677 nps 1639918 hashfull 17 time 37 pv a6a5"}
+{"history":"e3e4N","frequency":115,"target_nodes":60000,"bestmove":"e6e5","info":"info depth 8 seldepth 12 multipv 1 score cp -40 nodes 61209 nps 1854818 hashfull 18 time 33 pv e6e5"}
+{"history":"e3e4B","frequency":110,"target_nodes":60000,"bestmove":"a6a5","info":"info depth 8 seldepth 10 multipv 1 score cp -6 nodes 60097 nps 1821121 hashfull 17 time 33 pv a6a5"}
+{"history":"a3a4P i6i5b","frequency":108,"target_nodes":60000,"bestmove":"g3g4","info":"info depth 9 seldepth 10 multipv 1 score cp 61 nodes 60219 nps 1720542 hashfull 25 time 35 pv g3g4"}
+{"history":"b0c2P","frequency":108,"target_nodes":60000,"bestmove":"a6a5","info":"info depth 9 seldepth 11 multipv 1 score cp 30 nodes 61113 nps 1797441 hashfull 23 time 34 pv a6a5"}
+{"history":"a3a4A i6i5p","frequency":104,"target_nodes":60000,"bestmove":"g3g4","info":"info depth 9 seldepth 12 multipv 1 score cp 9 nodes 60775 nps 1736428 hashfull 23 time 35 pv g3g4"}
+{"history":"e3e4P a6a5p","frequency":98,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 62 nodes 15914 nps 994625 hashfull 3 time 16 pv i3i4"}
+{"history":"e3e4R","frequency":92,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 7 seldepth 10 multipv 1 score cp -164 nodes 15526 nps 1940750 hashfull 4 time 8 pv g9e7"}
+{"history":"c3c4P","frequency":86,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 8 multipv 1 score cp 12 nodes 15917 nps 1768555 hashfull 9 time 9 pv a6a5"}
+{"history":"a3a4R i6i5p","frequency":84,"target_nodes":15000,"bestmove":"b2b9","info":"info depth 7 seldepth 14 multipv 1 score cp 322 nodes 15018 nps 1877250 hashfull 2 time 8 pv b2b9"}
+{"history":"a3a4P e6e5p","frequency":82,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 114 nodes 15948 nps 1772000 hashfull 3 time 9 pv i3i4"}
+{"history":"a3a4C b9a7p","frequency":81,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 8 multipv 1 score cp 216 nodes 15019 nps 1668777 hashfull 5 time 9 pv i3i4"}
+{"history":"a3a4N a6a5r","frequency":78,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 10 multipv 1 score cp -132 nodes 15402 nps 1711333 hashfull 4 time 9 pv c3c4"}
+{"history":"a3a4B c6c5a","frequency":75,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 152 nodes 16351 nps 1816777 hashfull 5 time 9 pv i3i4"}
+{"history":"a3a4B c6c5n","frequency":68,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 10 multipv 1 score cp 74 nodes 15887 nps 1588700 hashfull 4 time 10 pv c3c4"}
+{"history":"a3a4C b9a7c","frequency":64,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 78 nodes 15422 nps 1713555 hashfull 3 time 9 pv i3i4"}
+{"history":"a3a4C b9a7b","frequency":63,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 8 multipv 1 score cp 204 nodes 15981 nps 1775666 hashfull 2 time 9 pv i3i4"}
+{"history":"a3a4N a6a5p i3i4P","frequency":63,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 11 multipv 1 score cp 43 nodes 15485 nps 1548500 hashfull 5 time 10 pv g6g5"}
+{"history":"a3a4A i6i5b","frequency":60,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 10 multipv 1 score cp 26 nodes 15891 nps 1589100 hashfull 3 time 10 pv g3g4"}
+{"history":"a3a4N a6a5b","frequency":60,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 10 multipv 1 score cp 108 nodes 15828 nps 1758666 hashfull 4 time 9 pv c3c4"}
+{"history":"a3a4N a6a5a","frequency":59,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 11 multipv 1 score cp 156 nodes 15846 nps 1760666 hashfull 5 time 9 pv i3i4"}
+{"history":"a3a4B c6c5b","frequency":58,"target_nodes":15000,"bestmove":"e3e4","info":"info depth 7 seldepth 9 multipv 1 score cp 111 nodes 15126 nps 1890750 hashfull 3 time 8 pv e3e4"}
+{"history":"b2b9B","frequency":57,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 9 multipv 1 score cp -28 nodes 15084 nps 1885500 hashfull 4 time 8 pv a6a5"}
+{"history":"a3a4C b9a7c a4a7","frequency":55,"target_nodes":15000,"bestmove":"c9a7","info":"info depth 7 seldepth 10 multipv 1 score cp -84 nodes 16124 nps 1791555 hashfull 1 time 9 pv c9a7"}
+{"history":"a3a4N a6a5n","frequency":55,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 67 nodes 15464 nps 1718222 hashfull 3 time 9 pv i3i4"}
+{"history":"a3a4C b9a7r","frequency":54,"target_nodes":15000,"bestmove":"a4a7","info":"info depth 8 seldepth 10 multipv 1 score cp 393 nodes 15119 nps 1889875 hashfull 4 time 8 pv a4a7 c9a7"}
+{"history":"b2b9C","frequency":54,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp 44 nodes 15755 nps 1969375 hashfull 2 time 8 pv i6i5"}
+{"history":"a3a4N a6a5c","frequency":53,"target_nodes":15000,"bestmove":"c0a2","info":"info depth 6 seldepth 11 multipv 1 score cp -186 nodes 15936 nps 1593600 hashfull 4 time 10 pv c0a2"}
+{"history":"a3a4N a6a5p i3i4P a5a4","frequency":51,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 9 multipv 1 score cp -24 nodes 15291 nps 1274250 hashfull 8 time 12 pv c3c4"}
+{"history":"a3a4C b9a7a","frequency":49,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 13 multipv 1 score cp 212 nodes 16278 nps 1627800 hashfull 4 time 10 pv i3i4"}
+{"history":"b2b9R","frequency":48,"target_nodes":15000,"bestmove":"a9b9","info":"info depth 8 seldepth 11 multipv 1 score cp 371 nodes 15322 nps 1702444 hashfull 4 time 9 pv a9b9"}
+{"history":"a3a4A i6i5r","frequency":47,"target_nodes":15000,"bestmove":"h0g2","info":"info depth 7 seldepth 9 multipv 1 score cp -215 nodes 15979 nps 1452636 hashfull 7 time 11 pv h0g2"}
+{"history":"a3a4R i6i5a","frequency":47,"target_nodes":15000,"bestmove":"b2b9","info":"info depth 6 seldepth 9 multipv 1 score cp 358 nodes 15700 nps 1744444 hashfull 3 time 9 pv b2b9"}
+{"history":"a3a4P e6e5b","frequency":46,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 10 multipv 1 score cp 98 nodes 15283 nps 1528300 hashfull 6 time 10 pv g3g4"}
+{"history":"a3a4A i6i5n","frequency":45,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 8 multipv 1 score cp 68 nodes 15925 nps 1592500 hashfull 4 time 10 pv i3i4"}
+{"history":"a3a4P e6e5a","frequency":45,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 173 nodes 16189 nps 1798777 hashfull 5 time 9 pv i3i4"}
+{"history":"a3a4A e6e5p","frequency":44,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 12 multipv 1 score cp 62 nodes 15570 nps 1730000 hashfull 5 time 9 pv i3i4"}
+{"history":"a3a4P e6e5r","frequency":44,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 6 seldepth 7 multipv 1 score cp -51 nodes 15911 nps 1446454 hashfull 4 time 11 pv c0e2"}
+{"history":"e3e4B a6a5p","frequency":44,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 9 multipv 1 score cp 69 nodes 15571 nps 1557100 hashfull 4 time 10 pv i3i4"}
+{"history":"a3a4B c6c5r","frequency":43,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp -185 nodes 15491 nps 1721222 hashfull 0 time 9 pv i3i4"}
+{"history":"b0c2B","frequency":43,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 9 multipv 1 score cp -28 nodes 15637 nps 1737444 hashfull 0 time 9 pv i6i5"}
+{"history":"e3e4P a6a5a","frequency":42,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 146 nodes 15334 nps 1703777 hashfull 3 time 9 pv i3i4"}
+{"history":"a3a4P e6e5c","frequency":41,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 6 seldepth 9 multipv 1 score cp 22 nodes 16218 nps 1247538 hashfull 4 time 13 pv c0e2"}
+{"history":"a3a4C b9a7r a4a7","frequency":40,"target_nodes":15000,"bestmove":"c9a7","info":"info depth 7 seldepth 8 multipv 1 score cp -395 nodes 15810 nps 1756666 hashfull 6 time 9 pv c9a7"}
+{"history":"b2b9A","frequency":40,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 9 multipv 1 score cp -37 nodes 15055 nps 1881875 hashfull 5 time 8 pv i6i5"}
+{"history":"a3a4P e6e5n","frequency":39,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 8 multipv 1 score cp 75 nodes 15225 nps 1522500 hashfull 4 time 10 pv i3i4"}
+{"history":"e3e4P a6a5c","frequency":39,"target_nodes":15000,"bestmove":"b0a2","info":"info depth 7 seldepth 10 multipv 1 score cp -118 nodes 15756 nps 1750666 hashfull 3 time 9 pv b0a2"}
+{"history":"e3e4R c9e7p","frequency":39,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 348 nodes 15479 nps 1547900 hashfull 6 time 10 pv i3i4"}
+{"history":"a3a4A i6i5c","frequency":38,"target_nodes":15000,"bestmove":"h0i2","info":"info depth 6 seldepth 8 multipv 1 score cp -144 nodes 15137 nps 1681888 hashfull 6 time 9 pv h0i2"}
+{"history":"c3c4R","frequency":38,"target_nodes":15000,"bestmove":"b9c7","info":"info depth 6 seldepth 7 multipv 1 score cp -245 nodes 16130 nps 1613000 hashfull 5 time 10 pv b9c7"}
+{"history":"a3a4P i6i5b g3g4P","frequency":37,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 7 seldepth 9 multipv 1 score cp -67 nodes 15496 nps 1937000 hashfull 9 time 8 pv c6c5"}
+{"history":"a3a4R i6i5b","frequency":37,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 10 multipv 1 score cp 299 nodes 15875 nps 1763888 hashfull 4 time 9 pv g3g4"}
+{"history":"b0c2A","frequency":37,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 9 multipv 1 score cp -29 nodes 15656 nps 1739555 hashfull 5 time 9 pv a6a5"}
+{"history":"c3c4A","frequency":37,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 9 multipv 1 score cp 54 nodes 15218 nps 1902250 hashfull 11 time 8 pv a6a5"}
+{"history":"c3c4B","frequency":37,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 9 multipv 1 score cp 7 nodes 15826 nps 1978250 hashfull 5 time 8 pv a6a5"}
+{"history":"c3c4C","frequency":37,"target_nodes":15000,"bestmove":"c9e7","info":"info depth 7 seldepth 8 multipv 1 score cp -67 nodes 15224 nps 1691555 hashfull 5 time 9 pv c9e7"}
+{"history":"b0c2N","frequency":36,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 10 multipv 1 score cp -23 nodes 15043 nps 1671444 hashfull 2 time 9 pv a6a5"}
+{"history":"b2b9N","frequency":35,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 9 multipv 1 score cp 5 nodes 15217 nps 1690777 hashfull 2 time 9 pv i6i5"}
+{"history":"a3a4A i6i5a","frequency":34,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 9 multipv 1 score cp 68 nodes 15026 nps 1502600 hashfull 1 time 10 pv g3g4"}
+{"history":"a3a4R i6i5n","frequency":34,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 355 nodes 15078 nps 1507800 hashfull 1 time 10 pv i3i4"}
+{"history":"a3a4N a6a5p i3i4A","frequency":33,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 9 multipv 1 score cp 87 nodes 15288 nps 1698666 hashfull 5 time 9 pv g6g5"}
+{"history":"b0c2C","frequency":33,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 8 multipv 1 score cp -68 nodes 15739 nps 1967375 hashfull 3 time 8 pv i6i5"}
+{"history":"e3e4P a6a5p i3i4P","frequency":33,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 6 seldepth 8 multipv 1 score cp -22 nodes 15302 nps 1700222 hashfull 3 time 9 pv g6g5"}
+{"history":"c3c4N","frequency":32,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -16 nodes 16030 nps 2003750 hashfull 1 time 8 pv i6i5"}
+{"history":"e3e4N e6e5p","frequency":32,"target_nodes":15000,"bestmove":"e4f2","info":"info depth 7 seldepth 10 multipv 1 score cp 39 nodes 15409 nps 1712111 hashfull 3 time 9 pv e4f2 i6i5"}
+{"history":"e3e4P a6a5r","frequency":32,"target_nodes":15000,"bestmove":"b0c2","info":"info depth 7 seldepth 11 multipv 1 score cp -207 nodes 15221 nps 1383727 hashfull 7 time 11 pv b0c2"}
+{"history":"a3a4B c6c5p i3i4P","frequency":31,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 12 multipv 1 score cp -11 nodes 16157 nps 1242846 hashfull 6 time 13 pv a6a5"}
+{"history":"e3e4P a6a5n","frequency":31,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 9 multipv 1 score cp 56 nodes 15008 nps 2144000 hashfull 3 time 7 pv a3a4"}
+{"history":"a3a4P i6i5n i3i4B","frequency":30,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp -12 nodes 15844 nps 1980500 hashfull 7 time 8 pv g6g5"}
+{"history":"e3e4A a6a5p","frequency":30,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 7 multipv 1 score cp 27 nodes 15972 nps 1996500 hashfull 3 time 8 pv i3i4"}
+{"history":"a3a4P i6i5c h0i2P","frequency":29,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 6 seldepth 11 multipv 1 score cp 114 nodes 16077 nps 1607700 hashfull 4 time 10 pv c6c5"}
+{"history":"a3a4B c6c5p i3i4A","frequency":28,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 9 multipv 1 score cp 23 nodes 15319 nps 1702111 hashfull 4 time 9 pv i6i5"}
+{"history":"a3a4C c9a7p","frequency":28,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 238 nodes 16007 nps 2000875 hashfull 3 time 8 pv i3i4"}
+{"history":"a3a4N a6a5p i3i4A a5a4","frequency":28,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 10 multipv 1 score cp -48 nodes 15909 nps 1767666 hashfull 8 time 9 pv g3g4"}
+{"history":"e3e4P a6a5b","frequency":28,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 9 multipv 1 score cp 64 nodes 16250 nps 1625000 hashfull 4 time 10 pv c3c4"}
+{"history":"a3a4B c6c5b e3e4P","frequency":27,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 9 multipv 1 score cp -66 nodes 15667 nps 1740777 hashfull 4 time 9 pv i6i5"}
+{"history":"a3a4C b9a7p i3i4P","frequency":27,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 6 seldepth 8 multipv 1 score cp -167 nodes 15056 nps 1672888 hashfull 2 time 9 pv c6c5"}
+{"history":"a3a4P i6i5p c0e2P","frequency":27,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp 67 nodes 15600 nps 1733333 hashfull 8 time 9 pv g6g5"}
+{"history":"e3e4C c9e7p","frequency":27,"target_nodes":15000,"bestmove":"b0c2","info":"info depth 6 seldepth 10 multipv 1 score cp 131 nodes 15161 nps 1516100 hashfull 4 time 10 pv b0c2"}
+{"history":"a3a4B c6c5a i3i4P","frequency":26,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 6 seldepth 11 multipv 1 score cp -84 nodes 15865 nps 1762777 hashfull 3 time 9 pv a6a5"}
+{"history":"a3a4C c9a7p a4i4","frequency":26,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 7 seldepth 10 multipv 1 score cp -207 nodes 15905 nps 1767222 hashfull 4 time 9 pv h9i7"}
+{"history":"a3a4P i6i5r h0g2P","frequency":26,"target_nodes":15000,"bestmove":"b7b0","info":"info depth 8 seldepth 9 multipv 1 score cp 216 nodes 15821 nps 1582100 hashfull 1 time 10 pv b7b0"}
+{"history":"e3e4B a6a5p e4g6","frequency":26,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 12 multipv 1 score cp -26 nodes 15646 nps 1738444 hashfull 3 time 9 pv i6i5"}
+{"history":"b0c2R","frequency":25,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 8 multipv 1 score cp -221 nodes 16105 nps 2013125 hashfull 6 time 8 pv a6a5"}
+{"history":"c3c4P a6a5p","frequency":25,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 54 nodes 15506 nps 1550600 hashfull 7 time 10 pv i3i4"}
+{"history":"e3e4A a6a5a","frequency":25,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 9 multipv 1 score cp 56 nodes 15168 nps 1896000 hashfull 4 time 8 pv g3g4"}
+{"history":"a3a4P i6i5n i3i4A","frequency":24,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp 48 nodes 15267 nps 1908375 hashfull 3 time 8 pv g6g5"}
+{"history":"a3a4P i6i5p c0e2N","frequency":24,"target_nodes":15000,"bestmove":"f9e8","info":"info depth 7 seldepth 9 multipv 1 score cp -67 nodes 15375 nps 1708333 hashfull 4 time 9 pv f9e8"}
+{"history":"b0c2P a6a5p","frequency":24,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp -15 nodes 15900 nps 1590000 hashfull 2 time 10 pv i3i4"}
+{"history":"a3a4B c6c5c","frequency":23,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 7 seldepth 9 multipv 1 score cp 60 nodes 16144 nps 1467636 hashfull 5 time 11 pv c0e2"}
+{"history":"a3a4P b7b0p","frequency":23,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 27 nodes 15486 nps 1548600 hashfull 4 time 10 pv i3i4"}
+{"history":"a3a4P i6i5c h0i2B","frequency":23,"target_nodes":15000,"bestmove":"i5e5","info":"info depth 5 seldepth 11 multipv 1 score cp 43 nodes 15113 nps 1679222 hashfull 5 time 9 pv i5e5 c0e2"}
+{"history":"a3a4R e6e5p","frequency":22,"target_nodes":15000,"bestmove":"b2b9","info":"info depth 7 seldepth 9 multipv 1 score cp 348 nodes 15250 nps 1694444 hashfull 3 time 9 pv b2b9"}
+{"history":"a3a4R i6i5p b2b9P","frequency":22,"target_nodes":15000,"bestmove":"a9b9","info":"info depth 6 seldepth 13 multipv 1 score cp -406 nodes 15186 nps 1687333 hashfull 1 time 9 pv a9b9"}
+{"history":"e3e4C c9e7a","frequency":22,"target_nodes":15000,"bestmove":"b0c2","info":"info depth 6 seldepth 7 multipv 1 score cp 57 nodes 15386 nps 1709555 hashfull 4 time 9 pv b0c2"}
+{"history":"a3a4B c6c5a i3i4C","frequency":21,"target_nodes":15000,"bestmove":"g9i7","info":"info depth 7 seldepth 10 multipv 1 score cp -246 nodes 15701 nps 1744555 hashfull 3 time 9 pv g9i7"}
+{"history":"a3a4P i6i5c h0i2C","frequency":21,"target_nodes":15000,"bestmove":"i5i2","info":"info depth 7 seldepth 10 multipv 1 score cp -46 nodes 16245 nps 1805000 hashfull 4 time 9 pv i5i2 g0i2"}
+{"history":"a3a4P i6i5n i3i4R","frequency":21,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 6 seldepth 10 multipv 1 score cp -242 nodes 15075 nps 1507500 hashfull 1 time 10 pv h9g7"}
+{"history":"a3a4R b9c7p","frequency":21,"target_nodes":15000,"bestmove":"f0e1","info":"info depth 6 seldepth 11 multipv 1 score cp 321 nodes 15075 nps 1675000 hashfull 6 time 9 pv f0e1"}
+{"history":"a3a4P i6i5p c0e2C","frequency":20,"target_nodes":15000,"bestmove":"f9e8","info":"info depth 6 seldepth 14 multipv 1 score cp -202 nodes 15737 nps 1210538 hashfull 2 time 13 pv f9e8"}
+{"history":"a3a4A i6i5b g3g4R","frequency":19,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 8 multipv 1 score cp -230 nodes 15476 nps 1719555 hashfull 2 time 9 pv h9g7"}
+{"history":"a3a4B c6c5p i3i4R","frequency":19,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 9 multipv 1 score cp -120 nodes 15399 nps 1711000 hashfull 5 time 9 pv i6i5"}
+{"history":"a3a4N a6a5a i3i4P","frequency":19,"target_nodes":15000,"bestmove":"b7b4","info":"info depth 6 seldepth 9 multipv 1 score cp -122 nodes 15209 nps 1689888 hashfull 4 time 9 pv b7b4"}
+{"history":"a3a4P e6e5p i3i4P","frequency":19,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 7 seldepth 8 multipv 1 score cp -51 nodes 15359 nps 1535900 hashfull 4 time 10 pv c6c5"}
+{"history":"a3a4P i6i5b g3g4B","frequency":19,"target_nodes":15000,"bestmove":"e6e5","info":"info depth 7 seldepth 12 multipv 1 score cp 8 nodes 15851 nps 1585100 hashfull 6 time 10 pv e6e5"}
+{"history":"a3a4P i6i5c h0i2R","frequency":19,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 9 multipv 1 score cp 327 nodes 15406 nps 1540600 hashfull 4 time 10 pv h9g7"}
+{"history":"a3a4P i6i5r h0g2P i5c5","frequency":19,"target_nodes":15000,"bestmove":"e3e4","info":"info depth 6 seldepth 8 multipv 1 score cp -164 nodes 15580 nps 1558000 hashfull 8 time 10 pv e3e4"}
+{"history":"a3a4R i6i5r","frequency":19,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 10 multipv 1 score cp 69 nodes 16031 nps 1457363 hashfull 6 time 11 pv i3i4"}
+{"history":"e3e4B a6a5b","frequency":19,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 10 multipv 1 score cp 73 nodes 15927 nps 796350 hashfull 4 time 20 pv c3c4"}
+{"history":"a3a4A e6e5n","frequency":18,"target_nodes":15000,"bestmove":"e3e4","info":"info depth 6 seldepth 8 multipv 1 score cp 35 nodes 15454 nps 1717111 hashfull 6 time 9 pv e3e4"}
+{"history":"a3a4A i6i5n i3i4P","frequency":18,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 11 multipv 1 score cp -34 nodes 15858 nps 1585800 hashfull 4 time 10 pv g6g5"}
+{"history":"a3a4B c6c5n i3i4C","frequency":18,"target_nodes":15000,"bestmove":"g9i7","info":"info depth 6 seldepth 10 multipv 1 score cp -187 nodes 15948 nps 1594800 hashfull 7 time 10 pv g9i7"}
+{"history":"a3a4B c6c5p i3i4B","frequency":18,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp 5 nodes 15917 nps 1591700 hashfull 5 time 10 pv g6g5"}
+{"history":"a3a4C b9a7n","frequency":18,"target_nodes":15000,"bestmove":"a4i4","info":"info depth 7 seldepth 13 multipv 1 score cp 214 nodes 16301 nps 1630100 hashfull 0 time 10 pv a4i4 c6c5"}
+{"history":"a3a4N a6a5p i3i4R","frequency":18,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 6 seldepth 8 multipv 1 score cp -167 nodes 15707 nps 1570700 hashfull 2 time 10 pv h9g7"}
+{"history":"a3a4P i6i5p c0e2R","frequency":18,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 6 seldepth 8 multipv 1 score cp -179 nodes 15758 nps 1575800 hashfull 2 time 10 pv g6g5"}
+{"history":"a3a4P i6i5r h0g2B","frequency":18,"target_nodes":15000,"bestmove":"i5g5","info":"info depth 6 seldepth 11 multipv 1 score cp 174 nodes 16234 nps 1475818 hashfull 5 time 11 pv i5g5 c3c4"}
+{"history":"c3c4P a6a5c","frequency":18,"target_nodes":15000,"bestmove":"b0a2","info":"info depth 7 seldepth 11 multipv 1 score cp -137 nodes 15982 nps 1598200 hashfull 2 time 10 pv b0a2"}
+{"history":"e3e4N e6e5r","frequency":18,"target_nodes":15000,"bestmove":"g0e2","info":"info depth 7 seldepth 13 multipv 1 score cp -149 nodes 16100 nps 1463636 hashfull 5 time 11 pv g0e2"}
+{"history":"a3a4A e6e5p i3i4P","frequency":17,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 10 multipv 1 score cp 1 nodes 15574 nps 1730444 hashfull 4 time 9 pv a6a5"}
+{"history":"a3a4N i6i5p","frequency":17,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 11 multipv 1 score cp 70 nodes 15556 nps 1728444 hashfull 5 time 9 pv c3c4"}
+{"history":"a3a4N i6i5p a4b6","frequency":17,"target_nodes":15000,"bestmove":"c9e7","info":"info depth 7 seldepth 10 multipv 1 score cp -27 nodes 15879 nps 1587900 hashfull 7 time 10 pv c9e7"}
+{"history":"a3a4P e6e5p i3i4N","frequency":17,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -19 nodes 15180 nps 1686666 hashfull 5 time 9 pv i6i5"}
+{"history":"a3a4P i6i5a i3i4P","frequency":17,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 13 multipv 1 score cp -53 nodes 15788 nps 1754222 hashfull 1 time 9 pv g6g5"}
+{"history":"a3a4P i6i5n i3i4N","frequency":17,"target_nodes":15000,"bestmove":"e6e5","info":"info depth 7 seldepth 9 multipv 1 score cp -39 nodes 15460 nps 1717777 hashfull 5 time 9 pv e6e5"}
+{"history":"a3a4P i6i5p c0e2A","frequency":17,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp -13 nodes 16106 nps 1073733 hashfull 4 time 15 pv g6g5"}
+{"history":"a3a4P i6i5p c0e2B","frequency":17,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 6 seldepth 10 multipv 1 score cp -6 nodes 15768 nps 1433454 hashfull 5 time 11 pv c6c5"}
+{"history":"a3a4R i6i5c","frequency":17,"target_nodes":15000,"bestmove":"h0i2","info":"info depth 7 seldepth 13 multipv 1 score cp 137 nodes 15647 nps 1738555 hashfull 2 time 9 pv h0i2"}
+{"history":"b0c2P i6i5p","frequency":17,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 10 multipv 1 score cp 60 nodes 15091 nps 1676777 hashfull 8 time 9 pv a3a4"}
+{"history":"e3e4A a6a5b","frequency":17,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 11 multipv 1 score cp -25 nodes 15410 nps 1712222 hashfull 2 time 9 pv c3c4"}
+{"history":"e3e4A a6a5r","frequency":17,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 10 multipv 1 score cp -196 nodes 16235 nps 1623500 hashfull 9 time 10 pv a3a4"}
+{"history":"e3e4C c9e7p e4g4","frequency":17,"target_nodes":15000,"bestmove":"g9i7","info":"info depth 6 seldepth 12 multipv 1 score cp -4 nodes 16125 nps 1612500 hashfull 3 time 10 pv g9i7"}
+{"history":"a3a4A i6i5b g3g4B","frequency":16,"target_nodes":15000,"bestmove":"e6e5","info":"info depth 7 seldepth 10 multipv 1 score cp 87 nodes 15109 nps 1510900 hashfull 1 time 10 pv e6e5"}
+{"history":"a3a4B c6c5n i3i4P","frequency":16,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 10 multipv 1 score cp 12 nodes 15014 nps 1251166 hashfull 4 time 12 pv a6a5"}
+{"history":"a3a4C b9a7b i3i4N","frequency":16,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 12 multipv 1 score cp -90 nodes 16082 nps 1462000 hashfull 2 time 11 pv i6i5"}
+{"history":"a3a4N a6a5n i3i4P","frequency":16,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 11 multipv 1 score cp -13 nodes 15984 nps 1776000 hashfull 4 time 9 pv g6g5"}
+{"history":"a3a4N a6a5n i3i4R","frequency":16,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 10 multipv 1 score cp -269 nodes 15802 nps 1755777 hashfull 6 time 9 pv i6i5"}
+{"history":"a3a4N a6a5p i3i4B","frequency":16,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 6 seldepth 9 multipv 1 score cp 69 nodes 15640 nps 1737777 hashfull 8 time 9 pv g6g5"}
+{"history":"a3a4N a6a5p i3i4C","frequency":16,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 7 seldepth 11 multipv 1 score cp -114 nodes 16061 nps 1784555 hashfull 6 time 9 pv h9i7"}
+{"history":"a3a4P e6e5p i3i4A","frequency":16,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 11 multipv 1 score cp 3 nodes 15053 nps 1672555 hashfull 8 time 9 pv g6g5"}
+{"history":"a3a4P i6i5b g3g4C","frequency":16,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 7 seldepth 12 multipv 1 score cp -51 nodes 15449 nps 1544900 hashfull 6 time 10 pv g9e7"}
+{"history":"a3a4P i6i5c h0i2P i5e5","frequency":16,"target_nodes":15000,"bestmove":"g0e2","info":"info depth 6 seldepth 9 multipv 1 score cp -58 nodes 15779 nps 1434454 hashfull 4 time 11 pv g0e2"}
+{"history":"a3a4P i6i5n i3i4P","frequency":16,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 11 multipv 1 score cp -88 nodes 15212 nps 1690222 hashfull 11 time 9 pv g6g5"}
+{"history":"a3a4P i6i5p e3e4P","frequency":16,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 7 seldepth 11 multipv 1 score cp -16 nodes 15958 nps 1773111 hashfull 2 time 9 pv c6c5"}
+{"history":"a3a4R b9c7p a4g4","frequency":16,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -237 nodes 15947 nps 1771888 hashfull 9 time 9 pv i6i5"}
+{"history":"a3a4R i6i5p b2b9C","frequency":16,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 6 seldepth 10 multipv 1 score cp -227 nodes 15660 nps 1740000 hashfull 5 time 9 pv a6a5"}
+{"history":"e3e4C c9e7a e4g4","frequency":16,"target_nodes":15000,"bestmove":"g9i7","info":"info depth 7 seldepth 8 multipv 1 score cp 44 nodes 15453 nps 1717000 hashfull 5 time 9 pv g9i7"}
+{"history":"e3e4C c9e7b","frequency":16,"target_nodes":15000,"bestmove":"e4i4","info":"info depth 6 seldepth 8 multipv 1 score cp 91 nodes 15307 nps 1530700 hashfull 2 time 10 pv e4i4 i6i5"}
+{"history":"a3a4B e6e5p","frequency":15,"target_nodes":15000,"bestmove":"a4c6","info":"info depth 6 seldepth 10 multipv 1 score cp 259 nodes 15571 nps 1730111 hashfull 1 time 9 pv a4c6 c9e7"}
+{"history":"a3a4B e6e5p a4c6","frequency":15,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 14 multipv 1 score cp -190 nodes 15559 nps 1728777 hashfull 5 time 9 pv i6i5"}
+{"history":"a3a4N a6a5r i3i4A","frequency":15,"target_nodes":15000,"bestmove":"b7b0","info":"info depth 7 seldepth 9 multipv 1 score cp 303 nodes 15552 nps 1555200 hashfull 4 time 10 pv b7b0"}
+{"history":"a3a4P e6e5a i3i4P","frequency":15,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 12 multipv 1 score cp -105 nodes 15567 nps 1556700 hashfull 7 time 10 pv g6g5"}
+{"history":"a3a4P g6g5p","frequency":15,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 137 nodes 15446 nps 1930750 hashfull 2 time 8 pv i3i4"}
+{"history":"a3a4P i6i5a i3i4B","frequency":15,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp -60 nodes 15755 nps 1432272 hashfull 6 time 11 pv g6g5"}
+{"history":"a3a4P i6i5b g3g4A","frequency":15,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 6 seldepth 10 multipv 1 score cp 28 nodes 15675 nps 1205769 hashfull 5 time 13 pv g6g5"}
+{"history":"a3a4P i6i5c h0i2C i5i2","frequency":15,"target_nodes":15000,"bestmove":"g0i2","info":"info depth 7 seldepth 10 multipv 1 score cp 51 nodes 15226 nps 1903250 hashfull 4 time 8 pv g0i2"}
+{"history":"a3a4P i6i5c h0i2R i5i2","frequency":15,"target_nodes":15000,"bestmove":"g0i2","info":"info depth 7 seldepth 10 multipv 1 score cp -284 nodes 15713 nps 1964125 hashfull 4 time 8 pv g0i2"}
+{"history":"a3a4R i6i5p b2b9A","frequency":15,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 6 seldepth 11 multipv 1 score cp -293 nodes 15764 nps 1970500 hashfull 4 time 8 pv a6a5"}
+{"history":"b2b9P i6i5p b9c9","frequency":15,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 10 multipv 1 score cp -108 nodes 15516 nps 1724000 hashfull 6 time 9 pv a6a5"}
+{"history":"e3e4A a6a5c","frequency":15,"target_nodes":15000,"bestmove":"b0a2","info":"info depth 7 seldepth 10 multipv 1 score cp -193 nodes 15522 nps 1724666 hashfull 4 time 9 pv b0a2"}
+{"history":"e3e4B a6a5a","frequency":15,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 9 multipv 1 score cp 135 nodes 15408 nps 1926000 hashfull 2 time 8 pv i3i4"}
+{"history":"e3e4C c9e7n","frequency":15,"target_nodes":15000,"bestmove":"e4a4","info":"info depth 7 seldepth 10 multipv 1 score cp 81 nodes 16178 nps 1797555 hashfull 4 time 9 pv e4a4 i6i5"}
+{"history":"e3e4P a6a5c b0a2P","frequency":15,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 9 multipv 1 score cp 140 nodes 15829 nps 1758777 hashfull 3 time 9 pv i6i5"}
+{"history":"e3e4P a6a5p i3i4A","frequency":15,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 8 multipv 1 score cp 56 nodes 15834 nps 1759333 hashfull 8 time 9 pv g6g5"}
+{"history":"e3e4R c9e7n","frequency":15,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 13 multipv 1 score cp 239 nodes 15316 nps 1914500 hashfull 9 time 8 pv i3i4"}
+{"history":"a3a4A e6e5a","frequency":14,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 133 nodes 16031 nps 2003875 hashfull 4 time 8 pv i3i4"}
+{"history":"a3a4A e6e5c","frequency":14,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 6 seldepth 10 multipv 1 score cp -20 nodes 15050 nps 1672222 hashfull 4 time 9 pv c0e2"}
+{"history":"a3a4B c6c5a i3i4B","frequency":14,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp -60 nodes 16090 nps 1787777 hashfull 4 time 9 pv g6g5"}
+{"history":"a3a4C b9a7a i3i4P","frequency":14,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 7 seldepth 12 multipv 1 score cp -158 nodes 16057 nps 1605700 hashfull 6 time 10 pv c6c5"}
+{"history":"a3a4C b9a7b i3i4P","frequency":14,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 7 seldepth 10 multipv 1 score cp -143 nodes 15483 nps 1720333 hashfull 1 time 9 pv c6c5"}
+{"history":"a3a4C c9a7n","frequency":14,"target_nodes":15000,"bestmove":"a4i4","info":"info depth 7 seldepth 9 multipv 1 score cp 234 nodes 15293 nps 1529300 hashfull 6 time 10 pv a4i4 h9g7"}
+{"history":"a3a4N a6a5n i3i4C","frequency":14,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 7 seldepth 10 multipv 1 score cp -195 nodes 15007 nps 1875875 hashfull 3 time 8 pv h9i7"}
+{"history":"a3a4P b7b0b","frequency":14,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 104 nodes 15534 nps 1941750 hashfull 2 time 8 pv i3i4"}
+{"history":"a3a4P h7h0p","frequency":14,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 14 multipv 1 score cp -30 nodes 15118 nps 1679777 hashfull 0 time 9 pv i3i4"}
+{"history":"a3a4P i6i5c h0i2N","frequency":14,"target_nodes":15000,"bestmove":"d9e8","info":"info depth 7 seldepth 11 multipv 1 score cp 44 nodes 16556 nps 1839555 hashfull 3 time 9 pv d9e8"}
+{"history":"a3a4P i6i5n i3i4B g6g5p","frequency":14,"target_nodes":15000,"bestmove":"b0c2","info":"info depth 7 seldepth 9 multipv 1 score cp 73 nodes 15783 nps 1972875 hashfull 6 time 8 pv b0c2"}
+{"history":"a3a4P i6i5r h0g2B i5c5","frequency":14,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 6 seldepth 9 multipv 1 score cp -159 nodes 15648 nps 1738666 hashfull 5 time 9 pv c0e2"}
+{"history":"b0c2B i6i5p","frequency":14,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 7 multipv 1 score cp 119 nodes 15785 nps 1753888 hashfull 3 time 9 pv a3a4"}
+{"history":"b0c2P a6a5r","frequency":14,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp -199 nodes 15962 nps 1596200 hashfull 7 time 10 pv i3i4"}
+{"history":"c3c4A a6a5p","frequency":14,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 36 nodes 15808 nps 1756444 hashfull 8 time 9 pv i3i4"}
+{"history":"e3e4A a6a5p i3i4P","frequency":14,"target_nodes":15000,"bestmove":"e6e5","info":"info depth 7 seldepth 10 multipv 1 score cp 29 nodes 15299 nps 1912375 hashfull 5 time 8 pv e6e5"}
+{"history":"e3e4C c9e7c","frequency":14,"target_nodes":15000,"bestmove":"e4e1","info":"info depth 6 seldepth 11 multipv 1 score cp -69 nodes 15514 nps 1723777 hashfull 5 time 9 pv e4e1 i6i5"}
+{"history":"a3a4A i6i5p c0e2C","frequency":13,"target_nodes":15000,"bestmove":"f9e8","info":"info depth 7 seldepth 11 multipv 1 score cp -146 nodes 15307 nps 1700777 hashfull 6 time 9 pv f9e8"}
+{"history":"a3a4C b9c7p","frequency":13,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 13 multipv 1 score cp 377 nodes 15107 nps 1678555 hashfull 2 time 9 pv i3i4"}
+{"history":"a3a4C b9c7p a4a9","frequency":13,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 12 multipv 1 score cp -410 nodes 15445 nps 1930625 hashfull 9 time 8 pv i6i5"}
+{"history":"a3a4C c9a7n a4i4","frequency":13,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 6 seldepth 11 multipv 1 score cp -153 nodes 15904 nps 1767111 hashfull 8 time 9 pv h9i7"}
+{"history":"a3a4N a6a5p i3i4N","frequency":13,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 11 multipv 1 score cp 63 nodes 15939 nps 1771000 hashfull 5 time 9 pv i6i5"}
+{"history":"a3a4P e6e5n i3i4P","frequency":13,"target_nodes":15000,"bestmove":"f9e8","info":"info depth 6 seldepth 9 multipv 1 score cp -29 nodes 15039 nps 1671000 hashfull 4 time 9 pv f9e8"}
+{"history":"a3a4P i6i5a i3i4A","frequency":13,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 9 multipv 1 score cp -21 nodes 15126 nps 1680666 hashfull 3 time 9 pv g6g5"}
+{"history":"a3a4P i6i5c h0i2B i5e5","frequency":13,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 6 seldepth 10 multipv 1 score cp -42 nodes 15862 nps 1762444 hashfull 5 time 9 pv c0e2"}
+{"history":"a3a4R b9c7r","frequency":13,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 11 multipv 1 score cp 68 nodes 15416 nps 1712888 hashfull 4 time 9 pv i3i4"}
+{"history":"a3a4R i6i5p a4g4","frequency":13,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 9 multipv 1 score cp -247 nodes 15315 nps 1914375 hashfull 4 time 8 pv h9g7"}
+{"history":"c3c4P a6a5n","frequency":13,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 10 multipv 1 score cp -62 nodes 15470 nps 1718888 hashfull 4 time 9 pv i3i4"}
+{"history":"e3e4B a6a5c","frequency":13,"target_nodes":15000,"bestmove":"b0a2","info":"info depth 6 seldepth 13 multipv 1 score cp -120 nodes 15982 nps 1997750 hashfull 5 time 8 pv b0a2"}
+{"history":"e3e4C c9e7c e4e7","frequency":13,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 7 seldepth 10 multipv 1 score cp 63 nodes 15600 nps 1950000 hashfull 4 time 8 pv g9e7"}
+{"history":"e3e4C c9e7r","frequency":13,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 250 nodes 15860 nps 1762222 hashfull 4 time 9 pv i3i4"}
+{"history":"e3e4P a6a5p i3i4B","frequency":13,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp 21 nodes 15819 nps 1757666 hashfull 3 time 9 pv g6g5"}
+{"history":"a3a4A i6i5b g3g4P","frequency":12,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 11 multipv 1 score cp 43 nodes 16057 nps 1784111 hashfull 5 time 9 pv a6a5"}
+{"history":"a3a4A i6i5p c0e2R","frequency":12,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 6 seldepth 9 multipv 1 score cp -165 nodes 16074 nps 2009250 hashfull 5 time 8 pv a6a5"}
+{"history":"a3a4B c6c5b e3e4N","frequency":12,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 9 multipv 1 score cp -146 nodes 15367 nps 1707444 hashfull 8 time 9 pv i6i5"}
+{"history":"a3a4B c6c5p i3i4N","frequency":12,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -9 nodes 15786 nps 1754000 hashfull 3 time 9 pv i6i5"}
+{"history":"a3a4C b9a7p i3i4N","frequency":12,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 12 multipv 1 score cp -127 nodes 15006 nps 1667333 hashfull 8 time 9 pv i6i5"}
+{"history":"a3a4N a6a5a i3i4R","frequency":12,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 10 multipv 1 score cp -310 nodes 15002 nps 1666888 hashfull 2 time 9 pv h9g7"}
+{"history":"a3a4P e6e5p i3i4B","frequency":12,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 13 multipv 1 score cp -29 nodes 15026 nps 1502600 hashfull 3 time 10 pv g6g5"}
+{"history":"a3a4P e6e5p i3i4R","frequency":12,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 9 multipv 1 score cp -295 nodes 16446 nps 1827333 hashfull 9 time 9 pv h9g7"}
+{"history":"a3a4P h7h0a","frequency":12,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 74 nodes 15991 nps 1998875 hashfull 5 time 8 pv i3i4"}
+{"history":"a3a4P i6i5a i3i4C","frequency":12,"target_nodes":15000,"bestmove":"i5h4","info":"info depth 7 seldepth 14 multipv 1 score cp -250 nodes 15077 nps 1884625 hashfull 0 time 8 pv i5h4 h2h7"}
+{"history":"b0c2N i6i5p","frequency":12,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 10 multipv 1 score cp 122 nodes 15407 nps 1925875 hashfull 7 time 8 pv a3a4"}
+{"history":"c0e2P","frequency":12,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 8 seldepth 10 multipv 1 score cp 86 nodes 16240 nps 2030000 hashfull 3 time 8 pv a6a5"}
+{"history":"c3c4C d9e8a","frequency":12,"target_nodes":15000,"bestmove":"c4c9","info":"info depth 6 seldepth 8 multipv 1 score cp 206 nodes 16154 nps 2019250 hashfull 2 time 8 pv c4c9 i6i5"}
+{"history":"e3e4B a6a5b e4g6","frequency":12,"target_nodes":15000,"bestmove":"a5c3","info":"info depth 7 seldepth 9 multipv 1 score cp 0 nodes 15515 nps 1410454 hashfull 3 time 11 pv a5c3 i3i4"}
+{"history":"e3e4N e6e5b","frequency":12,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 6 seldepth 7 multipv 1 score cp 152 nodes 15127 nps 1512700 hashfull 7 time 10 pv a3a4"}
+{"history":"a3a4B c6c5p i3i4C","frequency":11,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 7 seldepth 10 multipv 1 score cp -200 nodes 15287 nps 1273916 hashfull 3 time 12 pv h9i7"}
+{"history":"a3a4B c6c5r b0c2R","frequency":11,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 9 multipv 1 score cp -63 nodes 15500 nps 1550000 hashfull 4 time 10 pv i6i5"}
+{"history":"a3a4C b9a7b a4i4","frequency":11,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 7 seldepth 10 multipv 1 score cp -166 nodes 16295 nps 1629500 hashfull 2 time 10 pv h9i7"}
+{"history":"a3a4C b9a7c a4a7 a9a7p","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 229 nodes 15852 nps 1761333 hashfull 5 time 9 pv i3i4"}
+{"history":"a3a4C b9a7p a4i4","frequency":11,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 7 seldepth 11 multipv 1 score cp -194 nodes 16126 nps 1343833 hashfull 1 time 12 pv h9i7"}
+{"history":"a3a4C b9a7p i3i4A","frequency":11,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp -105 nodes 16188 nps 1618800 hashfull 2 time 10 pv g6g5"}
+{"history":"a3a4C b9a7r a4a7 c9a7p","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 463 nodes 15990 nps 1599000 hashfull 3 time 10 pv i3i4"}
+{"history":"a3a4N a6a5a i3i4C","frequency":11,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 6 seldepth 10 multipv 1 score cp -270 nodes 15483 nps 1548300 hashfull 3 time 10 pv h9i7"}
+{"history":"a3a4N a6a5b i3i4C","frequency":11,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 6 seldepth 10 multipv 1 score cp -176 nodes 15923 nps 1592300 hashfull 2 time 10 pv h9i7"}
+{"history":"a3a4N a6a5c c0a2P","frequency":11,"target_nodes":15000,"bestmove":"a5i5","info":"info depth 7 seldepth 11 multipv 1 score cp 219 nodes 15456 nps 1545600 hashfull 8 time 10 pv a5i5 a4b6 c9e7"}
+{"history":"a3a4N a6a5p i3i4P a5a4 g3g4P","frequency":11,"target_nodes":15000,"bestmove":"d9e8","info":"info depth 7 seldepth 10 multipv 1 score cp 39 nodes 16143 nps 1793666 hashfull 7 time 9 pv d9e8"}
+{"history":"a3a4N a6a5r i3i4P","frequency":11,"target_nodes":15000,"bestmove":"b7b0","info":"info depth 7 seldepth 10 multipv 1 score cp 250 nodes 15662 nps 1423818 hashfull 5 time 11 pv b7b0"}
+{"history":"a3a4N a6a5r i3i4R","frequency":11,"target_nodes":15000,"bestmove":"b7b0","info":"info depth 6 seldepth 10 multipv 1 score cp -28 nodes 15751 nps 1750111 hashfull 3 time 9 pv b7b0"}
+{"history":"a3a4P b7b0r","frequency":11,"target_nodes":15000,"bestmove":"a0b0","info":"info depth 7 seldepth 9 multipv 1 score cp 512 nodes 15886 nps 1985750 hashfull 5 time 8 pv a0b0"}
+{"history":"a3a4P e6e5r c0e2R","frequency":11,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 10 multipv 1 score cp -46 nodes 16250 nps 1477272 hashfull 8 time 11 pv i6i5"}
+{"history":"a3a4P i6i5p c3c4A","frequency":11,"target_nodes":15000,"bestmove":"e6e5","info":"info depth 6 seldepth 11 multipv 1 score cp 1 nodes 15102 nps 1510200 hashfull 5 time 10 pv e6e5"}
+{"history":"a3a4R e6e5r","frequency":11,"target_nodes":15000,"bestmove":"e3e4","info":"info depth 6 seldepth 8 multipv 1 score cp 240 nodes 15848 nps 1056533 hashfull 7 time 15 pv e3e4"}
+{"history":"a3a4R e6e5r a4e4","frequency":11,"target_nodes":15000,"bestmove":"e5e4","info":"info depth 6 seldepth 12 multipv 1 score cp -152 nodes 15455 nps 1545500 hashfull 10 time 10 pv e5e4 e3e4"}
+{"history":"a3a4R e6e5r a4e4 e5e4","frequency":11,"target_nodes":15000,"bestmove":"e3e4","info":"info depth 7 seldepth 10 multipv 1 score cp 136 nodes 15019 nps 1501900 hashfull 9 time 10 pv e3e4"}
+{"history":"a3a4R g6g5p","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 11 multipv 1 score cp 356 nodes 15234 nps 1692666 hashfull 7 time 9 pv i3i4"}
+{"history":"a3a4R i6i5n i3i4A","frequency":11,"target_nodes":15000,"bestmove":"b9c7","info":"info depth 7 seldepth 11 multipv 1 score cp -165 nodes 16035 nps 1457727 hashfull 5 time 11 pv b9c7"}
+{"history":"b2b9Pp i6i5p","frequency":11,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 13 multipv 1 score cp 61 nodes 15938 nps 996125 hashfull 6 time 16 pv a3a4"}
+{"history":"c3c4N i6i5p","frequency":11,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 14 multipv 1 score cp 129 nodes 15648 nps 1564800 hashfull 2 time 10 pv a3a4"}
+{"history":"c3c4P a6a5b","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 14 multipv 1 score cp 96 nodes 15111 nps 1511100 hashfull 4 time 10 pv i3i4"}
+{"history":"c3c4R a6a5p","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 8 multipv 1 score cp 351 nodes 15244 nps 1693777 hashfull 3 time 9 pv i3i4"}
+{"history":"e3e4A a6a5n","frequency":11,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 10 multipv 1 score cp 28 nodes 15076 nps 1675111 hashfull 4 time 9 pv a3a4"}
+{"history":"e3e4N e6e5n","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 125 nodes 16115 nps 1611500 hashfull 4 time 10 pv i3i4"}
+{"history":"e3e4R c9e7b","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 9 multipv 1 score cp 322 nodes 15972 nps 1331000 hashfull 4 time 12 pv i3i4"}
+{"history":"e3e4R c9e7r","frequency":11,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 7 multipv 1 score cp 32 nodes 16303 nps 1482090 hashfull 2 time 11 pv i3i4"}
+{"history":"a3a4A e6e5p i3i4N","frequency":10,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 9 multipv 1 score cp 36 nodes 15452 nps 1545200 hashfull 5 time 10 pv i6i5"}
+{"history":"a3a4A h7h0p","frequency":10,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 13 multipv 1 score cp -87 nodes 15403 nps 1925375 hashfull 5 time 8 pv i3i4"}
+{"history":"a3a4A i6i5n i3i4B","frequency":10,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp 65 nodes 15101 nps 1677888 hashfull 1 time 9 pv g6g5"}
+{"history":"a3a4B c6c5r b0c2P","frequency":10,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 8 multipv 1 score cp 296 nodes 15159 nps 1894875 hashfull 1 time 8 pv i6i5"}
+{"history":"a3a4C b9a7b i3i4A","frequency":10,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 12 multipv 1 score cp -57 nodes 15281 nps 1389181 hashfull 2 time 11 pv g6g5"}
+{"history":"a3a4C b9c7b","frequency":10,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 12 multipv 1 score cp 215 nodes 15285 nps 1528500 hashfull 4 time 10 pv i3i4"}
+{"history":"a3a4N a6a5p i3i4A a5a4 g0e2P","frequency":10,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 11 multipv 1 score cp 211 nodes 15225 nps 1015000 hashfull 5 time 15 pv i6i5"}
+{"history":"a3a4N a6a5p i3i4B g6g5r","frequency":10,"target_nodes":15000,"bestmove":"h0g2","info":"info depth 7 seldepth 9 multipv 1 score cp -275 nodes 15549 nps 1727666 hashfull 2 time 9 pv h0g2"}
+{"history":"a3a4N a6a5p i3i4C h9i7n","frequency":10,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 13 multipv 1 score cp 93 nodes 16460 nps 1646000 hashfull 5 time 10 pv c3c4"}
+{"history":"a3a4N a6a5r i3i4B","frequency":10,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 11 multipv 1 score cp 199 nodes 15265 nps 1696111 hashfull 3 time 9 pv g6g5"}
+{"history":"a3a4P e6e5b c3c4P","frequency":10,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 9 multipv 1 score cp -70 nodes 15910 nps 1767777 hashfull 6 time 9 pv i6i5"}
+{"history":"a3a4P e6e5c c0e2N","frequency":10,"target_nodes":15000,"bestmove":"e5e8","info":"info depth 6 seldepth 11 multipv 1 score cp -61 nodes 15195 nps 1688333 hashfull 2 time 9 pv e5e8 i3i4"}
+{"history":"a3a4P e6e5c c0e2P","frequency":10,"target_nodes":15000,"bestmove":"e5i5","info":"info depth 6 seldepth 10 multipv 1 score cp 85 nodes 15349 nps 1534900 hashfull 2 time 10 pv e5i5 i3i4"}
+{"history":"a3a4P h7h0b","frequency":10,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 8 seldepth 10 multipv 1 score cp 78 nodes 15693 nps 1961625 hashfull 8 time 8 pv i3i4"}
+{"history":"a3a4P h7h0c","frequency":10,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 11 multipv 1 score cp 164 nodes 15330 nps 1916250 hashfull 2 time 8 pv i3i4"}
+{"history":"a3a4P i6i5a i3i4C i5h4","frequency":10,"target_nodes":15000,"bestmove":"h2h7","info":"info depth 7 seldepth 12 multipv 1 score cp 260 nodes 15835 nps 1583500 hashfull 6 time 10 pv h2h7"}
+{"history":"a3a4P i6i5a i3i4R","frequency":10,"target_nodes":15000,"bestmove":"h7h4","info":"info depth 7 seldepth 10 multipv 1 score cp -163 nodes 16293 nps 1810333 hashfull 5 time 9 pv h7h4"}
+{"history":"a3a4P i6i5b g3g4R","frequency":10,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 9 multipv 1 score cp -300 nodes 16034 nps 1457636 hashfull 1 time 11 pv h9g7"}
+{"history":"a3a4P i6i5p c0e2P g6g5p","frequency":10,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 9 multipv 1 score cp -53 nodes 15661 nps 1566100 hashfull 3 time 10 pv c3c4"}
+{"history":"a3a4R b9c7c","frequency":10,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 14 multipv 1 score cp 248 nodes 15175 nps 1517500 hashfull 3 time 10 pv i3i4"}
+{"history":"a3a4R b9c7r a4e4","frequency":10,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 5 seldepth 7 multipv 1 score cp -37 nodes 15498 nps 1549800 hashfull 4 time 10 pv g9e7"}
+{"history":"a3a4R e6e5b","frequency":10,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 9 multipv 1 score cp 331 nodes 16017 nps 1601700 hashfull 1 time 10 pv i3i4"}
+{"history":"a3a4R i6i5a a4g4","frequency":10,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 9 multipv 1 score cp -259 nodes 15293 nps 1699222 hashfull 6 time 9 pv h9g7"}
+{"history":"c3c4P a6a5a","frequency":10,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 177 nodes 16149 nps 1794333 hashfull 5 time 9 pv i3i4"}
+{"history":"e3e4B a6a5n","frequency":10,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 11 multipv 1 score cp 79 nodes 15492 nps 1721333 hashfull 5 time 9 pv a3a4"}
+{"history":"e3e4C c9e7r e4e7","frequency":10,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 7 seldepth 8 multipv 1 score cp -212 nodes 15462 nps 1718000 hashfull 8 time 9 pv g9e7"}
+{"history":"e3e4N e6e5c","frequency":10,"target_nodes":15000,"bestmove":"g0e2","info":"info depth 6 seldepth 10 multipv 1 score cp 31 nodes 15096 nps 1509600 hashfull 3 time 10 pv g0e2"}
+{"history":"e3e4P a6a5n a3a4A","frequency":10,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 8 multipv 1 score cp 96 nodes 15012 nps 1876500 hashfull 9 time 8 pv i6i5"}
+{"history":"e3e4P a6a5p i3i4N","frequency":10,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp 13 nodes 16297 nps 1358083 hashfull 3 time 12 pv i6i5"}
+{"history":"e3e4R c9e7b e4e6","frequency":10,"target_nodes":15000,"bestmove":"d9e8","info":"info depth 7 seldepth 10 multipv 1 score cp -278 nodes 15346 nps 1705111 hashfull 4 time 9 pv d9e8"}
+{"history":"e3e4R c9e7c","frequency":10,"target_nodes":15000,"bestmove":"e4e1","info":"info depth 8 seldepth 10 multipv 1 score cp -304 nodes 16033 nps 1457545 hashfull 1 time 11 pv e4e1 e7e1 d0e1"}
+{"history":"e3e4R c9e7c e4e2","frequency":10,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 11 multipv 1 score cp 352 nodes 15591 nps 1732333 hashfull 4 time 9 pv a6a5"}
+{"history":"e3e4R c9e7n e4e6","frequency":10,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 6 seldepth 8 multipv 1 score cp -163 nodes 15542 nps 1554200 hashfull 4 time 10 pv h9g7"}
+{"history":"e3e4R c9e7p e4g4","frequency":10,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 9 multipv 1 score cp -131 nodes 15456 nps 1545600 hashfull 5 time 10 pv i6i5"}
+{"history":"a3a4A c6c5p","frequency":9,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 26 nodes 15295 nps 1699444 hashfull 3 time 9 pv i3i4"}
+{"history":"a3a4A g6g5c","frequency":9,"target_nodes":15000,"bestmove":"g0e2","info":"info depth 6 seldepth 9 multipv 1 score cp 14 nodes 15094 nps 1509400 hashfull 2 time 10 pv g0e2"}
+{"history":"a3a4A i6i5b g3g4B e6e5a","frequency":9,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 12 multipv 1 score cp 30 nodes 15501 nps 1550100 hashfull 3 time 10 pv c3c4"}
+{"history":"a3a4B c6c5b e3e4P i6i5p","frequency":9,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 11 multipv 1 score cp 143 nodes 15416 nps 1712888 hashfull 5 time 9 pv g3g4"}
+{"history":"a3a4B c6c5c d0e1P","frequency":9,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 6 seldepth 9 multipv 1 score cp 158 nodes 15985 nps 1776111 hashfull 5 time 9 pv i6i5"}
+{"history":"a3a4B c6c5n i3i4N","frequency":9,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 12 multipv 1 score cp 23 nodes 16184 nps 1244923 hashfull 3 time 13 pv i6i5"}
+{"history":"a3a4C b9a7a a4i4","frequency":9,"target_nodes":15000,"bestmove":"h9i7","info":"info depth 7 seldepth 9 multipv 1 score cp -186 nodes 16031 nps 1457363 hashfull 2 time 11 pv h9i7"}
+{"history":"a3a4N a6a5a i3i4A","frequency":9,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 9 multipv 1 score cp -44 nodes 16269 nps 1626900 hashfull 3 time 10 pv g6g5"}
+{"history":"a3a4N a6a5b c3c4A","frequency":9,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 11 multipv 1 score cp -19 nodes 15550 nps 1727777 hashfull 6 time 9 pv i6i5"}
+{"history":"a3a4N a6a5b c3c4P","frequency":9,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -26 nodes 15058 nps 1254833 hashfull 2 time 12 pv i6i5"}
+{"history":"a3a4N a6a5r i3i4A a5g5","frequency":9,"target_nodes":15000,"bestmove":"h0g2","info":"info depth 7 seldepth 11 multipv 1 score cp -191 nodes 15264 nps 1526400 hashfull 6 time 10 pv h0g2"}
+{"history":"a3a4P e6e5a i3i4B","frequency":9,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 6 seldepth 10 multipv 1 score cp -49 nodes 15790 nps 1754444 hashfull 4 time 9 pv g6g5"}
+{"history":"a3a4P e6e5r c0e2B","frequency":9,"target_nodes":15000,"bestmove":"e5e3","info":"info depth 7 seldepth 10 multipv 1 score cp 245 nodes 15708 nps 1570800 hashfull 3 time 10 pv e5e3 f0e1"}
+{"history":"a3a4P h7h0n","frequency":9,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 8 multipv 1 score cp 131 nodes 15111 nps 1888875 hashfull 4 time 8 pv i3i4"}
+{"history":"a3a4P i6i5b g3g4B e6e5c","frequency":9,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 6 seldepth 9 multipv 1 score cp -22 nodes 15333 nps 1393909 hashfull 4 time 11 pv c0e2"}
+{"history":"a3a4P i6i5c h0i2N i5e5","frequency":9,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 6 seldepth 10 multipv 1 score cp 0 nodes 15488 nps 1548800 hashfull 5 time 10 pv c0e2"}
+{"history":"a3a4P i6i5p g0e2R","frequency":9,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 8 multipv 1 score cp -179 nodes 16017 nps 1601700 hashfull 5 time 10 pv g6g5"}
+{"history":"a3a4P i6i5p h0g2N","frequency":9,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 9 multipv 1 score cp -39 nodes 15997 nps 1777444 hashfull 5 time 9 pv g6g5"}
+{"history":"a3a4P i6i5r c3c4R","frequency":9,"target_nodes":15000,"bestmove":"i5c5","info":"info depth 7 seldepth 10 multipv 1 score cp 17 nodes 16064 nps 1235692 hashfull 6 time 13 pv i5c5 c4d4 b9c7"}
+{"history":"a3a4P i6i5r c3c4R i5c5","frequency":9,"target_nodes":15000,"bestmove":"c4d4","info":"info depth 6 seldepth 8 multipv 1 score cp -2 nodes 15542 nps 1554200 hashfull 9 time 10 pv c4d4 c9e7"}
+{"history":"a3a4P i6i5r c3c4R i5c5 c4c5","frequency":9,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 7 seldepth 9 multipv 1 score cp 23 nodes 15499 nps 1549900 hashfull 3 time 10 pv c6c5"}
+{"history":"a3a4P i6i5r h0g2B i5c5 b0c2R","frequency":9,"target_nodes":15000,"bestmove":"b7b3","info":"info depth 6 seldepth 12 multipv 1 score cp -23 nodes 15963 nps 1451181 hashfull 2 time 11 pv b7b3"}
+{"history":"a3a4P i6i5r h0g2C","frequency":9,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 6 seldepth 10 multipv 1 score cp 108 nodes 15061 nps 1506100 hashfull 5 time 10 pv h9g7"}
+{"history":"a3a4P i6i5r h0g2C i5c5","frequency":9,"target_nodes":15000,"bestmove":"b0c2","info":"info depth 7 seldepth 13 multipv 1 score cp -53 nodes 16037 nps 1603700 hashfull 4 time 10 pv b0c2"}
+{"history":"a3a4P i6i5r h0g2R","frequency":9,"target_nodes":15000,"bestmove":"i5e5","info":"info depth 7 seldepth 10 multipv 1 score cp -53 nodes 15976 nps 1597600 hashfull 5 time 10 pv i5e5 c0e2"}
+{"history":"a3a4R b9c7n","frequency":9,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 9 multipv 1 score cp 290 nodes 15731 nps 1210076 hashfull 4 time 13 pv i3i4"}
+{"history":"b2b6P","frequency":9,"target_nodes":15000,"bestmove":"b7b0","info":"info depth 7 seldepth 10 multipv 1 score cp -5 nodes 16013 nps 2001625 hashfull 6 time 8 pv b7b0"}
+{"history":"b2b9Pp i6i5n","frequency":9,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 68 nodes 15172 nps 1896500 hashfull 2 time 8 pv i3i4"}
+{"history":"c0e2A","frequency":9,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -14 nodes 15126 nps 1512600 hashfull 10 time 10 pv i6i5"}
+{"history":"e3e4B a6a5a e4g6","frequency":9,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 12 multipv 1 score cp -86 nodes 15603 nps 1733666 hashfull 3 time 9 pv i6i5"}
+{"history":"e3e4B a6a5r","frequency":9,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 10 multipv 1 score cp -160 nodes 15521 nps 1940125 hashfull 5 time 8 pv a3a4"}
+{"history":"e3e4N e6e5p e4d2","frequency":9,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -12 nodes 16088 nps 1787555 hashfull 8 time 9 pv i6i5"}
+{"history":"e3e4P a6a5a i3i4C","frequency":9,"target_nodes":15000,"bestmove":"g9i7","info":"info depth 7 seldepth 9 multipv 1 score cp -176 nodes 16141 nps 1793444 hashfull 2 time 9 pv g9i7"}
+{"history":"a3a4A c6c5n","frequency":8,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 12 multipv 1 score cp 32 nodes 16165 nps 2020625 hashfull 2 time 8 pv c3c4"}
+{"history":"a3a4A e6e5r","frequency":8,"target_nodes":15000,"bestmove":"c0e2","info":"info depth 7 seldepth 9 multipv 1 score cp -103 nodes 16003 nps 1600300 hashfull 2 time 10 pv c0e2"}
+{"history":"a3a4A g6g5p","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 61 nodes 15553 nps 1036866 hashfull 4 time 15 pv i3i4"}
+{"history":"a3a4A i6i5b g3g4R h9g7p","frequency":8,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 11 multipv 1 score cp 286 nodes 16255 nps 1354583 hashfull 5 time 12 pv c3c4"}
+{"history":"a3a4A i6i5p b0c2P","frequency":8,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 9 multipv 1 score cp 106 nodes 15041 nps 1880125 hashfull 6 time 8 pv a6a5"}
+{"history":"a3a4A i6i5p c0e2B","frequency":8,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 14 multipv 1 score cp 89 nodes 15028 nps 1878500 hashfull 7 time 8 pv a6a5"}
+{"history":"a3a4A i6i5r c3c4C","frequency":8,"target_nodes":15000,"bestmove":"c9e7","info":"info depth 5 seldepth 9 multipv 1 score cp 252 nodes 15124 nps 1163384 hashfull 3 time 13 pv c9e7"}
+{"history":"a3a4A i6i5r c3c4C i5c5","frequency":8,"target_nodes":15000,"bestmove":"c4e4","info":"info depth 6 seldepth 10 multipv 1 score cp -300 nodes 15154 nps 1515400 hashfull 5 time 10 pv c4e4 g9e7"}
+{"history":"a3a4A i6i5r c3c4C i5c5 c4e4","frequency":8,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 6 seldepth 9 multipv 1 score cp 285 nodes 16131 nps 1344250 hashfull 8 time 12 pv g9e7"}
+{"history":"a3a4A i6i5r c3c4P","frequency":8,"target_nodes":15000,"bestmove":"h7h0","info":"info depth 7 seldepth 9 multipv 1 score cp 292 nodes 15266 nps 1696222 hashfull 6 time 9 pv h7h0"}
+{"history":"a3a4A i6i5r h0g2P","frequency":8,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 10 multipv 1 score cp 325 nodes 15376 nps 1708444 hashfull 5 time 9 pv a6a5"}
+{"history":"a3a4C b9a7a i3i4B","frequency":8,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 6 seldepth 12 multipv 1 score cp -137 nodes 16116 nps 1611600 hashfull 2 time 10 pv g6g5"}
+{"history":"a3a4C b9a7a i3i4N","frequency":8,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 12 multipv 1 score cp -117 nodes 15554 nps 1555400 hashfull 1 time 10 pv i6i5"}
+{"history":"a3a4C b9a7c a4a7 a9a7n","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 186 nodes 15315 nps 1914375 hashfull 3 time 8 pv i3i4"}
+{"history":"a3a4C b9a7n i3i4A","frequency":8,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 6 seldepth 10 multipv 1 score cp -51 nodes 15835 nps 1583500 hashfull 6 time 10 pv g6g5"}
+{"history":"a3a4C c9a7b","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 9 multipv 1 score cp 195 nodes 15894 nps 1589400 hashfull 4 time 10 pv i3i4"}
+{"history":"a3a4C c9a7c","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 11 multipv 1 score cp 91 nodes 15445 nps 1716111 hashfull 1 time 9 pv i3i4"}
+{"history":"a3a4N a6a5a i3i4C h9i7p","frequency":8,"target_nodes":15000,"bestmove":"h0g2","info":"info depth 6 seldepth 9 multipv 1 score cp 297 nodes 15001 nps 1500100 hashfull 1 time 10 pv h0g2"}
+{"history":"a3a4N a6a5b c3c4R","frequency":8,"target_nodes":15000,"bestmove":"b9c7","info":"info depth 7 seldepth 9 multipv 1 score cp -286 nodes 15927 nps 1769666 hashfull 4 time 9 pv b9c7"}
+{"history":"a3a4N a6a5c c0a2P a5i5","frequency":8,"target_nodes":15000,"bestmove":"a4b6","info":"info depth 7 seldepth 12 multipv 1 score cp -183 nodes 16444 nps 1644400 hashfull 3 time 10 pv a4b6 g9e7"}
+{"history":"a3a4N h7h0c","frequency":8,"target_nodes":15000,"bestmove":"a4b6","info":"info depth 8 seldepth 12 multipv 1 score cp 239 nodes 15716 nps 1746222 hashfull 3 time 9 pv a4b6 b7b2"}
+{"history":"a3a4P b7b0c","frequency":8,"target_nodes":15000,"bestmove":"a0b0","info":"info depth 7 seldepth 8 multipv 1 score cp 185 nodes 15160 nps 1895000 hashfull 6 time 8 pv a0b0"}
+{"history":"a3a4P b7b0n","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 169 nodes 15429 nps 1928625 hashfull 3 time 8 pv i3i4"}
+{"history":"a3a4P e6e5a i3i4R","frequency":8,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -282 nodes 15264 nps 1696000 hashfull 2 time 9 pv i6i5"}
+{"history":"a3a4P e6e5b c3c4N","frequency":8,"target_nodes":15000,"bestmove":"e5g3","info":"info depth 6 seldepth 8 multipv 1 score cp -130 nodes 15245 nps 1524500 hashfull 6 time 10 pv e5g3"}
+{"history":"a3a4P e6e5b c3c4N e5g3","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 91 nodes 15449 nps 1716555 hashfull 3 time 9 pv i3i4"}
+{"history":"a3a4P e6e5b c3c4R","frequency":8,"target_nodes":15000,"bestmove":"b9c7","info":"info depth 8 seldepth 9 multipv 1 score cp -319 nodes 15391 nps 1710111 hashfull 2 time 9 pv b9c7"}
+{"history":"a3a4P e6e5r c0e2R i6i5p","frequency":8,"target_nodes":15000,"bestmove":"e3e4","info":"info depth 6 seldepth 7 multipv 1 score cp 269 nodes 15566 nps 1556600 hashfull 9 time 10 pv e3e4"}
+{"history":"a3a4P i6i5a i3i4N","frequency":8,"target_nodes":15000,"bestmove":"h7h4","info":"info depth 6 seldepth 10 multipv 1 score cp -114 nodes 15112 nps 1679111 hashfull 2 time 9 pv h7h4"}
+{"history":"a3a4P i6i5b g3g4N","frequency":8,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 10 multipv 1 score cp -42 nodes 15312 nps 1531200 hashfull 4 time 10 pv g6g5"}
+{"history":"a3a4P i6i5p c0e2C g6g5p","frequency":8,"target_nodes":15000,"bestmove":"e2e6","info":"info depth 7 seldepth 11 multipv 1 score cp 324 nodes 15238 nps 1385272 hashfull 4 time 11 pv e2e6 h9g7"}
+{"history":"a3a4P i6i5p c3c4P","frequency":8,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 9 multipv 1 score cp -35 nodes 15896 nps 1589600 hashfull 7 time 10 pv g6g5"}
+{"history":"a3a4P i6i5p h0g2P","frequency":8,"target_nodes":15000,"bestmove":"c6c5","info":"info depth 7 seldepth 10 multipv 1 score cp 48 nodes 15641 nps 1303416 hashfull 2 time 12 pv c6c5"}
+{"history":"a3a4P i6i5r h0g2N","frequency":8,"target_nodes":15000,"bestmove":"i5g5","info":"info depth 7 seldepth 10 multipv 1 score cp 144 nodes 15243 nps 1524300 hashfull 3 time 10 pv i5g5 c3c4"}
+{"history":"a3a4R b9c7c a4g4","frequency":8,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 8 multipv 1 score cp -138 nodes 15356 nps 1706222 hashfull 6 time 9 pv i6i5"}
+{"history":"a3a4R g6g5b","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 11 multipv 1 score cp 325 nodes 15646 nps 1955750 hashfull 6 time 8 pv i3i4"}
+{"history":"a3a4R i6i5a b2b9P","frequency":8,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 9 multipv 1 score cp -474 nodes 15280 nps 1697777 hashfull 4 time 9 pv a6a5"}
+{"history":"a3a4R i6i5b a4g4","frequency":8,"target_nodes":15000,"bestmove":"h9g7","info":"info depth 7 seldepth 13 multipv 1 score cp -192 nodes 15062 nps 1673555 hashfull 5 time 9 pv h9g7"}
+{"history":"a3a4R i6i5n a4c4","frequency":8,"target_nodes":15000,"bestmove":"b9c7","info":"info depth 7 seldepth 10 multipv 1 score cp -259 nodes 15437 nps 1715222 hashfull 5 time 9 pv b9c7"}
+{"history":"a3a4R i6i5p b2b9P a6a5r a4a5","frequency":8,"target_nodes":15000,"bestmove":"a9a5","info":"info depth 7 seldepth 11 multipv 1 score cp -314 nodes 15766 nps 1751777 hashfull 6 time 9 pv a9a5"}
+{"history":"a3a4R i6i5p b2b9Pp a6a5r","frequency":8,"target_nodes":15000,"bestmove":"a4a5","info":"info depth 8 seldepth 12 multipv 1 score cp 214 nodes 15515 nps 1723888 hashfull 5 time 9 pv a4a5 a9a5"}
+{"history":"b0c2A a6a5p","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 82 nodes 15006 nps 1875750 hashfull 2 time 8 pv i3i4"}
+{"history":"b0c2B i6i5b","frequency":8,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 8 seldepth 12 multipv 1 score cp 76 nodes 15733 nps 1748111 hashfull 5 time 9 pv g3g4"}
+{"history":"b0c2B i6i5c","frequency":8,"target_nodes":15000,"bestmove":"h0i2","info":"info depth 7 seldepth 11 multipv 1 score cp -70 nodes 16134 nps 1613400 hashfull 10 time 10 pv h0i2"}
+{"history":"b0c2C a6a5b","frequency":8,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 11 multipv 1 score cp 146 nodes 15488 nps 1290666 hashfull 1 time 12 pv c3c4"}
+{"history":"b0c2C a6a5p","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 157 nodes 15278 nps 1909750 hashfull 5 time 8 pv i3i4"}
+{"history":"b0c2P i6i5b","frequency":8,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 8 multipv 1 score cp 42 nodes 15242 nps 1016133 hashfull 6 time 15 pv g3g4"}
+{"history":"b0c2P i6i5c","frequency":8,"target_nodes":15000,"bestmove":"h0i2","info":"info depth 7 seldepth 10 multipv 1 score cp -149 nodes 15769 nps 1576900 hashfull 4 time 10 pv h0i2"}
+{"history":"b0c2P i6i5n","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 10 multipv 1 score cp 44 nodes 16508 nps 1031750 hashfull 9 time 16 pv i3i4"}
+{"history":"b2b9Pa i6i5p","frequency":8,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 9 multipv 1 score cp 112 nodes 15481 nps 1548100 hashfull 3 time 10 pv a3a4"}
+{"history":"c3c4B a6a5p","frequency":8,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 11 multipv 1 score cp 36 nodes 15409 nps 1712111 hashfull 6 time 9 pv i3i4"}
+{"history":"c3c4B a6a5r","frequency":8,"target_nodes":15000,"bestmove":"b0c2","info":"info depth 7 seldepth 12 multipv 1 score cp -169 nodes 16118 nps 1465272 hashfull 5 time 11 pv b0c2"}
+{"history":"e3e4C c9e7c e4e7 g9e7p","frequency":8,"target_nodes":15000,"bestmove":"a3a4","info":"info depth 7 seldepth 9 multipv 1 score cp -9 nodes 15831 nps 1759000 hashfull 5 time 9 pv a3a4"}
+{"history":"e3e4P a6a5c b0a2B","frequency":8,"target_nodes":15000,"bestmove":"a5i5","info":"info depth 6 seldepth 13 multipv 1 score cp 100 nodes 15255 nps 1695000 hashfull 6 time 9 pv a5i5 h0i2"}
+{"history":"e3e4P a6a5p i3i4P c6c5p","frequency":8,"target_nodes":15000,"bestmove":"g3g4","info":"info depth 7 seldepth 7 multipv 1 score cp 71 nodes 16163 nps 1616300 hashfull 3 time 10 pv g3g4"}
+{"history":"e3e4P a6a5r i3i4A","frequency":8,"target_nodes":15000,"bestmove":"b7b0","info":"info depth 7 seldepth 10 multipv 1 score cp 322 nodes 16046 nps 1604600 hashfull 3 time 10 pv b7b0"}
+{"history":"e3e4P a6a5r i3i4P","frequency":8,"target_nodes":15000,"bestmove":"b7b0","info":"info depth 7 seldepth 11 multipv 1 score cp 253 nodes 16059 nps 1605900 hashfull 4 time 10 pv b7b0"}
+{"history":"e3e4R c9e7p a3a4P","frequency":8,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 10 multipv 1 score cp -247 nodes 16205 nps 1620500 hashfull 1 time 10 pv i6i5"}
+{"history":"a3a4A b7b0a","frequency":7,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 9 multipv 1 score cp 15 nodes 15077 nps 1884625 hashfull 5 time 8 pv i3i4"}
+{"history":"a3a4A b7b0r","frequency":7,"target_nodes":15000,"bestmove":"a0b0","info":"info depth 7 seldepth 9 multipv 1 score cp 433 nodes 15989 nps 1998625 hashfull 8 time 8 pv a0b0"}
+{"history":"a3a4A c6c5a","frequency":7,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 6 seldepth 9 multipv 1 score cp 97 nodes 15833 nps 1759222 hashfull 9 time 9 pv i3i4"}
+{"history":"a3a4A e6e5b","frequency":7,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 9 multipv 1 score cp 34 nodes 15825 nps 1438636 hashfull 8 time 11 pv c3c4"}
+{"history":"a3a4A i6i5b g3g4C","frequency":7,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 6 seldepth 10 multipv 1 score cp -37 nodes 15825 nps 1582500 hashfull 5 time 10 pv g9e7"}
+{"history":"a3a4A i6i5n i3i4B g6g5b","frequency":7,"target_nodes":15000,"bestmove":"e3e4","info":"info depth 7 seldepth 9 multipv 1 score cp 45 nodes 15711 nps 1571100 hashfull 5 time 10 pv e3e4"}
+{"history":"a3a4A i6i5p h0g2P","frequency":7,"target_nodes":15000,"bestmove":"a6a5","info":"info depth 7 seldepth 10 multipv 1 score cp 107 nodes 15690 nps 1426363 hashfull 6 time 11 pv a6a5"}
+{"history":"a3a4B c6c5a i3i4B g6g5p","frequency":7,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 6 seldepth 11 multipv 1 score cp 117 nodes 15061 nps 1673444 hashfull 4 time 9 pv c3c4"}
+{"history":"a3a4B c6c5a i3i4P b9c7p","frequency":7,"target_nodes":15000,"bestmove":"c3c4","info":"info depth 7 seldepth 10 multipv 1 score cp 178 nodes 15185 nps 1518500 hashfull 6 time 10 pv c3c4"}
+{"history":"a3a4B c6c5b e3e4R","frequency":7,"target_nodes":15000,"bestmove":"g9e7","info":"info depth 6 seldepth 7 multipv 1 score cp -240 nodes 15530 nps 1553000 hashfull 8 time 10 pv g9e7"}
+{"history":"a3a4B c6c5c d0e1P c5c0","frequency":7,"target_nodes":15000,"bestmove":"b0a2","info":"info depth 7 seldepth 9 multipv 1 score cp -50 nodes 16288 nps 1628800 hashfull 2 time 10 pv b0a2"}
+{"history":"a3a4B c6c5r b0c2N","frequency":7,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 11 multipv 1 score cp 277 nodes 15489 nps 1721000 hashfull 3 time 9 pv i6i5"}
+{"history":"a3a4C b9a7p i3i4B","frequency":7,"target_nodes":15000,"bestmove":"g6g5","info":"info depth 7 seldepth 13 multipv 1 score cp -158 nodes 15777 nps 1314750 hashfull 5 time 12 pv g6g5"}
+{"history":"a3a4C b9a7r a4a7 a9a7p","frequency":7,"target_nodes":15000,"bestmove":"i3i4","info":"info depth 7 seldepth 8 multipv 1 score cp 563 nodes 15058 nps 1882250 hashfull 7 time 8 pv i3i4"}
+{"history":"a3a4C b9c7a","frequency":7,"target_nodes":15000,"bestmove":"a4a9","info":"info depth 7 seldepth 11 multipv 1 score cp 328 nodes 16207 nps 1800777 hashfull 1 time 9 pv a4a9 i6i5"}
+{"history":"a3a4C b9c7a a4a9","frequency":7,"target_nodes":15000,"bestmove":"i6i5","info":"info depth 7 seldepth 17 multipv 1 score cp -285 nodes 15034 nps 1670444 hashfull 5 time 9 pv i6i5"}
+{"history":"a3a4C b9c7c","frequency":7,"target_nodes":15000,"bestmove":"a4a9","info":"info depth 7 seldepth 10 multipv 1 score cp 270 nodes 15079 nps 1507900 hashfull 2 time 10 pv a4a9 i6i5"}

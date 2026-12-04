@@ -32,4 +32,4 @@ python3 research/summarize.py experiments/holdout-native-policy-50
 
 可以直接下载[已编译的原生候选和对应源码](artifacts/native-policy-v1)，或下载[完整 384 通道蒸馏网络](artifacts/projected-384)。我们从远端干净检出构建了裁判，重放两组共 400 局独立验证，并用官方程序载入下载和重建的网络执行搜索。[远端复核日志](research/readback/verified-3c24962.log)
 
-第一轮本地自对弈生成 512 局、39,816 条逐步记录。训练按布局留出 107 局。更新后的网络在每步 50 毫秒的 64 局开发赛中取得 30 胜、1 和、33 负。开放[完整 NNUE 下载](artifacts/selfplay-round1)、[训练与验证数据](selfplay/round1/shards)和[逐局记录](selfplay/round1/development)。另一个用公开专家局面训练的网络在每步 8,192 节点的 64 局开发赛中取得 35 胜、29 负。[专家网络与完整参数](challengers/compression)
+第一轮本地自对弈生成 512 局、39,816 条逐步记录。训练按布局留出 107 局。更新后的网络在每步 50 毫秒的 64 局开发赛中取得 30 胜、1 和、33 负。开放[完整 NNUE 下载](artifacts/selfplay-round1)、[训练与验证数据](selfplay/round1/shards)和[逐局记录](selfplay/round1/development)。另一个用公开专家局面训练的网络在每步 8,192 节点的 64 局开发赛中取得 35 胜、29 负；在每步 50 毫秒的另一批 48 局中取得 21 胜、2 和、25 负。[专家网络与完整参数](challengers/compression)

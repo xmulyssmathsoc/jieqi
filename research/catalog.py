@@ -18,6 +18,9 @@ for name in sorted(set(listed)):
     if "scheduled" not in summary or not path.with_name("manifest.json").is_file():
         continue
     manifest = json.loads(path.with_name("manifest.json").read_text())
-    writer.writerow([path.parent.relative_to(root), manifest.get("go", "see manifest"), manifest["pairs"],
+    budget = manifest.get("go")
+    if budget is None and "initial_ms" in manifest:
+        budget = f'Fischer {manifest["initial_ms"]}ms + {manifest["increment_ms"]}ms/move'
+    writer.writerow([path.parent.relative_to(root), budget or "see manifest", manifest["pairs"],
                      summary["wins"], summary["draws"], summary["losses"], summary["technical"],
                      f'{summary["wins"] / summary["scheduled"]:.4%}'])

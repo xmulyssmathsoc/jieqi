@@ -82,3 +82,20 @@
 82/100 pair=40 red=candidate plies=86 winner=baseline RED_LOSES
 83/100 pair=41 red=baseline plies=144 winner=candidate RED_LOSES
 84/100 pair=41 red=candidate plies=99 winner=candidate BLACK_LOSES
+85/100 pair=42 red=baseline plies=100 winner=candidate RED_LOSES
+86/100 pair=42 red=candidate plies=61 winner=candidate BLACK_LOSES
+87/100 pair=43 red=baseline plies=78 winner=candidate RED_LOSES
+88/100 pair=43 red=candidate plies=37 winner=candidate BLACK_LOSES
+89/100 pair=44 red=baseline plies=70 winner=candidate RED_LOSES
+90/100 pair=44 red=candidate plies=125 winner=candidate BLACK_LOSES
+91/100 pair=45 red=baseline plies=53 winner=baseline BLACK_LOSES
+92/100 pair=45 red=candidate plies=35 winner=candidate BLACK_LOSES
+93/100 pair=46 red=baseline plies=94 winner=baseline BLACK_LOSES
+94/100 pair=46 red=candidate plies=95 winner=candidate BLACK_LOSES
+95/100 pair=47 red=baseline plies=75 winner=baseline BLACK_LOSES
+96/100 pair=47 red=candidate plies=84 winner=baseline RED_LOSES
+97/100 pair=48 red=baseline plies=77 winner=baseline BLACK_LOSES
+98/100 pair=48 red=candidate plies=67 winner=candidate BLACK_LOSES
+99/100 pair=49 red=baseline plies=118 winner=candidate RED_LOSES
+100/100 pair=49 red=candidate plies=45 winner=candidate BLACK_LOSES
+{"wins": 54, "draws": 1, "losses": 45, "technical": 0, "scheduled": 100, "win_rate": 0.54}

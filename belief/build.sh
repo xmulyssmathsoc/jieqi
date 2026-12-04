@@ -4,6 +4,7 @@ root=$(cd "$(dirname "$0")/.." && pwd)
 variant=${BELIEF_MODEL:-stratified}
 case "$variant" in
   stratified) build="$root/.cache/belief-build"; patcher=prepare_source.py ;;
+  covariance) build="$root/.cache/reveal-covariance"; patcher=prepare_covariance.py ;;
   capture-calibrated) build="$root/.cache/capture-calibrated"; patcher=prepare_information.py ;;
   private) build="$root/.cache/capture-voi"; patcher=prepare_information.py ;;
   posterior) build="$root/.cache/live-urn"; patcher=prepare_posterior.py ;;

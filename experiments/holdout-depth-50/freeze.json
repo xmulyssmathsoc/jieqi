@@ -1,0 +1,36 @@
+{
+  "stage": "Independent confirmation of the frozen 768-channel deep-minus-short NNUE. Newly drawn seed only after both development matches finished.",
+  "pairs": 100,
+  "seed": 10788753790449677133,
+  "seed_decimal_sha256": "21300486178296eca379ffecfc20d42db0d7d13722032af094ce9c003ee115a9",
+  "release": "AB-JChess-20261127",
+  "go": "movetime 50",
+  "threads": 1,
+  "hash_mb": 16,
+  "ponder": false,
+  "jobs": 1,
+  "candidate": {
+    "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "EvalFile": "3087897218e1b3668b95ae6b23ca8c386b8b3a22fc754addeee6699b6693f3d3"
+  },
+  "baseline": {
+    "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+  },
+  "trained_profile_sha256": "ade034aefa808a1cafe09c9aebd8f27be214cb005df77fd82eecb71dd0bf6519",
+  "runner_sha256": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "selection": {
+    "screen_24": [
+      15,
+      0,
+      9
+    ],
+    "development_confirmation_64": [
+      36,
+      1,
+      27
+    ]
+  },
+  "primary": "Complete all 100 pairs. Candidate board wins divided by all 200 games, no early success declaration. Report draws, paired uncertainty, timing and all technical anomalies. No tuning on these deals."
+}

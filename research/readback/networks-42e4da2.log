@@ -1,0 +1,3 @@
+Git object 42e4da243eb580dc27ce9af3f42dbbb7b52e4f05
+artifacts/selfplay-round1/round1.nnue.xz: 25804928 bytes, SHA-256 97b41b3127ca195a1990458a41944f9d8485f6db1cd8b7580b0003a69578a9ef, legal initial move a3a4, nodes 4417
+challengers/compression/weights/expert-head-768.nnue.xz: 25804928 bytes, SHA-256 2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc, legal initial move a3a4, nodes 5333

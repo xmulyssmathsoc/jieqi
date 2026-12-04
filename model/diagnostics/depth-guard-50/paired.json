@@ -1,0 +1,31 @@
+{
+  "played": 64,
+  "planned": 64,
+  "valid_complete_pairs": 32,
+  "complete": true,
+  "wins": 36,
+  "draws": 1,
+  "losses": 27,
+  "technical": 0,
+  "by_candidate_color": {
+    "red": {
+      "losses": 10,
+      "wins": 22
+    },
+    "black": {
+      "losses": 17,
+      "wins": 14,
+      "draws": 1
+    }
+  },
+  "median_response_ms": {
+    "candidate": 46.94,
+    "baseline": 47.46
+  },
+  "win_rate": 0.5625,
+  "score_rate": 0.5703125,
+  "paired_bootstrap_95": [
+    0.453125,
+    0.671875
+  ]
+}

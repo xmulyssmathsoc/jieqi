@@ -1,0 +1,48 @@
+{
+  "validation_positions": 541,
+  "labels_sha256": "6e192eef87a886a9815be229e3aa54c97a8bb55af59a996c86c8f0befec4cb19",
+  "models": [
+    {
+      "model": "abjchess-20261127.nnue",
+      "sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      "width": 768,
+      "score_mse": 0.003354479800824948,
+      "mean_probability_error": -0.010265029135761465
+    },
+    {
+      "model": "expert-head-768.nnue",
+      "sha256": "2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc",
+      "width": 768,
+      "score_mse": 0.0030342727908961712,
+      "mean_probability_error": -0.007676269596755112
+    },
+    {
+      "model": "student-768-search.nnue",
+      "sha256": "dc849e7d2aaa5c46d3a9d27f9a7034cc6497b01c169977eccb67050bc76ce15b",
+      "width": 768,
+      "score_mse": 0.0031619606847477872,
+      "mean_probability_error": -0.0073198588020588476
+    },
+    {
+      "model": "student-768-quiet-deep.nnue",
+      "sha256": "d90bdd610bc249bd596730adfd4bb223ad414cbe2727d678cf45565a4fde3647",
+      "width": 768,
+      "score_mse": 0.003200841571843027,
+      "mean_probability_error": -0.008734792765182915
+    },
+    {
+      "model": "student-768-depth.nnue",
+      "sha256": "3087897218e1b3668b95ae6b23ca8c386b8b3a22fc754addeee6699b6693f3d3",
+      "width": 768,
+      "score_mse": 0.0033703364808187674,
+      "mean_probability_error": -0.010922726727045808
+    },
+    {
+      "model": "student-768-composed.nnue",
+      "sha256": "a79bfa0254dbf561fadfbc360b2b0541cecfe415a8c3366afa34fe795b2af493",
+      "width": 768,
+      "score_mse": 0.0028708707387129387,
+      "mean_probability_error": -0.0050468098716051416
+    }
+  ]
+}

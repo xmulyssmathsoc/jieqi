@@ -21,3 +21,17 @@ python3 clock/audit.py clock/fischer-5plus005
 ## 对战结果
 
 完成 80 局，候选 43 胜、1 和、36 负，实际胜率 **53.75%**，得分率 54.375%。按 40 份独立布局重采样的 95% 区间为 45.0% 至 62.5%。候选执红 25 胜 1 和 14 负，执黑 18 胜 22 负。所有胜局由盘面裁判产生；80 局全部通过棋局和计时审计，超时与技术故障均为 0。候选前十手平均使用 309 毫秒，对手为 259 毫秒；双方整盘用时平均分别为 6.503 秒和 6.032 秒。[裁判复核](fischer-5plus005/audit.json) · [时间分配](fischer-5plus005/allocation.json) · [完整棋谱及钟面](fischer-5plus005/games.jsonl)
+
+## 官方引擎上的用时策略对照
+
+下一组开发实验的两个席位使用同一份官方程序和同一张网络。候选只启用上述五个时间参数，其他设置、整盘时限与对照引擎一致。预先固定 50 对新的布局、100 局。使用 `python3 clock/match.py clock/official-clock-protocol.json clock/official-fischer` 开始或恢复本组对局。用户也可以在通用 UCI 对弈工具中直接设置官方程序的以下参数。[完整配置](official-clock-protocol.json)
+
+```text
+setoption name TmMtg value 17
+setoption name TmMtgMin value 9
+setoption name TmMtgDec value 3
+setoption name TmInc value 100
+setoption name TmFall value 100
+```
+
+参数在开局前发送一次。AB-JChess 会在修改搜索参数后清空搜索历史与哈希表。

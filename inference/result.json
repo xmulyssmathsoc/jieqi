@@ -1,0 +1,39 @@
+{
+  "loss": "natural-log loss (nats per true identity)",
+  "train_deals": 363,
+  "test_deals": 112,
+  "train_events": 820,
+  "test_events": 253,
+  "train_urn_loss": 1.514056212717462,
+  "test_urn_loss": 1.4686642459874766,
+  "profiles": {
+    "action_likelihood": {
+      "coefficients": [
+        0.2659552547310347,
+        0.10978825160597569
+      ],
+      "train_loss": 1.5069928526434202,
+      "test_loss": 1.4635400743764568,
+      "test_gain": 0.005124171611019782,
+      "test_paired_deal_bootstrap95": [
+        -0.007295328693331943,
+        0.017068515690975897
+      ],
+      "test_top1": 0.39920948616600793
+    },
+    "unconditioned_score_control": {
+      "coefficients": [
+        0.06771579441268459
+      ],
+      "train_loss": 1.5134057468780477,
+      "test_loss": 1.472616637859647,
+      "test_gain": -0.003952391872170578,
+      "test_paired_deal_bootstrap95": [
+        -0.00765151791564326,
+        0.00022286567343796077
+      ],
+      "test_top1": 0.40711462450592883
+    }
+  },
+  "test_prior_top1": 0.40711462450592883
+}

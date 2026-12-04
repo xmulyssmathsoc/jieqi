@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 #include "nnue.h"
 #include "tables.h"
+#include <algorithm>
 #include <cstring>
 #include <cstdint>
 #include <iostream>
@@ -14,7 +15,8 @@ extern "C" void save_jqe_hidden(const float* h1, float psqt) {
     sample[16] = psqt;
 }
 int main(int argc, char** argv) {
-    if (argc != 2) return 2;
+    const bool inputs = argc == 3 && std::string(argv[2]) == "--inputs";
+    if (argc != 2 && !inputs) return 2;
     std::ios::sync_with_stdio(false);
     jq::init_tables();
     jq::nnue::set_flush_denormals();
@@ -28,6 +30,15 @@ int main(int argc, char** argv) {
     while (std::getline(std::cin, fen)) {
         if (!pos.set_fen(fen, &err)) { std::cerr << err << ' ' << fen << '\n'; return 1; }
         jq::nnue::refresh(pos, acc);
+        if (inputs) {
+            uint8_t bytes[512];
+            int i = 0;
+            for (const auto side : {pos.stm, ~pos.stm})
+                for (int k = 0; k < 256; ++k)
+                    bytes[i++] = uint8_t((std::clamp<int>(acc.q[side][k], 0, 254) + 1) >> 1);
+            std::cout.write(reinterpret_cast<const char*>(bytes), sizeof bytes);
+            continue;
+        }
         sample[17] = float(jq::nnue::evaluate(acc, pos.stm));
         std::cout.write(reinterpret_cast<const char*>(sample), sizeof sample);
     }

@@ -29,3 +29,5 @@
 29/32 pair=14 red=baseline plies=40 winner=candidate RED_LOSES
 30/32 pair=14 red=candidate plies=76 winner=baseline RED_LOSES
 31/32 pair=15 red=baseline plies=41 winner=baseline BLACK_LOSES
+32/32 pair=15 red=candidate plies=46 winner=baseline RED_LOSES
+{"wins": 12, "draws": 0, "losses": 20, "technical": 0, "scheduled": 32, "win_rate": 0.375}

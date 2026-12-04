@@ -1,0 +1,31 @@
+{
+  "system": "Linux",
+  "architecture": "x86_64",
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "matched_development_entrypoint": "inference/confirm.py::ObservedEngine",
+  "runtime_nnue_candidate": ".cache/action-belief/bin/abjchess-20261127.nnue",
+  "runtime_nnue_baseline": ".cache/AB-JChess-20261127/abjchess-20261127.nnue",
+  "engine_static_elf": [
+    ".cache/action-belief/bin/abjchess-x86-64-avx512icl",
+    ".cache/AB-JChess-20261127/abjchess-android-x86_64"
+  ],
+  "referee_dynamic_libraries": [
+    "libstdc++.so.6",
+    "libgcc_s.so.1",
+    "libc.so.6"
+  ],
+  "host_libraries": [
+    "/lib/x86_64-linux-gnu/libc.so.6",
+    "/lib/x86_64-linux-gnu/libdl.so.2",
+    "/lib/x86_64-linux-gnu/libgcc_s.so.1",
+    "/lib/x86_64-linux-gnu/libm.so.6",
+    "/lib/x86_64-linux-gnu/libpthread.so.0",
+    "/lib/x86_64-linux-gnu/librt.so.1",
+    "/lib/x86_64-linux-gnu/libstdc++.so.6",
+    "/lib/x86_64-linux-gnu/libtinfo.so.6",
+    "/lib/x86_64-linux-gnu/libutil.so.1",
+    "/lib64/ld-linux-x86-64.so.2"
+  ]
+}

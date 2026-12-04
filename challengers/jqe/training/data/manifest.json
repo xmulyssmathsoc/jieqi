@@ -1,0 +1,39 @@
+{
+  "native_records": 139306,
+  "columns": "16 native hidden activations, signed PSQT, native cp as float32",
+  "verified_roundtrip": true,
+  "files": [
+    {
+      "raw": "it014.npy",
+      "raw_bytes": 10030160,
+      "raw_sha256": "77654f0716cd7fea3d5dfbeb85e22962a823e81bd22efcf452376fbaf3e03ce7",
+      "file": "it014.npy.zst",
+      "archive_bytes": 4457986,
+      "archive_sha256": "bd30f8be3df894fceb0ffb51ec6f1987bce211b84d488a00bed9e2468008c9fc"
+    },
+    {
+      "raw": "xpl.npy",
+      "raw_bytes": 10030160,
+      "raw_sha256": "cf427336d55f04b1431a778c778fa4dd6125d2b16a4ba6d895eb57985ce81fd5",
+      "file": "xpl.npy.zst",
+      "archive_bytes": 4478889,
+      "archive_sha256": "1d26d5dfa76f72c83346afdb8e397fabccac1909f0a51724a5736b08d611d4fd"
+    },
+    {
+      "raw": "targets.npz",
+      "raw_bytes": 654753,
+      "raw_sha256": "06dca15c83e5814ba6e354a091ba57265968a64989b4f825f076226916a7c792",
+      "file": "targets.npz",
+      "archive_bytes": 654753,
+      "archive_sha256": "06dca15c83e5814ba6e354a091ba57265968a64989b4f825f076226916a7c792"
+    },
+    {
+      "raw": "fens.txt.gz",
+      "raw_bytes": 2459426,
+      "raw_sha256": "8d876c43b66f919711d5c0b18cadc9e601cd9106cea5f0c01329de91d199e309",
+      "file": "fens.txt.gz",
+      "archive_bytes": 2459426,
+      "archive_sha256": "8d876c43b66f919711d5c0b18cadc9e601cd9106cea5f0c01329de91d199e309"
+    }
+  ]
+}

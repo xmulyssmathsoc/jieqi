@@ -1,0 +1,270 @@
+{
+  "shard": 14,
+  "seed": "11621037575354018037",
+  "red_wins_black_wins_draws": [
+    20,
+    12,
+    0
+  ],
+  "records": 2335,
+  "raw_sha256": "ba6ea0314ac82f0e2f7b2a3c85856f4aa84476b998c0a273b72ef42bfa15d98e",
+  "compressed_sha256": "50c34c24a8e8a953bca054a5293aefa6c58fc812c954d4d63165a8e598f14fdd",
+  "games": [
+    {
+      "deal": "18419317798222013966",
+      "index": 0,
+      "offset_records": 0,
+      "plies": 71,
+      "red_result": 1,
+      "partition": "validation"
+    },
+    {
+      "deal": "15474553479009168580",
+      "index": 1,
+      "offset_records": 71,
+      "plies": 95,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "5867374673051167228",
+      "index": 2,
+      "offset_records": 166,
+      "plies": 64,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "17238314410262203441",
+      "index": 3,
+      "offset_records": 230,
+      "plies": 68,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "8936740810806386959",
+      "index": 4,
+      "offset_records": 298,
+      "plies": 75,
+      "red_result": 1,
+      "partition": "validation"
+    },
+    {
+      "deal": "10071744136596635385",
+      "index": 5,
+      "offset_records": 373,
+      "plies": 46,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "4134391177828710639",
+      "index": 6,
+      "offset_records": 419,
+      "plies": 66,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "8097647849883597658",
+      "index": 7,
+      "offset_records": 485,
+      "plies": 80,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "5940893798394826729",
+      "index": 8,
+      "offset_records": 565,
+      "plies": 56,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "18236380416456159902",
+      "index": 9,
+      "offset_records": 621,
+      "plies": 89,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "5286752064026348952",
+      "index": 10,
+      "offset_records": 710,
+      "plies": 71,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "12431603299375598593",
+      "index": 11,
+      "offset_records": 781,
+      "plies": 57,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "2420017973360271941",
+      "index": 12,
+      "offset_records": 838,
+      "plies": 83,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "2763526925256480483",
+      "index": 13,
+      "offset_records": 921,
+      "plies": 78,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "4181497265762084593",
+      "index": 14,
+      "offset_records": 999,
+      "plies": 55,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "3359662939871850461",
+      "index": 15,
+      "offset_records": 1054,
+      "plies": 53,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "17206949969277377169",
+      "index": 16,
+      "offset_records": 1107,
+      "plies": 41,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "10196662096194375299",
+      "index": 17,
+      "offset_records": 1148,
+      "plies": 51,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "4836127007675293002",
+      "index": 18,
+      "offset_records": 1199,
+      "plies": 41,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "16387375007543376509",
+      "index": 19,
+      "offset_records": 1240,
+      "plies": 103,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "8479288164230846657",
+      "index": 20,
+      "offset_records": 1343,
+      "plies": 63,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "14761803053752641590",
+      "index": 21,
+      "offset_records": 1406,
+      "plies": 124,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "13113596012500109581",
+      "index": 22,
+      "offset_records": 1530,
+      "plies": 53,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "15584250700863760467",
+      "index": 23,
+      "offset_records": 1583,
+      "plies": 65,
+      "red_result": -1,
+      "partition": "validation"
+    },
+    {
+      "deal": "1501672678485289031",
+      "index": 24,
+      "offset_records": 1648,
+      "plies": 109,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "3190080561153317551",
+      "index": 25,
+      "offset_records": 1757,
+      "plies": 75,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "6656164830233059727",
+      "index": 26,
+      "offset_records": 1832,
+      "plies": 88,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "16071074766682903889",
+      "index": 27,
+      "offset_records": 1920,
+      "plies": 84,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "13759673028015165544",
+      "index": 28,
+      "offset_records": 2004,
+      "plies": 46,
+      "red_result": -1,
+      "partition": "train"
+    },
+    {
+      "deal": "2010288442633179118",
+      "index": 29,
+      "offset_records": 2050,
+      "plies": 161,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "16933687442880169828",
+      "index": 30,
+      "offset_records": 2211,
+      "plies": 81,
+      "red_result": 1,
+      "partition": "train"
+    },
+    {
+      "deal": "9686326466887797760",
+      "index": 31,
+      "offset_records": 2292,
+      "plies": 43,
+      "red_result": 1,
+      "partition": "train"
+    }
+  ]
+}

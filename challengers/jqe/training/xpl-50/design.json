@@ -1,0 +1,11 @@
+{
+  "model": "xpl-distilled",
+  "pairs": 32,
+  "seed": 1535488099,
+  "ms_per_move": 50,
+  "jobs": 1,
+  "threads": 1,
+  "hash_mib": 16,
+  "stage": "frozen development",
+  "base_reference_seed": null
+}

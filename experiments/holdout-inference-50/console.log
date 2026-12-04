@@ -1,0 +1,3 @@
+1/200 pair=0 red=baseline plies=113 winner=baseline BLACK_LOSES
+2/200 pair=0 red=candidate plies=84 winner=baseline RED_LOSES
+3/200 pair=1 red=baseline plies=108 winner=candidate RED_LOSES

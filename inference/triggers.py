@@ -2,11 +2,12 @@
 import json
 from pathlib import Path
 from statistics import mean, median
+import sys
 from player import state
 
 
 def main():
-    src=Path(__file__).parent/"confirm-50"
+    src=Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).parent/"confirm-50"
     hits, eligible, nc, nb, games, chosen_dark = 0,0,0,0,0,0
     responses, used, idle, reference = [],[],[],[]
     for line in (src/"games.jsonl").read_text().splitlines():

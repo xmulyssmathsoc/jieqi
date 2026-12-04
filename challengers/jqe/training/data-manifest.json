@@ -1,0 +1,75 @@
+{
+  "fens": 139306,
+  "fen_sha256": "1e5ae54da05d114dc91e06e6f7e2e7a829ee8ba48b9ca3a8bd6d53a276d19e2b",
+  "selfplay_deals": 512,
+  "sources": {
+    "research/data/jqe-formal/f2s1-v015g-musesfish/games.jsonl.gz": "de9f5d75ac9819b98b1967eb04e77c3d55490e3e0600c5d3b70a46b16b0ec44b",
+    "research/data/jqe-formal/f2s1-v015g-universe/games.jsonl.gz": "7785b1778605a789fb7bb7eed9ae6d5641416cb7fab7c719c9e0efb1f4e5254f",
+    "research/data/jqe-formal/f60t8-v015g-abjchess/games.jsonl.gz": "17029e7713df35d3f7cd053d640c7880f8a0a64074857369cafdf00cbca6f363",
+    "research/data/jqe-formal/f60t8-v015g-mistboard/games.jsonl.gz": "cf6926e2c4c5fbed33e1de929d11c1c13a39d4d69969b10592f087640bfa8c68",
+    "research/data/jqe-formal/f60t8-v015g-pikaenh/games.jsonl.gz": "bda6cfcf708c22f00e858b3fe0bdedef41c18733f7728aa06f4f3a2efe76e343",
+    "research/data/jqe-formal/f60t8-v015g-pikafish-old/games.jsonl.gz": "40ae70b1ebbc20c3d2e1f87c28eede48b70111751132b9d54f9ed19f4bdb4929",
+    "model/distill/deep-labels/teacher.jsonl": "6e192eef87a886a9815be229e3aa54c97a8bb55af59a996c86c8f0befec4cb19",
+    "model/distill/labels/teacher.jsonl": "9bbf892b7bc2e36e32b6650216e25de27e0d40b68b91ddb36c9d1262788559d4",
+    "challengers/compression/expert-targets.jsonl.gz": "3059e57510b11f0c692a7e5032710e3eb85be66931e0a02b2e414bf5e1a2a119",
+    "selfplay/round1/shards/shard-0000/observations.bin.gz": "afdb61fc3a3ffa3818e6e3d0d7af8001dcbcca6045db181672a04d51b5c81f9c",
+    "selfplay/round1/shards/shard-0001/observations.bin.gz": "9a3f62cb1f7833ed0e90c7ab626214e8c125c6a1b21faac4b5606990fec5b330",
+    "selfplay/round1/shards/shard-0002/observations.bin.gz": "01cf7710e93c58eab78c75e964e20c447395193cb2ecfe69cd9b8e3b52c81e68",
+    "selfplay/round1/shards/shard-0003/observations.bin.gz": "69ae9f64a7e529602b16bddc555a806bb6c45a43cd763ccb3628764c8051949d",
+    "selfplay/round1/shards/shard-0004/observations.bin.gz": "872c414308e4b707c4915ad17575e70aab9cfac0cb908da65bd7cdb8ba02e526",
+    "selfplay/round1/shards/shard-0005/observations.bin.gz": "3fba4318c0ed4365bb3cee2a9a6d6c42a3f2a82528c1db0330b982173a41d628",
+    "selfplay/round1/shards/shard-0006/observations.bin.gz": "159da3d26437cba94be032e02636b3136ff5bf8d72fdff0b5070363f09c5ab97",
+    "selfplay/round1/shards/shard-0007/observations.bin.gz": "9eab2641b12f805d53ee567d820c140174cc040eb863329775147cb4ca4fb1a7",
+    "selfplay/round1/shards/shard-0008/observations.bin.gz": "bbb6e44aae9e052a0cd6b7582c8cad11271569ece8cdb5d0c6e43b594683c2cb",
+    "selfplay/round1/shards/shard-0009/observations.bin.gz": "c81c73c06fda2addd46b9f62f0e21609102160a7cd0290bccc16630eefb40a4c",
+    "selfplay/round1/shards/shard-0010/observations.bin.gz": "c33f4094d6c711b88cb41dbbc8375c16607bffc925820be96eab8cfbc63ac49c",
+    "selfplay/round1/shards/shard-0011/observations.bin.gz": "3694c3608f977939e3c9a5fa6c524181ebdb0130838ac4630b07c0e3df9c157f",
+    "selfplay/round1/shards/shard-0012/observations.bin.gz": "98269fa2349ff08586ef2396692e723daa7be5b7218e5ea68b609144fe2abc0a",
+    "selfplay/round1/shards/shard-0013/observations.bin.gz": "f96ce228475d654f33cbc019a3efed3c8218a45b22b21cd61a0ba64967ee3bf2",
+    "selfplay/round1/shards/shard-0014/observations.bin.gz": "842338462fb37eb21e9ef6f94b05dd1ab3ff131fa734f93acb31001c3f09f0d8",
+    "selfplay/round1/shards/shard-0015/observations.bin.gz": "a142bd2034d53004a8c1913b8bf4cc95619ba74eb055db94e60818977de176f4"
+  },
+  "counts": {
+    "deep": {
+      "0": 2215,
+      "1": 444,
+      "2": 541
+    },
+    "short": {
+      "0": 5544,
+      "2": 1384,
+      "1": 1072
+    },
+    "expert": {
+      "2": 16700,
+      "0": 66211,
+      "1": 12094
+    },
+    "selfplay": {
+      "0": 12056,
+      "2": 3817,
+      "1": 3004
+    }
+  },
+  "fold_labels": {
+    "0": "fit",
+    "1": "inner selection",
+    "2": "held game seeds"
+  },
+  "it014": {
+    "net_sha256": "f90bd44e8ee244405eb08eb4f784e3f156900f0691f651b5124d50032f8ba160",
+    "trace_sha256": "77654f0716cd7fea3d5dfbeb85e22962a823e81bd22efcf452376fbaf3e03ce7",
+    "shape": [
+      139306,
+      18
+    ]
+  },
+  "xpl": {
+    "net_sha256": "e96b073bb24bb1dbf521f02ee6589180feabb890d4a74900b972ceb49aa6f245",
+    "trace_sha256": "cf427336d55f04b1431a778c778fa4dd6125d2b16a4ba6d895eb57985ce81fd5",
+    "shape": [
+      139306,
+      18
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+inference/result.json: OK
+inference/engine: OK
+inference/player.py: OK
+inference/patch.py: OK
+.cache/action-belief/bin/abjchess-x86-64-avx512icl: OK
+.cache/AB-JChess-20261127/abjchess-20261127.nnue: OK
+.cache/AB-JChess-20261127/abjchess-android-x86_64: OK
+inference/extract.py: OK
+inference/confirm.py: OK
+arena/match.py: OK
+arena/build/libjieqi_rules.so: OK

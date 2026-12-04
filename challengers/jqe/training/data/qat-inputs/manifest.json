@@ -1,0 +1,66 @@
+{
+  "shape": [
+    139306,
+    512
+  ],
+  "dtype": "uint8",
+  "npy_sha256": "240efc1b3a65c3b59034d18b7ad51e2ed0eab7fb4fb2d0c18d6cdd772e9a59be",
+  "blocks": [
+    {
+      "file": "input-00.zst",
+      "start": 0,
+      "rows": 20000,
+      "encoded_sha256": "0573dc418841494a7a278263a6cc0378c1a9fc72cc799f2b75bca32de3b47c91",
+      "decoded_sha256": "d797aaf06707abb5b0a45aafa0d9834e549adae395882b802309287901a178c0",
+      "bytes": 4897812
+    },
+    {
+      "file": "input-01.zst",
+      "start": 20000,
+      "rows": 20000,
+      "encoded_sha256": "cac5f6df18fe665d38b70cbf9e88b411ee75de53cc40eea6d3c53c600547cd69",
+      "decoded_sha256": "326bdc79b87e476ec7a8dea514f3f8347983a29f87505e9f3ec17ef47c07837e",
+      "bytes": 5133032
+    },
+    {
+      "file": "input-02.zst",
+      "start": 40000,
+      "rows": 20000,
+      "encoded_sha256": "d72c9a401129441d911391733a9ddcd88eb12a01cb8049097f127d31befd4b3f",
+      "decoded_sha256": "cd53e9c5fc8c584035d0fd11a76d176cfbcb609c9d17a9e9dfc26e9e9ecde208",
+      "bytes": 5204944
+    },
+    {
+      "file": "input-03.zst",
+      "start": 60000,
+      "rows": 20000,
+      "encoded_sha256": "f78317656c8d7b64beb4b67286228b50a039cfb89b9e858521db1ca52a48e72c",
+      "decoded_sha256": "20253fe44b6a1b8582e4fb4894f487b109c33ea4cff34722d45b3f18385e260c",
+      "bytes": 5195014
+    },
+    {
+      "file": "input-04.zst",
+      "start": 80000,
+      "rows": 20000,
+      "encoded_sha256": "88475d8185b9150f7327f2347b92f3d1e92a0ae027d6ed7329b85922d32b5a9f",
+      "decoded_sha256": "91e897a517d3ed37f6503fea5933439bf803c74bf7cd88f3a71f12cac3655cb8",
+      "bytes": 5220453
+    },
+    {
+      "file": "input-05.zst",
+      "start": 100000,
+      "rows": 20000,
+      "encoded_sha256": "e689ebba8938be72371fbed988db6820b2a74a761c4d5d3644035d11fba65077",
+      "decoded_sha256": "7f33445c6784d977f747e14c99d5c0762c138d85c47d4179280622803b4d5b0f",
+      "bytes": 5191654
+    },
+    {
+      "file": "input-06.zst",
+      "start": 120000,
+      "rows": 19306,
+      "encoded_sha256": "fb7cb0f0f429ce7fd83fd861c1a3cd49e84ef6bcf6db5d411341052d488ff25a",
+      "decoded_sha256": "57dd084f72b4f6cab0541124abf5d1513f3ad36daa09cfd0ad5bc2c630652c48",
+      "bytes": 4509411
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/lxsgx23/AB-JChess",
+  "release": "AB-JChess-20261127",
+  "published_at": "2026-11-27T15:05:24Z",
+  "source_commit": "26ed809bed760f112455f17126983ed5bf1e51bc",
+  "tag_commit": "e5249e81e810d9bdb5108589ddb5c12e7bd2e845",
+  "archive_url": "https://github.com/lxsgx23/AB-JChess/releases/download/AB-JChess-20261127/AB-JChess-20261127.zip",
+  "archive_sha256": "eb9ae173eb47f77f824c2e5977c2749e50877bb6a8167b725959f856e16e03fb",
+  "files": {
+    "abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+  },
+  "uci_name": "AB JChess 2",
+  "bench_depth": 7,
+  "bench_nodes": 38074
+}

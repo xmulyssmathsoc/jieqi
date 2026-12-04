@@ -1,0 +1,22 @@
+{
+  "model_sha256": "3ebe1fddf2d5ed7368a0fcde7b7476ccc8a542b54bfe41a0eac4b36dfbe8199c",
+  "base_sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+  "engine_sha256": "75f0ba382c00ae4c336c3f932cf9d51940ffee7ca4f92df77bda65c941e0f743",
+  "held_out_unique_deals": 87,
+  "metrics": [
+    {
+      "dark": false,
+      "positions": 421,
+      "base": 0.019993063463720363,
+      "residual": 0.019669182070889208,
+      "changed": 411
+    },
+    {
+      "dark": true,
+      "positions": 5834,
+      "base": 0.0124305771294062,
+      "residual": 0.011828655201642294,
+      "changed": 5766
+    }
+  ]
+}

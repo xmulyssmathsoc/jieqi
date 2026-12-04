@@ -1,0 +1,26 @@
+{
+  "underlying_executable": {
+    "file": "/tmp/opening-oracle/maskfish",
+    "sha256": "75f0ba382c00ae4c336c3f932cf9d51940ffee7ca4f92df77bda65c941e0f743"
+  },
+  "network": {
+    "file": "/tmp/opening-oracle/maskfish.nnue",
+    "sha256": "24dba30eb2dd8fcdbfe96b1705873264759fd175b8c3e1dfc768af73661cbc5b"
+  },
+  "opening_model": {
+    "file": "book/opening.jsonl",
+    "sha256": "6d8faee4768b6fc058e2c671990bac5b2f2ca7f6c138a156585e76cf94db449f"
+  },
+  "lookup": {
+    "file": "book/policy.py",
+    "sha256": "60a5de0ac3e7d1a9a7d31cccee597fa33c39964256ea48930a89bb5873d8c65f"
+  },
+  "protocol_adapter": {
+    "file": "book/play.py",
+    "sha256": "f0cbde7a101941ff7ef3336cde692738c163da9203598679a69384c42bbc4156"
+  },
+  "entrypoint": {
+    "file": "book/engine",
+    "sha256": "1e8a648003a4ca35b4ab93bf3c58c61183aba4e18b57b0131971698e54bcf836"
+  }
+}

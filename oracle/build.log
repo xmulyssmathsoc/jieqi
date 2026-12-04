@@ -1,0 +1,79 @@
+1 history="" budget=450000 best=a3a4
+2 history="a3a4R" budget=250000 best=i6i5
+3 history="a3a4R i6i5r" budget=325000 best=h0g2
+4 history="a3a4R i6i5a" budget=325000 best=i3i4
+5 history="a3a4R i6i5c" budget=325000 best=h0i2
+6 history="a3a4R i6i5p" budget=325000 best=b2b9
+7 history="a3a4R i6i5n" budget=325000 best=i3i4
+8 history="a3a4R i6i5b" budget=325000 best=g3g4
+9 history="a3a4A" budget=250000 best=i6i5
+10 history="a3a4A i6i5r" budget=325000 best=h0g2
+11 history="a3a4A i6i5a" budget=325000 best=g3g4
+12 history="a3a4A i6i5c" budget=325000 best=g0i2
+13 history="a3a4A i6i5p" budget=325000 best=g3g4
+14 history="a3a4A i6i5n" budget=325000 best=i3i4
+15 history="a3a4A i6i5b" budget=325000 best=g3g4
+16 history="a3a4C" budget=250000 best=c9a7
+17 history="a3a4C c9a7r" budget=325000 best=a4a7
+18 history="a3a4C c9a7a" budget=325000 best=i3i4
+19 history="a3a4C c9a7c" budget=325000 best=a4a7
+20 history="a3a4C c9a7p" budget=325000 best=i3i4
+21 history="a3a4C c9a7n" budget=325000 best=i3i4
+22 history="a3a4C c9a7b" budget=325000 best=i3i4
+23 history="a3a4P" budget=250000 best=i6i5
+24 history="a3a4P i6i5r" budget=325000 best=h0g2
+25 history="a3a4P i6i5a" budget=325000 best=i3i4
+26 history="a3a4P i6i5c" budget=325000 best=h0i2
+27 history="a3a4P i6i5p" budget=325000 best=g3g4
+28 history="a3a4P i6i5n" budget=325000 best=i3i4
+29 history="a3a4P i6i5b" budget=325000 best=g3g4
+30 history="a3a4N" budget=250000 best=a6a5
+31 history="a3a4N a6a5r" budget=325000 best=c3c4
+32 history="a3a4N a6a5a" budget=325000 best=i3i4
+33 history="a3a4N a6a5c" budget=325000 best=c0a2
+34 history="a3a4N a6a5p" budget=325000 best=c3c4
+35 history="a3a4N a6a5n" budget=325000 best=i3i4
+36 history="a3a4N a6a5b" budget=325000 best=c3c4
+37 history="a3a4B" budget=250000 best=c6c5
+38 history="a3a4B c6c5r" budget=325000 best=i3i4
+39 history="a3a4B c6c5a" budget=325000 best=i3i4
+40 history="a3a4B c6c5c" budget=325000 best=c0e2
+41 history="a3a4B c6c5p" budget=325000 best=i3i4
+42 history="a3a4B c6c5n" budget=325000 best=i3i4
+43 history="a3a4B c6c5b" budget=325000 best=e3e4
+44 history="a3a4R b9c7p" budget=600000 best=i3i4
+45 history="a3a4C c9a7a a4i4" budget=400000 best=h9i7
+46 history="a3a4C c9a7a a4i4 h9i7p" budget=400000 best=b0c2
+47 history="a3a4R b9c7n" budget=400000 best=i3i4
+48 history="a3a4R b9c7p i3i4P" budget=400000 best=c6c5
+49 history="a3a4C c9a7n i3i4N" budget=400000 best=i6i5
+50 history="a3a4C c9a7n i3i4N i6i5p" budget=400000 best=g3g4
+51 history="a3a4P i6i5p c3c4A" budget=400000 best=g6g5
+52 history="a3a4P i6i5p c3c4A c6c5c" budget=400000 best=c0e2
+53 history="a3a4B c6c5a i3i4P" budget=400000 best=g6g5
+54 history="a3a4B c6c5a i3i4P a6a5c" budget=400000 best=a4c6
+55 history="a3a4P i6i5n i3i4R" budget=400000 best=h7h0
+56 history="a3a4P i6i5a i3i4B" budget=400000 best=g6g5
+57 history="a3a4P i6i5a i3i4B g6g5a" budget=400000 best=g3g4
+58 history="a3a4N a6a5p i3i4P" budget=200000 best=g6g5
+59 history="a3a4N a6a5p i3i4P g6g5a" budget=200000 best=c3c4
+60 history="a3a4N a6a5p c3c4C" budget=200000 best=c9e7
+61 history="a3a4N a6a5p c3c4C b9a7r" budget=200000 best=b2b6
+62 history="a3a4A i6i5p g3g4C" budget=200000 best=g9e7
+63 history="a3a4A i6i5p g3g4C g9e7r" budget=200000 best=g4e4
+64 history="a3a4A i6i5p c3c4P" budget=200000 best=a6a5
+65 history="a3a4A i6i5p c3c4P a6a5c" budget=200000 best=b0a2
+66 history="a3a4R b9c7p i3i4C" budget=200000 best=h9i7
+67 history="a3a4R b9c7p i3i4C h9i7r" budget=200000 best=h0g2
+68 history="a3a4R i6i5n i3i4C" budget=200000 best=h9i7
+69 history="a3a4R i6i5n i3i4C h9i7r" budget=200000 best=i4i7
+70 history="a3a4R b9c7n i3i4R" budget=200000 best=h9g7
+71 history="a3a4R b9c7n i3i4R h9g7c" budget=200000 best=i4h4
+72 history="a3a4R b9c7n a4c4" budget=200000 best=i6i5
+73 history="a3a4R b9c7n a4c4 i6i5c" budget=200000 best=g0i2
+74 history="a3a4R b9c7p i3i4P g6g5r" budget=200000 best=a4g4
+75 history="a3a4R b9c7p i3i4P a6a5a" budget=200000 best=g3g4
+76 history="a3a4C c9a7c a4a7" budget=200000 best=b9a7
+77 history="a3a4C c9a7c a4a7 b9a7b" budget=200000 best=i3i4
+78 history="a3a4C c9a7c i3i4A" budget=200000 best=a7a4
+79 history="a3a4C c9a7c i3i4A a7a4" budget=200000 best=a0a4

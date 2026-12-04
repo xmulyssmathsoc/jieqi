@@ -1,0 +1,6 @@
+patching file nnue.h
+patching file nnue_small.cpp
+patching file search.cpp
+patching file uci.cpp
+patching file isa/tiers.sh
+-rwx------ 1 agent agent 3149008 Dec  4 03:41 /workspace/jieqi/.cache/dualsearch/bin/abjchess-x86-64-avx512icl

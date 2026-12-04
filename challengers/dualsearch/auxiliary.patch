@@ -1,0 +1,197 @@
+--- a/nnue.h
++++ b/nnue.h
+@@ -27,8 +27,10 @@
+ // column), shared by both perspectives; then [us, them] -> L1 -> L2 -> 1 with clipped ReLU.
+ #pragma once
+ #include "hnnue.h"
++#include "aux_hnn.h"
+ #include "position.h"
+ 
++#include <atomic>
+ #include <cstddef>
+ #include <string>
+ 
+@@ -63,11 +65,13 @@
+ // Small-net-only release build (nnue_small.cpp): the HNN small net is the only evaluator (no big / dual / legacy nets).
+ struct alignas(64) Accumulator {
+     hnn::Acc hnn;
++    aux_hnn::Acc auxiliary;
+ };
+ struct Dirty {
+     int8_t refresh = -1;   // always -1 (king-bucket changes are handled inside hnn::update)
+     bool bigSkip = false;  // always false (no dual mode)
+     hnn::Delta hd;
++    aux_hnn::Delta aux_delta;
+ };
+ 
+ // EvalFile: a JQN1 net or a JQSNNUE1 (SNN) net (the "small" net), or an ABJNNUE package (pure big-net mode,
+@@ -108,7 +112,7 @@
+ bool load_hsm(const std::string& path, std::string* error = nullptr);
+ void unload_hsm();
+ bool hsm_loaded();
+-extern uint64_t g_dualEv[3];  // evals by big / small / small computed then rejected (DualMode 6); T1 diagnostics, not atomic
++extern std::atomic<uint64_t> g_dualEv[3];  // evals by big / small / small computed then rejected (DualMode 6); T1 diagnostics, not atomic
+ // dual skip: make_dirty skips the big net's delta when the child is predicted to be evaluated by the small net
+ // (mode/threshold mirror DualMode; margin on the material prediction; mode 0 = never skip). Set per search.
+ void set_dual_skip(int mode, int thr, int hid, int margin);
+@@ -117,7 +121,7 @@
+ int simple_material(const Position& pos);  // side-to-move relative, PieceValue units, face-down = urn mean
+ inline int hidden_count(const Position& pos) { return pos.darkCount[0] + pos.darkCount[1]; }
+ void refresh(const Position& pos, Accumulator& acc, unsigned mask = NET_ALL);
+-void make_dirty(const Position& pos, Move m, Dirty& d);  // m carries the reveal for a dark mover
++void make_dirty(const Position& pos, Move m, Dirty& d, bool auxiliary_only = false);  // m carries the reveal for a dark mover
+ // Incremental update; not valid when d.refresh >= 0 (refresh from the new position instead).
+ void update(const Accumulator& prev, Accumulator& next, const Dirty& d, unsigned mask = NET_ALL);
+ Value evaluate(const Accumulator& acc, Color stm);
+--- a/nnue_small.cpp
++++ b/nnue_small.cpp
+@@ -39,7 +39,7 @@
+ int g_urnBase = NUM_PIECE_FEATURES;
+ int g_smallScale = 875;
+ int g_hsmScale = 1000;
+-uint64_t g_dualEv[3] = {0, 0, 0};
++std::atomic<uint64_t> g_dualEv[3] = {0, 0, 0};
+ 
+ namespace {
+ bool g_loaded = false;
+@@ -118,11 +118,11 @@
+ bool is_hnn() { return g_loaded; }
+ int ft_size() { return 1; }  // the JQN1 float net's FT width + PSQT column; no JQN1 net in this build (nnue.cpp: net.ft 0 + 1)
+ 
+-bool load_hsm(const std::string&, std::string* error) { return fail(error, "EvalFileSmall (dual HNN) is not supported by this build"); }
+-void unload_hsm() {}
+-bool hsm_loaded() { return false; }
++bool load_hsm(const std::string& path, std::string* error) { return aux_hnn::load(path, error); }
++void unload_hsm() { aux_hnn::unload(); }
++bool hsm_loaded() { return aux_hnn::loaded(); }
+ void set_dual_skip(int, int, int, int) {}
+-Value evaluate_hsm(const Accumulator& acc, Color stm) { return hnn::evaluate(acc.hnn, stm); }  // never called (no dual mode)
++Value evaluate_hsm(const Accumulator& acc, Color stm) { return aux_hnn::evaluate(acc.auxiliary, stm); }
+ int simple_material(const Position& pos) {
+     int v[2] = {0, 0};
+     for (int c = 0; c < 2; ++c)
+@@ -136,14 +136,17 @@
+ // As nnue.cpp with an HNN net loaded (g_small, g_hnnSmall; no big / dual net): the small net is NET_MAIN.
+ void refresh(const Position& pos, Accumulator& acc, unsigned mask) {
+     if (g_loaded && (mask & NET_MAIN)) hnn::refresh(pos, acc.hnn);
++    if (hsm_loaded() && (mask & NET_SMALL)) aux_hnn::refresh(pos, acc.auxiliary);
+ }
+-void make_dirty(const Position& pos, Move m, Dirty& d) {
+-    d.bigSkip = false;
+-    hnn::make_delta(pos, m, d.hd);
++void make_dirty(const Position& pos, Move m, Dirty& d, bool auxiliary_only) {
++    d.bigSkip = auxiliary_only && hsm_loaded();
++    if (!d.bigSkip) hnn::make_delta(pos, m, d.hd);
++    if (hsm_loaded()) aux_hnn::make_delta(pos, m, d.aux_delta);
+     d.refresh = -1;
+ }
+ void update(const Accumulator& prev, Accumulator& next, const Dirty& d, unsigned mask) {
+     if (g_loaded && (mask & NET_MAIN)) hnn::update(prev.hnn, next.hnn, d.hd);
++    if (hsm_loaded() && (mask & NET_SMALL)) aux_hnn::update(prev.auxiliary, next.auxiliary, d.aux_delta);
+ }
+ Value evaluate(const Accumulator& acc, Color stm) { return hnn::evaluate(acc.hnn, stm); }
+ Value evaluate(const Position& pos) {
+--- a/search.cpp
++++ b/search.cpp
+@@ -162,6 +162,7 @@
+ // small), 5 (|mat| > T or hidden <= H) -> small, 6 SF-style: small net value |v| > T -> keep it, else big, 7 (|mat| > T or hidden > H) -> small.
+ int P_DualMode = 0, P_DualThr = 100, P_DualHid = 16, P_DualSkipMargin = -1;   // DualSkipMargin -1: never skip big deltas
+ using nnue::g_dualEv;
++const bool recordDualStats = std::getenv("ABJ_DUALSTATS") != nullptr;
+ int P_SmallTTSalt = 1;         // ChanceProbeSmall: probe subtrees use TT keys salted with a constant (no score mixing)
+ int P_ChanceMixPvPly = 0;     // ChanceMixPvR only for moves made at a ply below this (1 = root moves; 0 = any ply)
+ int P_ChanceXDepth = 1;      // chance nodes with depth >= ChanceXDepth are fully expanded at any layer (0 = off)
+@@ -475,8 +476,8 @@
+                 case 6: {
+                     ensure_acc(ply, nnue::NET_SMALL);
+                     const Value v = nnue::evaluate_hsm(acc[ply], pos.stm);
+-                    if (std::abs(int(v)) > P_DualThr) { ++g_dualEv[1]; return v; }
+-                    ++g_dualEv[2];
++                    if (std::abs(int(v)) > P_DualThr) { if (recordDualStats) g_dualEv[1].fetch_add(1, std::memory_order_relaxed); return v; }
++                    if (recordDualStats) g_dualEv[2].fetch_add(1, std::memory_order_relaxed);
+                     break;
+                 }
+                 default: break;
+@@ -491,7 +492,7 @@
+                 if (a != b) { std::fprintf(stderr, "DUAL mismatch (%s) %d vs %d\n", sm ? "small" : "big", int(a), int(b)); std::abort(); }
+             }
+ #endif
+-            ++g_dualEv[sm ? 1 : 0];
++            if (recordDualStats) g_dualEv[sm ? 1 : 0].fetch_add(1, std::memory_order_relaxed);
+             if (sm) { ensure_acc(ply, nnue::NET_SMALL); return nnue::evaluate_hsm(acc[ply], pos.stm); }
+             ensure_acc(ply, nnue::NET_MAIN);
+             return nnue::evaluate(acc[ply], pos.stm);
+@@ -672,7 +673,7 @@
+         StateInfo st;
+         TT.prefetch(p.key_after(mm) ^ ttSalt);
+         if (useNN) {
+-            nnue::make_dirty(p, mm, dirty[ply + 1]);
++            nnue::make_dirty(p, mm, dirty[ply + 1], inSmallProbe);
+             accOk[ply + 1] = 0;
+         }
+         p.do_move(mm, st);
+@@ -689,7 +690,7 @@
+     auto stat = [&](Move mm) {  // static eval after mm, from the mover's side
+         StateInfo st;
+         if (useNN) {
+-            nnue::make_dirty(p, mm, dirty[ply + 1]);
++            nnue::make_dirty(p, mm, dirty[ply + 1], inSmallProbe);
+             accOk[ply + 1] = 0;
+         }
+         p.do_move(mm, st);
+@@ -723,7 +724,7 @@
+         StateInfo st;
+         TT.prefetch(p.key_after(mm) ^ ttSalt);
+         if (useNN) {
+-            nnue::make_dirty(p, mm, dirty[ply + 1]);
++            nnue::make_dirty(p, mm, dirty[ply + 1], inSmallProbe);
+             accOk[ply + 1] = 0;
+         }
+         p.do_move(mm, st);
+@@ -916,7 +917,7 @@
+                     const Move pm = make_move(from, to, slot_type(slots[i]));
+                     StateInfo st;
+                     if (useNN) {
+-                        nnue::make_dirty(p, pm, dirty[ply + 1]);
++                        nnue::make_dirty(p, pm, dirty[ply + 1], inSmallProbe);
+                         accOk[ply + 1] = 0;
+                     }
+                     p.do_move(pm, st);
+--- a/uci.cpp
++++ b/uci.cpp
+@@ -237,11 +237,12 @@
+     }
+ 
+     void cmd_uci() {
+-        out("id name AB JChess 2");
++        out("id name Jieqi DualProbe 1 (AB-JChess derivative)");
+         out("id author Huorongrong,Laoxu(Kouza)");
+         out("option name Hash type spin default 64 min 1 max 16384");
+         out("option name Threads type spin default 1 min 1 max 256");
+         out(std::string("option name EvalFile type string default ") + ABJ_NET_FILE);
++        out("option name EvalFileSmall type string default <empty>");
+         out("option name Clear Hash type button");
+         out("option name ChaseRule type combo default default var none var default var skyrule");
+         out("uciok");
+@@ -282,6 +283,13 @@
+                 searcher.clear();
+             }
+             else if (option == "hnnscale") { hnn::g_scale = std::stoi(value); searcher.clear(); }
++            else if (option == "evalfilesmall") {
++                std::string err;
++                if (value.empty() || value == "<empty>") nnue::unload_hsm();
++                else if (!nnue::load_hsm(value, &err)) out("info string ERROR auxiliary network: " + err);
++                else out("info string EvalFileSmall loaded " + value + " md5 " + aux_hnn::last_load().rawMd5);
++                searcher.clear();
++            }
+             else if (option == "evalfile") {
+                 const std::string prevEval = evalFile;
+                 evalFile = value;
+--- a/isa/tiers.sh
++++ b/isa/tiers.sh
+@@ -26,4 +26,4 @@
+ }
+ tier_id() { echo "$1" | tr -- '-' '_'; }
+ # Engine source files (small-net release engine: the HNN small net is the only evaluator).
+-ENGINE_FILES="tables position eval nnue_small hnnue threats search uci selfplay bitboard position_ref"; SMALL_FLAG=""
++ENGINE_FILES="tables position eval nnue_small hnnue aux_hnn threats search uci selfplay bitboard position_ref"; SMALL_FLAG=""

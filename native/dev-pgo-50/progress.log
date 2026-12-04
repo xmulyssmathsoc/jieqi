@@ -1,0 +1,25 @@
+1/24 pair=0 red=baseline plies=42 winner=candidate RED_LOSES
+2/24 pair=0 red=candidate plies=62 winner=baseline RED_LOSES
+3/24 pair=1 red=baseline plies=65 winner=baseline BLACK_LOSES
+4/24 pair=1 red=candidate plies=30 winner=baseline RED_LOSES
+5/24 pair=2 red=baseline plies=42 winner=candidate RED_LOSES
+6/24 pair=2 red=candidate plies=129 winner=candidate BLACK_LOSES
+7/24 pair=3 red=baseline plies=71 winner=baseline BLACK_LOSES
+8/24 pair=3 red=candidate plies=69 winner=candidate BLACK_LOSES
+9/24 pair=4 red=baseline plies=87 winner=baseline BLACK_LOSES
+10/24 pair=4 red=candidate plies=63 winner=candidate BLACK_LOSES
+11/24 pair=5 red=baseline plies=143 winner=baseline BLACK_LOSES
+12/24 pair=5 red=candidate plies=71 winner=candidate BLACK_LOSES
+13/24 pair=6 red=baseline plies=51 winner=baseline BLACK_LOSES
+14/24 pair=6 red=candidate plies=28 winner=baseline RED_LOSES
+15/24 pair=7 red=baseline plies=86 winner=candidate RED_LOSES
+16/24 pair=7 red=candidate plies=74 winner=baseline RED_LOSES
+17/24 pair=8 red=baseline plies=89 winner=baseline BLACK_LOSES
+18/24 pair=8 red=candidate plies=118 winner=baseline RED_LOSES
+19/24 pair=9 red=baseline plies=93 winner=candidate RED_LOSES
+20/24 pair=9 red=candidate plies=80 winner=baseline RED_LOSES
+21/24 pair=10 red=baseline plies=89 winner=baseline BLACK_LOSES
+22/24 pair=10 red=candidate plies=79 winner=candidate BLACK_LOSES
+23/24 pair=11 red=baseline plies=178 winner=candidate RED_LOSES
+24/24 pair=11 red=candidate plies=59 winner=candidate BLACK_LOSES
+{"wins": 11, "draws": 0, "losses": 13, "technical": 0, "scheduled": 24, "win_rate": 0.4583333333333333}

@@ -1,0 +1,9 @@
+option name Hash type spin default 64 min 1 max 16384
+option name Threads type spin default 1 min 1 max 256
+option name EvalFile type string default abjchess-20261127.nnue
+option name Clear Hash type button
+option name ChaseRule type combo default default var none var default var skyrule
+uciok
+info string ISA tier x86-64-avx512icl (linux x86_64)
+info string net type big (HNN W 768, JQT1 threat features width 128) (default abjchess-20261127.nnue, raw 25804928 bytes)
+readyok

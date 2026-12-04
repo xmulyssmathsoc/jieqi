@@ -1,0 +1,8 @@
+2f6a86383db4b7546c7d367018f87259315a05cd5e003da1f94db8f3f3519a97  .cache/native-abj-policy/bin/abjchess-x86-64-avx512icl
+26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040  .cache/native-abj-policy/bin/abjchess-20261127.nnue
+d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d  .cache/AB-JChess-20261127/abjchess-android-x86_64
+26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040  .cache/AB-JChess-20261127/abjchess-20261127.nnue
+b67fd0f8a82ec912d1ba2886be0e6e46a5a5f2e140febe0030177e80c64678b6  model/policy/order.json
+7d4ba3874ba95f4827aff383aef99bf05f97cfba18eefcdb4f393b618174c832  native/lazy-bitboards.patch
+69b06688e2baeeb6c4dc67273930f1a1b9fde20bf42a06516262fe5ff83308dd  model/policy/quiet_policy.h
+fd7e20b6bd24989228cd2670198da9188d7ac36aa9a2cde8757f49ebdca2d84b  native/learned-order.patch

@@ -1,0 +1,15 @@
+{
+  "purpose": "Secondary independent evaluation under an equal-node budget, after the 8192-node development screen",
+  "planned_seed": 681420313,
+  "pairs": 100,
+  "nodes_per_move": 8192,
+  "threads_each": 1,
+  "hash_mib_each": 16,
+  "candidate_sha256": "00dac8c68b7ce811254834ea8ff1591f242d01a6d629cae80c7ed8b4d8e4c5ad",
+  "policy_weight": 2048,
+  "policy_weights_sha256": "b67fd0f8a82ec912d1ba2886be0e6e46a5a5f2e140febe0030177e80c64678b6",
+  "baseline_sha256": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+  "both_eval_file_sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+  "metric": "Candidate outright wins divided by valid games, draws counted as zero wins. Paired 95% interval and half-point score reported separately.",
+  "selection": "No early stopping. No use of these deals to tune this candidate. The primary clock benchmark is separate."
+}

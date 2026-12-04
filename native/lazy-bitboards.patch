@@ -1,0 +1,48 @@
+--- a/abjchess/src/hnnue.cpp
++++ b/abjchess/src/hnnue.cpp
+@@ -440,7 +440,15 @@
+     if (g_thrOn) {  // h32fatt: generated after the king states (the board after the move is only kept for a refresh)
+         THRST(st_makes, 1);
+         d.mv = mv;
+-#ifdef JQ_THR_LAZY
++#ifdef JIEQI_LAZY_BITBOARDS
++        // TT cutoffs and check nodes can abandon a child without evaluating it.
++        // Retain the inputs needed by the incremental threat enumerator until evaluation.
++        std::memcpy(d.snap, pos.board, NUM_SQ);
++        d.before.occupied = pos.occBB;
++        d.before.dark = pos.darkBB;
++        std::memcpy(d.before.role, pos.byRoleBB, sizeof d.before.role);
++        std::memcpy(d.before.color, pos.byColorBB, sizeof d.before.color);
++#elif defined(JQ_THR_LAZY)
+         std::memcpy(d.snap, pos.board, NUM_SQ);
+ #elif defined(JQ_THR_GEN2)
+         d.nThr = int16_t(thr::gen_move(pos.board, mv, d.thr, d.snap));  // eager: snap = board AFTER the move
+@@ -514,7 +522,12 @@
+         Piece lafter[NUM_SQ];
+         const Piece* after = d.snap;  // eager: snap already holds the board after the move
+         if (nr < 0) {  // lazy: snap = board before the move; generate now
++#ifdef JIEQI_LAZY_BITBOARDS
++            const thr::BBIn in{d.before.occupied, d.before.dark, d.before.role, d.before.color};
++            nr = thr::gen_move_bb(d.snap, in, d.mv, lraw, (d.refP[0] | d.refP[1]) ? lafter : nullptr);
++#else
+             nr = thr::gen_move(d.snap, d.mv, lraw, lafter);
++#endif
+             after = lafter;
+             raw = lraw;
+             THRST(st_gens, 1);
+--- a/abjchess/src/hnnue.h
++++ b/abjchess/src/hnnue.h
+@@ -79,7 +79,12 @@
+     Move mv = 0;
+     int16_t nThr = -1;
+     Piece snap[NUM_SQ];
+-    uint32_t thr[thr::MAX_DIRTY];
++    union {
++        uint32_t thr[thr::MAX_DIRTY];
++        struct {
++            Bitboard occupied, dark, role[9], color[2];
++        } before;
++    };
+ };
+ 
+ // Threat features: on = 0 off (baseline behaviour), 1 on; init = 0 zero weights, 1 random int8 in [-amp, amp].

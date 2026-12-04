@@ -43,6 +43,9 @@ def main():
     logged([py,"-m","selfplay.generate","--engine",a.engine,"--net",a.parent,"--campaign",a.campaign,
             "--nodes",str(a.nodes),"--games-per-shard",str(a.games_per_shard),"--shards",str(a.shards),
             "--out",r/"shards"],r/"generator-invocation.log",env)
+    expected = {f"shard-{i:04d}" for i in range(a.shards)}
+    if {s.name for s in (r/"shards").glob("shard-*")} != expected:
+        raise ValueError("shard set differs from the frozen round configuration")
     from selfplay.audit import audit
     (r/"training-data-audit.json").write_text(json.dumps(audit(r/"shards"),indent=2)+"\n")
     model=r/"model"

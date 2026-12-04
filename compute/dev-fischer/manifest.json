@@ -1,0 +1,49 @@
+{
+  "purpose": "Independent development ablation of a trained depth-disagreement clock multiplier. Same underlying AB binary, same starting time/increment and same 50 development pairs as pure learned horizon.",
+  "initial_ms": 5000,
+  "increment_ms": 50,
+  "hash_mb": 16,
+  "threads": 1,
+  "ponder": false,
+  "jobs": 1,
+  "pairs": 50,
+  "seed": 15754482239564352045,
+  "nnue": ".cache/AB-JChess-20261127/abjchess-20261127.nnue",
+  "candidate": {
+    "path": "/workspace/jieqi/compute/player.py",
+    "options": {
+      "EvalFile": "/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-20261127.nnue",
+      "TmMtg": "17",
+      "TmMtgMin": "9",
+      "TmMtgDec": "3",
+      "TmInc": "100",
+      "TmFall": "100"
+    },
+    "sha256": {
+      "engine": "65078025b7d44de6992536ba90d5cabee4e5eeb234e9da19c0b5ac082a8cf47e",
+      "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+    }
+  },
+  "baseline": {
+    "path": "/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {
+      "EvalFile": "/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "sha256": {
+      "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+      "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+    }
+  },
+  "scoring": "Outright wins / 100; report board-only wins, all flag falls and technical outcomes, both colors, paired 95% interval. Fixed 50 deals, two color assignments each, complete every game. Identical official executable, network and Fischer clocks; only the five candidate UCI time parameters differ.",
+  "extra_component_sha256": {
+    "compute/features.py": "eb72e6d1e99512e8376ad3abbfd267986d823d4b42dd80b1fce588b41c9921f1",
+    "compute/train.py": "ff630273f83f54ef5f29ed4c43c594cf9e54c60490a302ba728eab3f1bb543a3",
+    "compute/allocation.json": "f857ee38353e603cf7d638206c8d820be40f600e140170f2a34d74b1238ee8d5",
+    "compute/player.py": "65078025b7d44de6992536ba90d5cabee4e5eeb234e9da19c0b5ac082a8cf47e",
+    "clock/time-policy.json": "3ccba1a678184952729e10a2e42984941f98e4c41f5575fb1b6a9855048cc9fa",
+    ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d"
+  },
+  "runner_sha256": "8aa4ea55ac1525b78ec5d375ffc124229c9dc34c2c2eafa2a868ca7a1eed0e47",
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "arena_source_sha256": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6"
+}

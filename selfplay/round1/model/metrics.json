@@ -1,0 +1,93 @@
+{
+  "model": "97b41b3127ca195a1990458a41944f9d8485f6db1cd8b7580b0003a69578a9ef",
+  "parent": "3ebe1fddf2d5ed7368a0fcde7b7476ccc8a542b54bfe41a0eac4b36dfbe8199c",
+  "extractor": "8658b65f07f2a644af8eb5c37fe83f37fe817da79e4cf1bbafda85e2df6086e4",
+  "counts": {
+    "train_deals": 405,
+    "validation_deals": 107
+  },
+  "metrics": {
+    "training": {
+      "positions": 15906,
+      "parent_mixed_ce": 0.4469332123948643,
+      "student_mixed_ce": 0.44675900994928675,
+      "parent_outcome_ce": 0.4379769431364631,
+      "student_outcome_ce": 0.43740194990635806,
+      "mean_absolute_delta_cp": 6.474349302150132
+    },
+    "validation": {
+      "positions": 3926,
+      "parent_mixed_ce": 0.4392413559389044,
+      "student_mixed_ce": 0.4391599388285678,
+      "parent_outcome_ce": 0.4354739315326961,
+      "student_outcome_ce": 0.4353577609042874,
+      "mean_absolute_delta_cp": 6.693071828833419
+    }
+  },
+  "datasets": [
+    {
+      "shard": "selfplay/round1/shards/shard-0000",
+      "sha256": "afdb61fc3a3ffa3818e6e3d0d7af8001dcbcca6045db181672a04d51b5c81f9c"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0001",
+      "sha256": "9a3f62cb1f7833ed0e90c7ab626214e8c125c6a1b21faac4b5606990fec5b330"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0002",
+      "sha256": "01cf7710e93c58eab78c75e964e20c447395193cb2ecfe69cd9b8e3b52c81e68"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0003",
+      "sha256": "69ae9f64a7e529602b16bddc555a806bb6c45a43cd763ccb3628764c8051949d"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0004",
+      "sha256": "872c414308e4b707c4915ad17575e70aab9cfac0cb908da65bd7cdb8ba02e526"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0005",
+      "sha256": "3fba4318c0ed4365bb3cee2a9a6d6c42a3f2a82528c1db0330b982173a41d628"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0006",
+      "sha256": "159da3d26437cba94be032e02636b3136ff5bf8d72fdff0b5070363f09c5ab97"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0007",
+      "sha256": "9eab2641b12f805d53ee567d820c140174cc040eb863329775147cb4ca4fb1a7"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0008",
+      "sha256": "bbb6e44aae9e052a0cd6b7582c8cad11271569ece8cdb5d0c6e43b594683c2cb"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0009",
+      "sha256": "c81c73c06fda2addd46b9f62f0e21609102160a7cd0290bccc16630eefb40a4c"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0010",
+      "sha256": "c33f4094d6c711b88cb41dbbc8375c16607bffc925820be96eab8cfbc63ac49c"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0011",
+      "sha256": "3694c3608f977939e3c9a5fa6c524181ebdb0130838ac4630b07c0e3df9c157f"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0012",
+      "sha256": "98269fa2349ff08586ef2396692e723daa7be5b7218e5ea68b609144fe2abc0a"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0013",
+      "sha256": "f96ce228475d654f33cbc019a3efed3c8218a45b22b21cd61a0ba64967ee3bf2"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0014",
+      "sha256": "842338462fb37eb21e9ef6f94b05dd1ab3ff131fa734f93acb31001c3f09f0d8"
+    },
+    {
+      "shard": "selfplay/round1/shards/shard-0015",
+      "sha256": "a142bd2034d53004a8c1913b8bf4cc95619ba74eb055db94e60818977de176f4"
+    }
+  ]
+}

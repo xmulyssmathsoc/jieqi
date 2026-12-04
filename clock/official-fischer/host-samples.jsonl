@@ -1,0 +1,2 @@
+{"utc":"2026-12-04T04:44:48.504337+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":9810299023,"cgroup_throttled_us":1068743037,"cgroup_periods":71921,"cgroup_throttled_periods":11747}
+{"utc":"2026-12-04T04:45:18.504857+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":9930305974,"cgroup_throttled_us":1096444560,"cgroup_periods":72221,"cgroup_throttled_periods":12047}

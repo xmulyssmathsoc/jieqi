@@ -1,0 +1,27 @@
+{
+  "purpose": "Development ablation: identical official AB-JChess binaries and network, only the fitted candidate time policy differs. No changes to the previously fitted parameters.",
+  "initial_ms": 5000,
+  "increment_ms": 50,
+  "hash_mb": 16,
+  "threads": 1,
+  "ponder": false,
+  "jobs": 1,
+  "pairs": 50,
+  "seed": 15754482239564352045,
+  "nnue": ".cache/AB-JChess-20261127/abjchess-20261127.nnue",
+  "candidate": {
+    "path": ".cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {
+      "TmMtg": 17,
+      "TmMtgMin": 9,
+      "TmMtgDec": 3,
+      "TmInc": 100,
+      "TmFall": 100
+    }
+  },
+  "baseline": {
+    "path": ".cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {}
+  },
+  "scoring": "Outright wins / 100; report board-only wins, all flag falls and technical outcomes, both colors, paired 95% interval. Fixed 50 deals, two color assignments each, complete every game. Identical official executable, network and Fischer clocks; only the five candidate UCI time parameters differ."
+}

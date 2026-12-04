@@ -27,7 +27,8 @@ def learn_clock(games):
         for line in gzip.open(source,'rt'):
             game=json.loads(line)
             for ply, move in enumerate(game['moves']):
-                if ply < 4 or (ply+game['pair']) % 3: continue
+                if ply < 4 or (ply + game['pair']) % 3:
+                    continue
                 player=game['black' if ply%2 else 'red']
                 score=move.get('s')
                 keep=player=='jqe' and 'f60t8' in source.parent.name and score is not None
@@ -41,7 +42,8 @@ def unpack(fen):
     for row in reversed(ranks.split('/')):
         for ch in row:
             cells.extend('.'*int(ch) if ch.isdigit() else ch)
-    if len(cells)!=90: raise ValueError(fen)
+    if len(cells) != 90:
+        raise ValueError(fen)
     return ''.join(cells), Color.RED if side=='w' else Color.BLACK
 
 
@@ -59,17 +61,23 @@ def examples(clock, labels, fens, rules, train):
     for i in range(len(fens)):
         if i in labels:
             label=labels[i]
-            if label['type']!='cp': continue
+            if label['type'] != 'cp':
+                continue
             move,score,w,name=label['move'],label['score'],5.,'AB'
         elif clock[i] is not None:
             move,score=clock[i]
             score,w,name=score*scale,1.,'jqe'
-        else: continue
-        if abs(score)>2000: continue
+        else:
+            continue
+        if abs(score) > 2000:
+            continue
         board,side=unpack(fens[i])
         if board[SQUARE[move[2:4]]]!='.' or rules.in_check(board,side):
             continue
-        ix.append(i); target.append(score); weight.append(w); sources.append(name)
+        ix.append(i)
+        target.append(score)
+        weight.append(w)
+        sources.append(name)
     return (np.asarray(ix),np.array(target),np.array(weight),np.asarray(sources),
             {'scale':float(scale),'matched_training_positions':len(common)})
 

@@ -1,0 +1,9 @@
+{
+  "games": 512,
+  "records": 39816,
+  "train_games": 405,
+  "draws": 18,
+  "validation_games": 107,
+  "black_wins": 213,
+  "red_wins": 281
+}

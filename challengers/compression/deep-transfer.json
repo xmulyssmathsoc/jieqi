@@ -1,0 +1,69 @@
+{
+  "validation_positions": 541,
+  "labels_sha256": "6e192eef87a886a9815be229e3aa54c97a8bb55af59a996c86c8f0befec4cb19",
+  "models": [
+    {
+      "model": "abjchess-20261127.nnue",
+      "sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      "width": 768,
+      "score_mse": 0.003354479800824948,
+      "mean_probability_error": -0.010265029135761465
+    },
+    {
+      "model": "expert-head-768.nnue",
+      "sha256": "2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc",
+      "width": 768,
+      "score_mse": 0.0030342727908961712,
+      "mean_probability_error": -0.007676269596755112
+    },
+    {
+      "model": "expectation-896.nnue",
+      "sha256": "2f642efbc1ec4d6b460c5a7c3bd148bfa9a5399da7569b0c80fdcd90e6ae4b28",
+      "width": 896,
+      "score_mse": 0.003358735447756501,
+      "mean_probability_error": -0.008950267723120705
+    },
+    {
+      "model": "expectation-896-expert.nnue",
+      "sha256": "41aa32fbdb79bb23a555acb4ae38705d5e4f19185abb86a26abf2a762425fb18",
+      "width": 896,
+      "score_mse": 0.0034311939777280495,
+      "mean_probability_error": -0.00011705218293780335
+    },
+    {
+      "model": "mixed-threats.nnue",
+      "sha256": "745ad994c62050198df9e047092831889fa33e1cb64d8130ec48b50218385ee8",
+      "width": 768,
+      "score_mse": 0.003392664223323834,
+      "mean_probability_error": -0.010402776904132266
+    },
+    {
+      "model": "student-768-search.nnue",
+      "sha256": "dc849e7d2aaa5c46d3a9d27f9a7034cc6497b01c169977eccb67050bc76ce15b",
+      "width": 768,
+      "score_mse": 0.0031619606847477872,
+      "mean_probability_error": -0.0073198588020588476
+    },
+    {
+      "model": "student-768-quiet.nnue",
+      "sha256": "7bb4907821340f191a7c4d2fd9f3ecd88d23cbae87ac66b359396da6084e81bb",
+      "width": 768,
+      "score_mse": 0.003218185842543019,
+      "mean_probability_error": -0.0085746465347208
+    },
+    {
+      "model": "student-384-full.nnue",
+      "sha256": "4aa17cf16c3cf0c1a627c760697fd96b5f2df81654b1aee6bbb647138c40fb30",
+      "width": 384,
+      "score_mse": 0.004231276528217231,
+      "mean_probability_error": -0.010120619931437489
+    },
+    {
+      "model": "student-384-projected.nnue",
+      "sha256": "39407e005265fef5ba471171e7fe87af1dc24c95f45a65ebfb0dc4885f0e9015",
+      "width": 384,
+      "score_mse": 0.00574810400492704,
+      "mean_probability_error": -0.012343166030924405
+    }
+  ]
+}

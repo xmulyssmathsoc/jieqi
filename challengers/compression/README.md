@@ -31,3 +31,24 @@ ANCHORED=1 bash challengers/dualsearch/build.sh
 `QGATE=1` 在静态搜索的零窗口叶子增加可选的学生快速判断。如果学生得分扣除 `AuxQMargin` 后仍超过当前下界所需的 beta 阈值，引擎可以跳过该处的教师评价。原窗口、未被将军、缓存中没有可用静态分数等条件由搜索代码校验。`calibrate.py` 只取训练集计算学生相对教师的单侧误差分位数。384 维威胁投影学生的 90% 分位数是 191 分。使用该裕量和 75% 揭晓校正的 20 对新布局得到 15 胜 2 和 23 负，胜率 37.50%，记录见 `experiments/dev-distilled-qgate-50/`。
 
 `PROFILED=1` 用同一批开发局面进行双网络引擎的编译器性能采样，以 `PROFILE_STUDENT` 指定参与采样的学生。原始教师始终由 `PROFILE_TEACHER` 指定。设置 `LAZY_BITBOARDS=1` 可延迟主网的威胁特征生成，设置 `QUIET_POLICY=1` 可复用项目已经训练的安静着法排序模型。冻结后的权重、搜索设置和每步结果可从各实验目录复查。
+
+关闭揭晓子树的学生路由后，使用延迟威胁、安静着法排序和静态搜索 273 分裕量的组合，在 20 对新布局取得 20 胜 1 和 19 负。12 次断言版搜索分别覆盖 384 通道威胁网络及无威胁投影网络，逐节点评估检查了增量评价、揭晓校正和静态搜索分数与完全重算的一致性。记录在 `experiments/dev-distilled-lazy-quiet-50/` 与 `qgate-verification.log`。
+
+## 单网络的威胁估计
+
+`expectation.py` 生成可直接装入 AB-JChess 20261127 的 896 通道网络。教师原有的 768 个激活全部保留，红黑两个视角各增加 64 个根据棋子位置推断的威胁通道。每个材料桶学习一组系数，用实际威胁与位置推断之间的差异修正评价。原模型的其他层保持原有权重。两种模型均在 8,000 个含揭子与暗吃的实际局面上逐项验证了全部 896 个输入及最终整数估值，最大差值为 0。
+
+| 模型配置 | 训练标签 | 预留局面概率均方误差（原模型 → 新模型） | 网络 SHA-256 |
+| --- | --- | --- | --- |
+| `expectation-896.json` | 官方十一月版每局面约 16,384 节点预算 | 0.0050602 → 0.0050152 | `2f642efbc1ec4d6b460c5a7c3bd148bfa9a5399da7569b0c80fdcd90e6ae4b28` |
+| `expectation-896-expert.json` | 95,005 个公开长时限着法的搜索分和对局结果 | 0.0126952 → 0.0121019 | `41aa32fbdb79bb23a555acb4ae38705d5e4f19185abb86a26abf2a762425fb18` |
+
+量化配置与训练得到的投影矩阵可以重建网络。开发对局双方均运行同一官方十一月版引擎，仅更换权重文件。8,192 节点的初步对局中，第一个模型取得 30 胜 3 和 31 负，完整棋谱见 `experiments/dev-expectation-8192/`。第二个模型的同条件记录见 `experiments/dev-expectation-expert-8192/`。单个局面的误差改善与实战胜率分别报告。
+
+```sh
+python3 challengers/compression/expectation.py .cache/AB-JChess-20261127/abjchess-20261127.nnue \
+  model/distill/ft-correction.npz challengers/compression/expectation-896-expert.json \
+  .cache/distilled/expectation-896-expert.nnue
+```
+
+`mix_threats.py` 另行测试只调整全局威胁幅度的简化模型。6,616 个训练局面选择将真实威胁与位置估计的差异放大 25%。该方案在 1,384 个预留局面的概率均方误差由 0.0050602 升至 0.0051976。数据见 `mixed-threat-calibration.json`。

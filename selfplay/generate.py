@@ -4,11 +4,10 @@ import fcntl
 import gzip
 import hashlib
 import json
-import re
 import subprocess
 import tempfile
 from pathlib import Path
-from selfplay.records import games, native_deal_seed, ROW
+from selfplay.records import games, native_deal_seed, partition, shard_seed, ROW
 
 
 def digest(path):
@@ -22,8 +21,7 @@ def make_shard(cfg, index, out, engine, net):
         if meta["shard"] != index or digest(folder / "observations.bin.gz") != meta["compressed_sha256"]:
             raise ValueError("saved shard failed integrity check")
         return
-    encoded = f"jieqi-selfplay-v1/{cfg['campaign']}/{index}".encode()
-    seed = int.from_bytes(hashlib.sha256(encoded).digest()[:8], "little")
+    seed = shard_seed(cfg["campaign"], index)
     with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
         stage = Path(tmp)
         rawfile = stage / "observations.bin"
@@ -42,9 +40,8 @@ def make_shard(cfg, index, out, engine, net):
         for j, game in enumerate(games(data)):
             key = native_deal_seed(seed, j)
             result = game[0][15]
-            partition = "validation" if hashlib.sha256(f"fold-v1/{key}".encode()).digest()[0] < 51 else "train"
             records.append({"deal": str(key), "index": j, "offset_records": offset, "plies": len(game),
-                            "red_result": result, "partition": partition})
+                            "red_result": result, "partition": partition(key)})
             offset += len(game)
             red_results.append(result)
         n = cfg["games_per_shard"]

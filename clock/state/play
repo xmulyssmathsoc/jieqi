@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Run the official AB-JChess engine with the public-state clock policy."""
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+from threading import Thread
+
+from policy import PublicPosition, horizon
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+model=json.loads((HERE/"weights.json").read_text())
+engine=Path(os.environ.get("JIEQI_TIME_ENGINE",ROOT/".cache/AB-JChess-20261127/abjchess-android-x86_64")).resolve()
+proc=subprocess.Popen([engine],cwd=engine.parent,stdin=subprocess.PIPE,stdout=subprocess.PIPE,
+                      text=True,bufsize=1)
+
+def output():
+    for line in proc.stdout:
+        if line.startswith("id name "):
+            line="id name Jieqi public-state time policy\n"
+        sys.stdout.write(line)
+        sys.stdout.flush()
+
+reader=Thread(target=output, daemon=True)
+reader.start()
+position=PublicPosition()
+try:
+    for line in sys.stdin:
+        tokens=line.split()
+        if tokens[:1] == ["position"]:
+            position=None
+            if tokens[1:2] == ["startpos"]:
+                try:
+                    candidate=PublicPosition()
+                    if tokens[2:3] == ["moves"]:
+                        for token in tokens[3:]:
+                            candidate.move(token)
+                    position=candidate
+                except (IndexError,ValueError,KeyError):
+                    pass
+        if tokens[:1] == ["go"] and "wtime" in tokens and "btime" in tokens:
+            mtg=horizon(position,model) if position is not None else 17
+            for key,value in (("TmMtg",mtg),("TmMtgMin",0),("TmMtgDec",0),("TmInc",100),("TmFall",100)):
+                proc.stdin.write(f"setoption name {key} value {value}\n")
+        proc.stdin.write(line)
+        proc.stdin.flush()
+        if tokens == ["quit"]:
+            break
+finally:
+    proc.stdin.close()
+    proc.wait(timeout=10)
+    reader.join(timeout=2)

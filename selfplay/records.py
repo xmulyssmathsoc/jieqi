@@ -1,4 +1,5 @@
 """Decode AB-JChess 20261127's packed side-to-move TrainRecord."""
+import hashlib
 import struct
 
 ROW = struct.Struct("<90sB12bhbBHHB")
@@ -6,6 +7,15 @@ assert ROW.size == 112
 CODES = ".KRNBACPX"
 POOL = "RNBACP"
 MASK = 2**64 - 1
+
+
+def shard_seed(campaign, index):
+    encoded = f"jieqi-selfplay-v1/{campaign}/{index}".encode()
+    return int.from_bytes(hashlib.sha256(encoded).digest()[:8], "little")
+
+
+def partition(deal):
+    return "validation" if hashlib.sha256(f"fold-v1/{deal}".encode()).digest()[0] < 51 else "train"
 
 
 def native_deal_seed(shard_seed, index):

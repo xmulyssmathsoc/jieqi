@@ -45,7 +45,8 @@ def main():
         with results.open('a') as f:
             for ix in selected:
                 i = int(ix)
-                if i in done: continue
+                if i in done:
+                    continue
                 engine.send('ucinewgame')
                 engine.send('position fen ' + fens[i])
                 engine.send('go nodes ' + str(args.nodes))
@@ -59,7 +60,8 @@ def main():
                     m = re.search(r'\b'+field+r' (\d+)', info)
                     record[field] = int(m[1]) if m else None
                 f.write(json.dumps(record,separators=(',',':'))+'\n')
-                if len(done)%100==0: f.flush()
+                if len(done) % 100 == 0:
+                    f.flush()
                 done.add(i)
     finally:
         engine.close()

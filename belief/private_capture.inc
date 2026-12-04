@@ -7,7 +7,9 @@ int Worker::capture_information(Move capture) {
     const int64_t allowance = G.timed ? std::min<int64_t>(4000, G.maximumMs * 100) : 4000;
     if (captureUs >= allowance || captureEvals >= 480) return 0;
     const auto start = Clock::now();
-    const auto deadline = start + std::chrono::microseconds(allowance - captureUs);
+    auto deadline = start + std::chrono::microseconds(allowance - captureUs);
+    if (G.timed) deadline = std::min(deadline, G.start + std::chrono::milliseconds(G.maximumMs - 1));
+    if (deadline <= start) return 0;
     const Color us = pos.stm, victim = ~us;
     Position line = pos;
     auto reveals = [](const Position& board, Move move) {
@@ -65,9 +67,20 @@ int Worker::capture_information(Move capture) {
                 // private capture. Distinct information sets separate only at
                 // our subsequent choice, when we are entitled to use it.
                 n = std::min(eligible, 6);
-                std::stable_sort(actions, actions + eligible, [&](Move a, Move b) {
-                    return public_rank(line, a) > public_rank(line, b);
-                });
+                std::pair<Value, Move> ranking[MAX_MOVES];
+                int ranked = 0;
+                for (int j = 0; j < eligible && !exhausted(); ++j) {
+                    StateInfo preview;
+                    line.do_move(actions[j], preview);
+                    ranking[ranked++] = {-evaluate(line), actions[j]};
+                    line.undo_move(actions[j], preview);
+                    ++captureEvals;
+                    bump();
+                }
+                n = std::min(n, ranked);
+                std::partial_sort(ranking, ranking + n, ranking + ranked,
+                                  [](const auto& a, const auto& b) { return a.first > b.first; });
+                for (int j = 0; j < n; ++j) actions[j] = ranking[j].second;
                 double bestZ[NUM_SLOTS] = {}, bestBlind = 0;
                 const int total = line.urnTotal[victim];
                 int done = 0;
@@ -119,12 +132,12 @@ int Worker::capture_information(Move capture) {
 
 Value Worker::child(Move m, Value alpha, Value beta, int depth, int ply, bool pvNode, bool cutNode, int qply) {
     if (ply != 0 || qply >= 0 || type_of(pos.board[to_sq(m)]) != DARK ||
-        pos.darkCount[~pos.stm] <= 1 || !useNN || alpha <= -VALUE_KNOWN_WIN && beta <= -VALUE_KNOWN_WIN)
+        pos.darkCount[~pos.stm] <= 1 || !useNN || (alpha <= -VALUE_KNOWN_WIN && beta <= -VALUE_KNOWN_WIN))
         return child_raw(m, alpha, beta, depth, ply, pvNode, cutNode, qply);
     const int bonus = capture_information(base_move(m));
     const Value lo = std::abs(alpha) < VALUE_KNOWN_WIN ? Value(alpha - bonus) : alpha;
     const Value hi = std::abs(beta) < VALUE_KNOWN_WIN ? Value(beta - bonus) : beta;
     if (lo >= hi) return child_raw(m, alpha, beta, depth, ply, pvNode, cutNode, qply);
     const Value v = child_raw(m, lo, hi, depth, ply, pvNode, cutNode, qply);
-    return std::abs(v) < VALUE_KNOWN_WIN ? Value(v + bonus) : v;
+    return std::abs(v) < VALUE_KNOWN_WIN ? std::min(Value(VALUE_KNOWN_WIN - 1), Value(v + bonus)) : v;
 }

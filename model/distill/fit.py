@@ -33,7 +33,8 @@ def forward(h, tails, meta):
 
 
 def ridge(x, residual, penalty):
-    mx=x.mean(axis=0); my=residual.mean(axis=0)
+    mx = x.mean(axis=0)
+    my = residual.mean(axis=0)
     a=x-mx
     gram=a.T@a
     gram.flat[::len(mx)+1] += penalty
@@ -115,7 +116,8 @@ def main():
         scores['search_validation_before']=stats((predictions[li]-lc)[~train[li]])
     for b in range(16):
         local=np.flatnonzero((bucket==b)&train)
-        if len(local)<150: continue
+        if len(local) < 150:
+            continue
         X=supported[local]
         row=weights[b,15].copy()
         update=ridge(X,(residual[local]/factor[local])[:,None],penalty=80000)[:,0]

@@ -49,7 +49,8 @@ def main():
     for name in ('base','short','deep','data','out','net-out'):
         parser.add_argument('--'+name,type=Path,required=True)
     args=parser.parse_args()
-    short=load_labels(args.short); deep=load_labels(args.deep)
+    short = load_labels(args.short)
+    deep = load_labels(args.deep)
     ix=np.array(sorted(i for i,r in deep.items() if i in short and r['type']==short[i]['type']=='cp'
                        and abs(r['score'])<2500 and abs(short[i]['score'])<2500))
     s=np.array([short[i]['score'] for i in ix])

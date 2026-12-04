@@ -12,6 +12,7 @@
 
 | 模型配置文件 | 完整网络 SHA-256 | 验证集对原始静态分值的平均绝对差 |
 |---|---|---:|
+| student-128-projected.json | a6b202e08ff36e3373e1a1485325daa9fae50c5232925ab16953d3a359c333d5 | 189.26 cp |
 | student-384-full.json | 4aa17cf16c3cf0c1a627c760697fd96b5f2df81654b1aee6bbb647138c40fb30 | 77.29 cp |
 | student-384-projected.json | 39407e005265fef5ba471171e7fe87af1dc24c95f45a65ebfb0dc4885f0e9015 | 128.13 cp |
 | student-384-independent.json | 3d0fc45f9015a6b6f3dab0d9bac6c90a9883f646565e0547bdf8b91d6822bc6d | 178.02 cp |
@@ -86,3 +87,7 @@ python3 model/distill/quiet.py --data "$work" --games /path/to/jqe/results/forma
   --base "$base" --labels "$work/labels/teacher.jsonl" \
   --out "$work/quiet.json" --net-out "$work/quiet.nnue"
 ```
+
+使用相同训练集和投影方法生成的 128 通道版本占 2,827,496 字节。通道选择步骤用 `--width 128`，之后仍用该版本选出的通道重训评估头。原生引擎独立读取该版本，在全部 21,055 个验证局面复核了误差。[原生验证](native-128-validation.json)
+
+128 通道投影辅助网络在相同的 12 对开发发牌上获得 12 胜、1 和、11 负，全部 24 局通过独立裁判重放。[完整对局](../diagnostics/tiny-anchor-50/)

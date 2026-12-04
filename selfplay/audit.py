@@ -5,7 +5,7 @@ import gzip
 import hashlib
 import json
 from pathlib import Path
-from selfplay.records import ROW, games
+from selfplay.records import games, native_deal_seed, partition, shard_seed
 
 START = bytes([8,8,8,8,1,8,8,8,8] + [0]*9 + [0,8,0,0,0,0,0,8,0] +
               [8,0,8,0,8,0,8,0,8] + [0]*18 + [24,0,24,0,24,0,24,0,24] +
@@ -45,14 +45,26 @@ def audit_game(game):
 
 
 def audit(shards):
+    config=json.loads((shards/"config.json").read_text())
     deals=set()
     counts=Counter()
     for shard in sorted(shards.glob("shard-*")):
         meta=json.loads((shard/"games.json").read_text())
+        expected_seed=shard_seed(config["campaign"],meta["shard"])
+        if meta["seed"] != str(expected_seed) or shard.name != f"shard-{meta['shard']:04d}":
+            raise ValueError("shard seed disagrees with its campaign")
         data=gzip.decompress((shard/"observations.bin.gz").read_bytes())
         if hashlib.sha256(data).hexdigest() != meta["raw_sha256"]:
             raise ValueError("decompressed hash mismatch")
-        for game, info in zip(games(data),meta["games"],strict=True):
+        if len(meta["games"]) != config["games_per_shard"]:
+            raise ValueError("incorrect game count")
+        offset=0
+        for index,(game, info) in enumerate(zip(games(data),meta["games"],strict=True)):
+            expected_deal=native_deal_seed(expected_seed,index)
+            if (info["deal"] != str(expected_deal) or info["partition"] != partition(expected_deal)
+                    or info["index"] != index or info["offset_records"] != offset):
+                raise ValueError("invalid per-game seed, split or offset")
+            offset+=len(game)
             if info["deal"] in deals or len(game)!=info["plies"] or game[0][15]!=info["red_result"]:
                 raise ValueError("duplicate deal or incorrect game metadata")
             deals.add(info["deal"])

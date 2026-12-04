@@ -1,0 +1,14 @@
+{
+  "deep_labels": 3200,
+  "paired_cp": 2907,
+  "deep_cp": 2907,
+  "deep_mate": 293,
+  "bestmove_changed": 964,
+  "deep_median_depth": 15.0,
+  "short_median_depth": 10.0,
+  "deep_median_reported_nodes": 198229.0,
+  "short_median_reported_nodes": 13277.0,
+  "median_cp_shift": 55,
+  "short_sha256": "9bbf892b7bc2e36e32b6650216e25de27e0d40b68b91ddb36c9d1262788559d4",
+  "deep_sha256": "6e192eef87a886a9815be229e3aa54c97a8bb55af59a996c86c8f0befec4cb19"
+}

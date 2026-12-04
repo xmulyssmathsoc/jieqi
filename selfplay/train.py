@@ -2,7 +2,6 @@
 import argparse
 from collections import Counter
 import gzip
-import hashlib
 import json
 from pathlib import Path
 import re
@@ -86,7 +85,7 @@ def solve(features, cp, targets):
     # to decouple the intercept from the means; apply a fixed L2 prior to slopes.
     mean = features.mean(axis=0)
     x = features - mean
-    n, width = x.shape
+    width = x.shape[1]
     def objective(theta):
         z = cp/400 + x @ theta[:width] + theta[-1]
         loss = np.logaddexp(0, z).sum() - targets @ z
@@ -98,7 +97,7 @@ def solve(features, cp, targets):
                       options={"maxiter":800, "ftol":1e-11})
     if not result.success:
         raise RuntimeError(result.message)
-    return result.x[:-1], result.x[-1], mean
+    return result.x[:-1], result.x[-1]
 
 
 def main():
@@ -122,7 +121,7 @@ def main():
     priors=list(arrays(raw))
     for phase in (0,1):
         mask = training & (bucket//8 == phase)
-        shift, intercept, mean = solve(x[mask], cp[mask], target[mask])
+        shift, intercept = solve(x[mask], cp[mask], target[mask])
         # The same update is shared across eight sparsely populated material
         # stacks, retaining each original stack's learned parameters.
         for b in range(phase*8,phase*8+8):

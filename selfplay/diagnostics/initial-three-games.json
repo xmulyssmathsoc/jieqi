@@ -1,0 +1,17 @@
+{
+  "purpose": "Native TrainRecord format probe; excluded from round 1",
+  "seed": "503853408",
+  "nodes": 4096,
+  "threads": 1,
+  "hash_mb": 8,
+  "random_plies": 0,
+  "plies": [
+    125,
+    42,
+    38
+  ],
+  "engine_sha256": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+  "net_sha256": "3ebe1fddf2d5ed7368a0fcde7b7476ccc8a542b54bfe41a0eac4b36dfbe8199c",
+  "raw_sha256": "bee8aa79bd76f41d7d034aa13a62f70f226f436efc630dbc564b7cf71f3e783b",
+  "compressed_sha256": "d88af267230a1238d8ebfc6ee605d68a6a3f67ecc2c1312d53e95c9f07b3ef4b"
+}

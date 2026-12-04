@@ -1,0 +1,3 @@
+{"history":"","bestmove":"a3a4","search":{"move":"a3a4","score":117,"target":4096,"info":"info depth 6 seldepth 7 multipv 1 score cp 117 nodes 4324 nps 2162000 hashfull 1 time 2 pv a3a4","wall_ms":4.42}}
+{"history":"a3a4P","bestmove":"i6i5","search":{"move":"i6i5","score":-9,"target":4096,"info":"info depth 6 seldepth 8 multipv 1 score cp -9 nodes 4320 nps 2160000 hashfull 0 time 2 pv i6i5","wall_ms":3.37}}
+{"history":"a3a4A","bestmove":"i6i5","search":{"move":"i6i5","score":51,"target":4096,"info":"info depth 5 seldepth 6 multipv 1 score cp 51 nodes 4314 nps 2157000 hashfull 0 time 2 pv i6i5","wall_ms":3.62}}

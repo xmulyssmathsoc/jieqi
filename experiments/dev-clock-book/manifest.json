@@ -1,0 +1,49 @@
+{
+  "purpose": "Development ablation: frozen v1 book plus learned time policy on official engine. Same 50 mirrored deal pairs as official-clock-protocol.json.",
+  "initial_ms": 5000,
+  "increment_ms": 50,
+  "hash_mb": 16,
+  "threads": 1,
+  "ponder": false,
+  "jobs": 1,
+  "pairs": 50,
+  "seed": 15754482239564352045,
+  "nnue": ".cache/AB-JChess-20261127/abjchess-20261127.nnue",
+  "candidate": {
+    "path": "/workspace/jieqi/book/engine",
+    "options": {
+      "EvalFile": "/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-20261127.nnue",
+      "TmMtg": "17",
+      "TmMtgMin": "9",
+      "TmMtgDec": "3",
+      "TmInc": "100",
+      "TmFall": "100"
+    },
+    "sha256": {
+      "engine": "1e8a648003a4ca35b4ab93bf3c58c61183aba4e18b57b0131971698e54bcf836",
+      "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+    }
+  },
+  "baseline": {
+    "path": "/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {
+      "EvalFile": "/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "sha256": {
+      "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+      "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+    }
+  },
+  "scoring": "Outright wins / 100; report board-only wins, all flag falls and technical outcomes, both colors, paired 95% interval. Fixed 50 deals, two color assignments each, complete every game. Identical official executable, network and Fischer clocks; only the five candidate UCI time parameters differ.",
+  "book_backend": ".cache/AB-JChess-20261127/abjchess-android-x86_64",
+  "extra_component_sha256": {
+    "book/play.py": "f0cbde7a101941ff7ef3336cde692738c163da9203598679a69384c42bbc4156",
+    "book/opening.jsonl": "6d8faee4768b6fc058e2c671990bac5b2f2ca7f6c138a156585e76cf94db449f",
+    "book/policy.py": "60a5de0ac3e7d1a9a7d31cccee597fa33c39964256ea48930a89bb5873d8c65f",
+    ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "clock/time-policy.json": "3ccba1a678184952729e10a2e42984941f98e4c41f5575fb1b6a9855048cc9fa"
+  },
+  "runner_sha256": "8aa4ea55ac1525b78ec5d375ffc124229c9dc34c2c2eafa2a868ca7a1eed0e47",
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "arena_source_sha256": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6"
+}

@@ -38,3 +38,11 @@ python3 -m selfplay.network .cache/selfplay/parent.nnue selfplay/round1/model/he
 ```
 
 For another generation, supply that checkpoint as the parent. Specify a new round directory, candidate path, campaign and development seed, and choose the number of shards. Original public games used to fit the residual-v1 starting point are documented under [model](../model/). All training games in this directory were generated locally.
+
+## Round 1 results
+
+The official engine generated 512 new games and 39,816 per-ply training records. There were 281 red wins, 213 black wins and 18 draws. The audit verified the public state changes, capture flags and urn visibility for every record. Regenerating the first game from its campaign and shard seeds reproduced all 46 per-ply records byte for byte. [Data audit](round1/training-data-audit.json) · [Reproduction check](round1/reproduction-check.json)
+
+405 training deals supplied 15,906 quiet positions. On 3,926 validation positions from 107 different deals, mixed-target cross-entropy decreased from 0.439241 to 0.439160; outcome cross-entropy decreased from 0.435474 to 0.435358. Mean absolute native evaluation change was 6.69 centipawns. Restoring from the official NNUE, the residual-v1 parent delta and the new value-head weights produced the exact playing checkpoint. [Metrics](round1/model/metrics.json) · [Restore verification](round1/model/restore-check.json)
+
+In a separate 32-pair development match at 50 ms per move, the trained model had 30 wins, one draw and 33 losses against the official AB-JChess network. The raw win rate was 46.875%, the score rate 47.656%, and the paired 95% bootstrap win-rate interval 37.5%–56.25%. Both sides ran the same official executable. All 64 games replayed successfully. This candidate did not meet the 55% development target. [Matches and summary](round1/development/analysis.json) · [Game records](round1/development/games.jsonl)

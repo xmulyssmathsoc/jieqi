@@ -25,6 +25,7 @@ experiments/dev-stock-50	movetime 50	12	12	1	11	0	50.0000%
 experiments/holdout-native-policy-50	movetime 50	100	85	9	106	0	42.5000%
 experiments/stratified-200	movetime 200	40	40	2	38	0	50.0000%
 model/diagnostics/chance-calibrated-50	movetime 50	12	11	0	13	0	45.8333%
+model/diagnostics/depth-50	movetime 50	12	15	0	9	0	62.5000%
 model/diagnostics/projected-anchor-50	movetime 50	12	13	1	10	0	54.1667%
 model/diagnostics/quiet-policy-8k	nodes 8192	16	18	2	12	0	56.2500%
 model/diagnostics/quiet-policy-secondary-8k	nodes 8192	100	103	6	91	0	51.5000%
@@ -35,6 +36,7 @@ model/diagnostics/search-student-768-50	movetime 50	12	10	0	14	0	41.6667%
 model/diagnostics/tiny-anchor-50	movetime 50	12	12	1	11	0	50.0000%
 native/dev-pgo-50	movetime 50	12	11	0	13	0	45.8333%
 native/dev-policy-50	movetime 50	12	14	0	10	0	58.3333%
+selfplay/round1/development	movetime 50	32	30	1	33	0	46.8750%
 tuning/cautious-n2048-s50102	nodes 2048	28	24	2	30	0	42.8571%
 tuning/compact-n2048-s50001	nodes 2048	14	9	3	16	0	32.1429%
 tuning/compress_value-n2048-s50103	nodes 2048	24	24	2	22	0	50.0000%

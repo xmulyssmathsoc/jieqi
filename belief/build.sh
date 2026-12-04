@@ -4,6 +4,7 @@ root=$(cd "$(dirname "$0")/.." && pwd)
 variant=${BELIEF_MODEL:-stratified}
 case "$variant" in
   stratified) build="$root/.cache/belief-build"; patcher=prepare_source.py ;;
+  capture-calibrated) build="$root/.cache/capture-calibrated"; patcher=prepare_information.py ;;
   private) build="$root/.cache/capture-voi"; patcher=prepare_information.py ;;
   posterior) build="$root/.cache/live-urn"; patcher=prepare_posterior.py ;;
   calibrated) build="$root/.cache/calibrated-urn"; patcher=prepare_posterior.py ;;
@@ -17,6 +18,9 @@ if [[ ! -d "$upstream/.git" ]]; then
 fi
 git -C "$upstream" archive "$pin" | tar -x -C "$build/source"
 python3 "$root/belief/$patcher" "$build/source"
+if [[ "$variant" = capture-calibrated ]]; then
+  python3 "$root/belief/prepare_capture_calibration.py" "$build/source"
+fi
 if [[ "$variant" = calibrated ]]; then
   python3 "$root/belief/prepare_source.py" "$build/source"
   python3 "$root/belief/prepare_gate.py" "$build/source"

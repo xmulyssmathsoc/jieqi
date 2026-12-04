@@ -1,5 +1,22 @@
 # 揭棋网络通道压缩
 
+## 768 通道长时限专家模型
+
+`expert-head-768.nnue` 直接兼容官方 AB-JChess 20261127。训练使用公开长时限比赛中的 95,005 个局面，用每局行棋方的搜索分与最终结果拟合原始网络的后两层。不同引擎和暗子阶段的打分先按训练集校准。按发牌分开后，训练集有 78,305 个局面，检验集有 16,700 个局面。网络的输入宽度、威胁特征、走法搜索、每个节点评估的运算量与原版一致。
+
+在未参与训练的另一组 541 个局面上，官方十一月版以 262,144 节点预算重新搜索。以这些搜索分换算的预期得分为目标，原版与新模型的均方误差分别为 0.003354 和 0.003034。独立原生前向核在 8,000 个实际局面逐项复核了完整网络输入与最终整数分。8,192 节点同程序开发对局共 64 局，新模型 35 胜 0 和 29 负，胜率 54.69%，布局配对自助抽样的 95% 区间 43.75%–65.63%。[深搜评估](deep-transfer.json) · [节点对局](../../experiments/dev-expert-head-8192/) · [限时复测](../../experiments/dev-expert-head-50/)
+
+从仓库根目录解压完整权重，或用原版网络和冻结的量化参数直接重建，两种方式应得到相同的 SHA-256 `2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc`。启动引擎后通过 UCI 选项 `EvalFile` 指向解压出的绝对路径。原始网络及引擎在 AB-JChess 项目按 GPLv3 许可提供。[官方发行版](https://github.com/lxsgx23/AB-JChess/releases/tag/AB-JChess-20261127) · [源代码、许可及作者说明](https://github.com/lxsgx23/AB-JChess/tree/26ed809bed760f112455f17126983ed5bf1e51bc)
+
+```sh
+cat challengers/compression/weights/expert-head-768.nnue.xz.part1 challengers/compression/weights/expert-head-768.nnue.xz.part2 | xz -dc > expert-head-768.nnue
+sha256sum expert-head-768.nnue
+python3 challengers/compression/refit_head.py .cache/AB-JChess-20261127/abjchess-20261127.nnue \
+  challengers/compression/expert-head-768.json .cache/distilled/expert-head-768.nnue
+```
+
+## 压缩与双网络实验
+
 `student.py` 读取 20261127 原始 768 维 HNN，成对选取乘积激活的通道，保留棋子编码、将帅位置桶、16 组 PSQT 以及后续整数量化层。复原 768 维全部通道时，输出与原权重的 SHA-256 完全相同。384 维学生对应原变换器的 192 对通道。
 
 `select` 在提供样本激活时，按每个局面桶中隐藏通道激活的方差和原头部的归一化权重能量选择通道。保留威胁特征时固定前 128 对，以兼容上游 JQT1 表。只有先验权重时保存为 `prior-*.json`。蒸馏后的配置可在同一 JSON 中提供量化后的 `heads[16][16][width]`、`bias[16][16]`，然后用同一工具复原完整网络。

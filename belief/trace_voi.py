@@ -1,4 +1,5 @@
 """Read paired public-view histories and record private-capture lookahead effort."""
+import argparse
 import json
 import os
 from pathlib import Path
@@ -7,7 +8,11 @@ import subprocess
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-EXE = ROOT / '.cache/capture-voi/bin/abjchess-x86-64-avx512icl'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--candidate', type=Path, default=ROOT / '.cache/capture-voi/bin/abjchess-x86-64-avx512icl')
+parser.add_argument('--out', type=Path, default=ROOT/'belief/private-trace.jsonl')
+args = parser.parse_args()
+EXE = args.candidate.resolve(strict=True)
 rows = [json.loads(l) for l in (ROOT/'belief/stratified-ms50-s50501/games.jsonl').read_text().splitlines()]
 examples = []
 for g in rows[:8]:
@@ -35,7 +40,7 @@ with subprocess.Popen([EXE], cwd=EXE.parent, text=True, stdin=subprocess.PIPE, s
         raise RuntimeError(log)
     send('uci'); until('uciok')
     send('setoption name Hash value 16'); send('isready'); until('readyok')
-    with (ROOT/'belief/private-trace.jsonl').open('w') as f:
+    with args.out.open('w') as f:
         for history, seed, ply in examples:
             send('ucinewgame')
             send('position startpos' + (' moves ' + history if history else ''))
@@ -47,6 +52,6 @@ with subprocess.Popen([EXE], cwd=EXE.parent, text=True, stdin=subprocess.PIPE, s
                 raise RuntimeError(lines)
             fields = re.fullmatch(r'capture-information moves (\d+) evals (\d+) max_cp (\d+) us (\d+)', trace)
             e = dict(seed=seed, ply=ply, history=history, bestmove=lines[-1], elapsed_ms=1000*(time.monotonic()-start))
-            e.update(zip(('captures', 'statics', 'max_bonus_cp','budget_us'), map(int,fields.groups())))
+            e.update(zip(('captures', 'statics', 'max_abs_delta_cp','budget_us'), map(int,fields.groups())))
             print(json.dumps(e, separators=(',',':')),file=f)
     send('quit')

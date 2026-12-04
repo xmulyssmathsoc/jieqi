@@ -26,6 +26,7 @@ def output():
 reader=Thread(target=output, daemon=True)
 reader.start()
 position=PublicPosition()
+configured=False
 try:
     for line in sys.stdin:
         tokens=line.split()
@@ -40,10 +41,21 @@ try:
                     position=candidate
                 except (IndexError,ValueError,KeyError):
                     pass
+        if not configured and tokens[:1] in (["isready"], ["go"]):
+            # AB clears its searcher whenever a search option changes. Set persistent
+            # coefficients at startup and pass the varying horizon only with go.
+            for key,value in (("TmInc",100),("TmFall",100)):
+                proc.stdin.write(f"setoption name {key} value {value}\n")
+            configured=True
         if tokens[:1] == ["go"] and "wtime" in tokens and "btime" in tokens:
             mtg=horizon(position,model) if position is not None else 17
-            for key,value in (("TmMtg",mtg),("TmMtgMin",0),("TmMtgDec",0),("TmInc",100),("TmFall",100)):
-                proc.stdin.write(f"setoption name {key} value {value}\n")
+            if "movestogo" in tokens:
+                index=tokens.index("movestogo")+1
+                if index < len(tokens) and tokens[index].isdecimal() and int(tokens[index]) > 0:
+                    tokens[index]=str(min(int(tokens[index]),mtg))
+            else:
+                tokens.extend(["movestogo",str(mtg)])
+            line=" ".join(tokens)+"\n"
         proc.stdin.write(line)
         proc.stdin.flush()
         if tokens == ["quit"]:

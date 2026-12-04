@@ -1,11 +1,12 @@
 """Fit the signed correction for an unseen vs identity-conditioned blind capture."""
-from collections import Counter
+from collections import Counter, defaultdict
 import gzip
 from hashlib import sha256
 import io
 import json
 from math import exp, log
 from pathlib import Path
+import random
 
 from fit_gate import BASE, HERE, ROOT, evaluate
 
@@ -72,8 +73,23 @@ def main():
     grid = [dict(scale=x, train_brier=loss("train", x)) for x in (0., .25, .5, .75, 1.)]
     best = min(grid, key=lambda d: d["train_brier"]).copy()
     best["validation_brier"] = loss("validation", best["scale"])
+    differences = defaultdict(list)
+    for r in rows:
+        if r["split"] == "validation":
+            a = probability(r["opaque"])
+            b = probability(r["opaque"] + best["scale"] * (r["conditioned"] - r["opaque"]))
+            differences[r["seed"]].append((b - r["target"])**2 - (a - r["target"])**2)
+    clusters = [(sum(v), len(v)) for v in differences.values()]
+    rng = random.Random(50505)
+    trials = []
+    for _ in range(5000):
+        sample = rng.choices(clusters, k=len(clusters))
+        trials.append(sum(v for v, _ in sample) / sum(n for _, n in sample))
+    trials.sort()
     report = dict(selected=best, counts=dict(Counter(r["split"] for r in rows)), positions=len(positions),
-                  validation_opaque=loss("validation",0), validation_conditioned=loss("validation",1), grid=grid)
+                  validation_layouts=len(clusters), validation_opaque=loss("validation",0),
+                  validation_conditioned=loss("validation",1), grid=grid,
+                  validation_selected_minus_opaque_ci95=[trials[125],trials[4874]])
     (HERE / "capture-calibration.json").write_text(json.dumps(report,indent=2)+"\n")
     print(json.dumps(report))
 

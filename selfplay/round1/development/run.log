@@ -53,3 +53,14 @@
 52/64 pair=25 red=candidate plies=67 winner=candidate BLACK_LOSES
 53/64 pair=26 red=baseline plies=94 winner=candidate RED_LOSES
 54/64 pair=26 red=candidate plies=53 winner=candidate BLACK_LOSES
+55/64 pair=27 red=baseline plies=89 winner=baseline BLACK_LOSES
+56/64 pair=27 red=candidate plies=119 winner=candidate BLACK_LOSES
+57/64 pair=28 red=baseline plies=84 winner=baseline BLACK_LOSES
+58/64 pair=28 red=candidate plies=56 winner=baseline RED_LOSES
+59/64 pair=29 red=baseline plies=91 winner=baseline BLACK_LOSES
+60/64 pair=29 red=candidate plies=63 winner=candidate BLACK_LOSES
+61/64 pair=30 red=baseline plies=51 winner=baseline BLACK_LOSES
+62/64 pair=30 red=candidate plies=48 winner=baseline RED_LOSES
+63/64 pair=31 red=baseline plies=51 winner=baseline BLACK_LOSES
+64/64 pair=31 red=candidate plies=72 winner=baseline RED_LOSES
+{"wins": 30, "draws": 1, "losses": 33, "technical": 0, "scheduled": 64, "win_rate": 0.46875}

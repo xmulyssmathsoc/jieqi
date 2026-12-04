@@ -91,3 +91,37 @@ python3 model/distill/quiet.py --data "$work" --games /path/to/jqe/results/forma
 使用相同训练集和投影方法生成的 128 通道版本占 2,827,496 字节。通道选择步骤用 `--width 128`，之后仍用该版本选出的通道重训评估头。原生引擎独立读取该版本，在全部 21,055 个验证局面复核了误差。[原生验证](native-128-validation.json)
 
 128 通道投影辅助网络在相同的 12 对开发发牌上获得 12 胜、1 和、11 负，全部 24 局通过独立裁判重放。[完整对局](../diagnostics/tiny-anchor-50/)
+
+## 十六倍搜索节点的训练标签
+
+原版 AB-JChess 在 3,200 个完全相同的观察者局面上，将每局面预算从 16,384 个节点提高至 262,144 个节点。最后完整迭代的中位深度从 10 提高到 15，中位报告节点数从 13,277 提高到 198,229。最佳着有 964 个发生变化。2,907 条结果为普通估值，其余 293 条为杀棋分。两次均得到普通估值的局面，其估值改变量绝对值的中位数为 55 cp。[完整深搜索标签](deep-labels/teacher.jsonl) · [两个搜索预算的比较](deep-labels/comparison.json)
+
+`student-768-depth` 从深搜索与浅搜索的成对差值训练 NNUE 输出层。它在 16 个局面区间按区间原有的 32 个隐藏单元学习权重，保留整数推理。1,851 个发牌分组训练样本与 393 个留出普通分值样本用于这次拟合和评分。在留出样本上，将估计的修正量加到浅搜索分后，对深搜索分的平均绝对差由 78.87 降至 77.26 cp。按 430 cp 尺度计算的期望分均方差则由 0.001046 变为 0.001055。原生评估在全部 21,055 个留出局面上验证，导出文件为 25,804,928 字节，SHA-256 为 `3087897218e1b3668b95ae6b23ca8c386b8b3a22fc754addeee6699b6693f3d3`。[完整增量](student-768-depth.json) · [原生分值验证](native-depth-validation.json)
+
+`student-768-quiet-deep` 把对应的 3,200 条短搜索标签升级至深搜索版本，保留长时限公开棋谱辅助训练。20,383 个安静局面用于拟合。在 632 个留出的 AB 普通分值样本上，静态分数的平均绝对差由 126.90 降为 124.36 cp，期望分均方差由 0.004224 变为 0.004281。导出模型 SHA-256 为 `d90bdd610bc249bd596730adfd4bb223ad414cbe2727d678cf45565a4fde3647`。[模型与指标](student-768-quiet-deep.json)
+
+```sh
+python3 model/distill/label.py --data "$work" --engine "$engine" --net "$base" \
+  --out "$work/deep-labels" --nodes 262144 --count 3200
+python3 model/distill/compare_horizons.py --short "$work/labels/teacher.jsonl" \
+  --deep "$work/deep-labels/teacher.jsonl" --out "$work/deep-labels/comparison.json"
+python3 model/distill/depth_gap.py --base "$base" --data "$work" \
+  --short "$work/labels/teacher.jsonl" --deep "$work/deep-labels/teacher.jsonl" \
+  --out "$work/depth.json" --net-out "$work/depth.nnue"
+python3 model/distill/quiet.py --data "$work" --games research/data/jqe-formal \
+  --base "$base" --labels "$work/labels/teacher.jsonl" --upgrade-labels "$work/deep-labels/teacher.jsonl" \
+  --out "$work/quiet-deep.json" --net-out "$work/quiet-deep.nnue"
+```
+
+## 两组独立学习层的组合
+
+将本文的 768 通道十一月搜索蒸馏第一层与 95,005 个长时限公开专家标签训练的后部神经层组合，原生推理的宽度和层数与原始网络一致。6,616 个训练样本按固定的五种比例比较是否需要削弱第一层的修正量。深搜索标签在选择过程中权重为短搜索的两倍。训练选择的比例为 1.0，随后在按原发牌分组隔离的 541 个深搜索样本上测得期望分均方误差为 0.002871，原网络为 0.003354，仅替换专家后部层时为 0.003034。此外，1,384 个含短搜索和深搜索的留出样本分别测得组合网络 0.005106、原网络 0.005293。完整原生网络的 SHA-256 为 `a79bfa0254dbf561fadfbc360b2b0541cecfe415a8c3366afa34fe795b2af493`。[参数与选取记录](student-768-composed.json) · [公开专家标签来源](../../challengers/compression/expert-targets.json)
+
+```sh
+python3 model/distill/compose.py --base "$base" --data "$work" \
+  --fc1 model/distill/student-768-search.json --tail challengers/compression/expert-head-768.json \
+  --short "$work/labels/teacher.jsonl" --deep "$work/deep-labels/teacher.jsonl" \
+  --out "$work/composed.json" --net-out "$work/composed.nnue"
+```
+
+两种 262,144 节点蒸馏模型的 12 对换色开发赛都以未改动的官方发布程序运行，双方仅有网络文件不同。深浅搜索差值模型获得 15 胜、0 和、9 负，升级安静局面模型获得 11 胜、0 和、13 负。两组均完成独立裁判重放。[差值模型短赛](../diagnostics/depth-50/) · [安静局面模型短赛](../diagnostics/quiet-deep-50/)

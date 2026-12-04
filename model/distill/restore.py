@@ -16,7 +16,14 @@ def main():
         p.add_argument(name,type=Path)
     a=p.parse_args()
     profile=json.loads(a.profile.read_text())
-    raw=Hnn(a.base).materialize(profile)
+    net = Hnn(a.base)
+    if 'tails_hex' in profile:
+        import numpy as np
+        tails = [np.frombuffer(bytes.fromhex(s), dtype='u1') for s in profile['tails_hex']]
+        if len(tails) != 16 or any(len(t) != 1188 for t in tails):
+            raise ValueError('incorrect native head dimensions')
+        net.tails = tails
+    raw = net.materialize(profile)
     if 'ft_correction' in profile:
         from project_threats import patch_ft
         info=profile['ft_correction']

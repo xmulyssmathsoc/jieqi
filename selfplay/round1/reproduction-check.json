@@ -1,0 +1,15 @@
+{
+  "shard": 0,
+  "game_index": 0,
+  "records": 46,
+  "byte_identical": true,
+  "expected": "63be9d7c61d5bb228189733a466531aa60c81cb800552eccf323153e529f2320",
+  "actual": "63be9d7c61d5bb228189733a466531aa60c81cb800552eccf323153e529f2320",
+  "native_log": [
+    "AB JChess by Huorongrong,Laoxu(Kouza)",
+    "AB JChess is free of charge. Resale is prohibited.",
+    "info string selfplay: loaded /tmp/jieqi-residual-v1.nnue",
+    "info string selfplay games 1 red 0 black 0 draw 1 records 46 (62 rec/s) 1s",
+    "info string selfplay done 1 games, 46 records -> $STAGE/native.bin"
+  ]
+}

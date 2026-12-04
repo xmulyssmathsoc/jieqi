@@ -1,0 +1,1 @@
+双方均运行同一份官方棋手和神经网络。候选方同时使用已训练的静态时钟参数和按当前局面调整的剩余步数，后一项由 compute/player.py 通过 UCI movestogo 交给引擎。冻结的 design.json 中 scoring 字段沿用了仅比较静态时钟参数的原始对照说明；本组实测的额外输入以 purpose、candidate、extra_component_sha256 及本说明为准。每方的实际时间和加秒相同。

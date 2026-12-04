@@ -1,0 +1,124 @@
+{
+  "engine": "AB-JChess-20261127 published x86_64",
+  "complete_games": 1256,
+  "unique_events": 1073,
+  "unique_deals": 475,
+  "splits": {
+    "train": 820,
+    "test": 253
+  },
+  "excluded": {
+    "no eligible capture followed by an action": 162,
+    "duplicate on same deal": 21
+  },
+  "sources": {
+    "belief/calibrated-ms50-s50503": {
+      "bytes": 703172,
+      "sha256": "1feb69753ecfbb1158de76eec473dc62580096d1c618a33309e3b751d8090aab"
+    },
+    "belief/posterior-ms50-s50502": {
+      "bytes": 718249,
+      "sha256": "2854e0a8edd7dde60e20a17b2840d3916d3350eaf374e10f18ff375898023e36"
+    },
+    "belief/private-ms50-s50504": {
+      "bytes": 447322,
+      "sha256": "9718d8f660e3855ecba50e76279bdd60a364a6639cc4dcbf7cc1a5f00bef94b7"
+    },
+    "belief/stratified-ms50-s50501": {
+      "bytes": 697075,
+      "sha256": "f6ca6a88ec72e5baeb8d0c8e25fa6b4cb8793654654d43c1e5965b5f0b4c0f2b"
+    },
+    "calibration/dev-50": {
+      "bytes": 588794,
+      "sha256": "aa328a29fbe31bba29ec990a80187668bfb0a52723c4279497c6729c7bb774da"
+    },
+    "experiments/dev-ab-oracle-50": {
+      "bytes": 169244,
+      "sha256": "e60bfafa0a5bfea91827611eefe3de6c9c8b6db058f5b4b525bf70d860de2f8e"
+    },
+    "experiments/dev-book-50": {
+      "bytes": 161324,
+      "sha256": "26f9a2115b39f3ac8970fa00c009cfc15ac981b1776384027d13096cb20ac38f"
+    },
+    "experiments/dev-book-v2-50": {
+      "bytes": 413462,
+      "sha256": "49858a160984c84c8011001a0ea4d844c92e2df1c56612840125b5b06d760d8b"
+    },
+    "experiments/dev-clock-book": {
+      "bytes": 502174,
+      "sha256": "c51517392100638842e9bcefa202f285c1dfa6caeeb63080f53f9279fc51de06"
+    },
+    "experiments/dev-distilled-full-anchor-50": {
+      "bytes": 166963,
+      "sha256": "9b1f47109e6ed311456960b50dbcaa22cc56fbc3318d3732ee487753d5e11c4e"
+    },
+    "experiments/dev-distilled-guard-50": {
+      "bytes": 412432,
+      "sha256": "a9cf6d4e33b78832d77fda5a8b78d67741cd4f7492ed0be9e813c89529306757"
+    },
+    "experiments/dev-distilled-lazy-quiet-50": {
+      "bytes": 263575,
+      "sha256": "4b989dea5a597a549921fc10b46547aa9ba93522907ed4f4a9b3a0c75c06e4fc"
+    },
+    "experiments/dev-distilled-qgate-50": {
+      "bytes": 293496,
+      "sha256": "76ca0a47cdcaf20976a2aec863a9b5405ecaf3b2905ffd73fcf63d3efc61a9de"
+    },
+    "experiments/dev-dualablate-50": {
+      "bytes": 180505,
+      "sha256": "6604274ccef3496c771d2abb47167f44a02c56d06c0662ff7be7a191490fa99c"
+    },
+    "experiments/dev-dualanchor-ablate-50": {
+      "bytes": 169784,
+      "sha256": "4f4c613032d91d58824b72619d5d57a1a06ab918dfe13bfc399e08e069e3e6bd"
+    },
+    "experiments/dev-dualprobe-50": {
+      "bytes": 167925,
+      "sha256": "1f56f161049a1a8739a074fca7748c9fbadaa16b8e00bf3997f5dd8880f651cf"
+    },
+    "experiments/dev-dualroute-ablate-50": {
+      "bytes": 159862,
+      "sha256": "1291d5cec4566c11c910a72d7b8b643f733ed1be5e2426eb12129a5534238e4d"
+    },
+    "experiments/dev-expectation-8192": {
+      "bytes": 423792,
+      "sha256": "2a81637a52d2d3ff47c3dbdd7b4b83f8d89b4b74b341224b4a9045d76aaee2d8"
+    },
+    "experiments/dev-expectation-expert-8192": {
+      "bytes": 403272,
+      "sha256": "64501f7d2d1d4a2c1c627f6dfd30d6accd65eab58720d112edfcff56a49627b8"
+    },
+    "experiments/dev-expert-head-50": {
+      "bytes": 224026,
+      "sha256": "867145bcbab16745c40989dbd5c9568af82e34245df996d38fccf7e2d6827c57"
+    },
+    "experiments/dev-expert-head-8192": {
+      "bytes": 428372,
+      "sha256": "7c520632a4328bab47e801852b729a5163bf7b4101a0ee6fb50f6903046b9550"
+    },
+    "experiments/dev-mask-tuned-50": {
+      "bytes": 132443,
+      "sha256": "088e3198bd7fa3f77261f2020163fd623cf0971c6d0c83a0a00fe65bd7ae55b2"
+    },
+    "experiments/dev-residual-50": {
+      "bytes": 152137,
+      "sha256": "00b03b15c97698e80ad96299a7d13850a93bba71be4b822514dbcd148162a521"
+    },
+    "experiments/dev-stock-50": {
+      "bytes": 155773,
+      "sha256": "035cf6afe825ef447cae2bb0ccb69fc30a13a28c49347fd482bf7557c0639a82"
+    },
+    "native/dev-pgo-50": {
+      "bytes": 161024,
+      "sha256": "0d2145be51cc2a1fddfe57af878c5c94b880641d31add0ad723e85d39235b38b"
+    },
+    "native/dev-policy-50": {
+      "bytes": 136989,
+      "sha256": "bd37e71851e7449ea8be4bbc2d7db1a1be5b99abb778213794a4ea814c8e4bd5"
+    },
+    "warmstart/dev-50": {
+      "bytes": 427306,
+      "sha256": "f96173869955e0046a356a9ee7b324a3d3b96ff2b8f8a36ecc95355e1e4c9317"
+    }
+  }
+}

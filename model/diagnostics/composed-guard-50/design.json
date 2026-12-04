@@ -1,0 +1,14 @@
+{
+  "stage": "development confirmation",
+  "variant": "composed",
+  "nnue_sha256": "a79bfa0254dbf561fadfbc360b2b0541cecfe415a8c3366afa34fe795b2af493",
+  "candidate_executable": "released AB-JChess-20261127",
+  "baseline": "same executable, same release weights and default settings",
+  "preset_seed": 78460117,
+  "pairs": 32,
+  "movetime_ms": 50,
+  "threads": 1,
+  "hash_mb": 16,
+  "jobs": 1,
+  "completion": "Run and replay all 64 games, report absolute win count and paired confidence interval."
+}

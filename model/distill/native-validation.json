@@ -1,0 +1,9 @@
+{
+  "positions": 21055,
+  "network_sha256": "39407e005265fef5ba471171e7fe87af1dc24c95f45a65ebfb0dc4885f0e9015",
+  "bytes": 7332584,
+  "native_validation": {
+    "mae": 128.128,
+    "rmse": 181.851
+  }
+}

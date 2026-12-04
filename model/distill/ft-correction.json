@@ -1,0 +1,38 @@
+[
+  {
+    "king_bucket": 0,
+    "rows": 5748,
+    "before_rmse": 24.254812240600586,
+    "after_rmse": 21.105365802867354
+  },
+  {
+    "king_bucket": 1,
+    "rows": 29465,
+    "before_rmse": 30.33684539794922,
+    "after_rmse": 22.818327865217647
+  },
+  {
+    "king_bucket": 2,
+    "rows": 2780,
+    "before_rmse": 21.653966903686523,
+    "after_rmse": 19.839116429227538
+  },
+  {
+    "king_bucket": 3,
+    "rows": 3008,
+    "before_rmse": 23.15807342529297,
+    "after_rmse": 20.193583606137004
+  },
+  {
+    "king_bucket": 4,
+    "rows": 636,
+    "before_rmse": 20.8334903717041,
+    "after_rmse": 19.479771309520714
+  },
+  {
+    "king_bucket": 5,
+    "rows": 473,
+    "before_rmse": 20.589885711669922,
+    "after_rmse": 18.50942473918289
+  }
+]

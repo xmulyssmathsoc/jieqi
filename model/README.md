@@ -35,3 +35,5 @@ OPENBLAS_NUM_THREADS=1 python3 model/validate.py --games /path/to/jqe/results/fo
   --engine /path/to/maskfish --base /path/to/abjchess-20261127.nnue \
   --model .cache/jieqi-residual-v1.nnue --out model/validation.json
 ```
+
+安静着排序网络、十一月搜索蒸馏和揭子期望曲线各自记录训练语料、完整参数和实战对局。[安静着排序](policy/) · [原生评估网络蒸馏](distill/) · [揭子期望校准](chance/)

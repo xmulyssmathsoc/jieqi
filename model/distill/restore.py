@@ -24,6 +24,9 @@ def main():
         if hashlib.sha256(delta.read_bytes()).hexdigest()!=info['sha256']:
             raise ValueError('incorrect transformer delta')
         raw=patch_ft(raw,profile['pairs'],delta)
+    if 'output' in profile:
+        from depth_gap import patch_output
+        raw=patch_output(raw,profile)
     a.out.parent.mkdir(exist_ok=True,parents=True)
     a.out.write_bytes(raw)
     print(hashlib.sha256(raw).hexdigest(),a.out)

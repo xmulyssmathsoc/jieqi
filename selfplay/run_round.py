@@ -42,7 +42,9 @@ def main():
     py=sys.executable
     logged([py,"-m","selfplay.generate","--engine",a.engine,"--net",a.parent,"--campaign",a.campaign,
             "--nodes",str(a.nodes),"--games-per-shard",str(a.games_per_shard),"--shards",str(a.shards),
-            "--out",r/"shards"],r/"generation.log",env)
+            "--out",r/"shards"],r/"generator-invocation.log",env)
+    from selfplay.audit import audit
+    (r/"training-data-audit.json").write_text(json.dumps(audit(r/"shards"),indent=2)+"\n")
     model=r/"model"
     if (model/"metrics.json").exists():
         metrics=json.loads((model/"metrics.json").read_text())

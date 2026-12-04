@@ -4,6 +4,7 @@ root=$(cd "$(dirname "$0")/.." && pwd)
 variant=${BELIEF_MODEL:-stratified}
 case "$variant" in
   stratified) build="$root/.cache/belief-build"; patcher=prepare_source.py ;;
+  private) build="$root/.cache/capture-voi"; patcher=prepare_information.py ;;
   posterior) build="$root/.cache/live-urn"; patcher=prepare_posterior.py ;;
   calibrated) build="$root/.cache/calibrated-urn"; patcher=prepare_posterior.py ;;
   *) echo "Unknown model $variant" >&2; exit 2 ;;

@@ -7,7 +7,6 @@ from pathlib import Path
 
 import numpy as np
 from scipy.optimize import minimize
-from scipy.special import expit
 
 
 def metadata(games):

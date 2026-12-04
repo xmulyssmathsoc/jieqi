@@ -1,0 +1,18 @@
+3c249623be1471c1680749eba61f3bef5789d608
+Native chase assertions passed: 34
+Native repetition assertions passed: 32
+Native checks passed: 156
+Native session assertions passed: 112
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+200 games, 100 complete colour-swapped pairs replayed
+200 games, 100 complete colour-swapped pairs replayed
+artifacts/native-policy-v1/engine.xz: OK
+artifacts/native-policy-v1/corresponding-source.tar.gz: OK
+39407e005265fef5ba471171e7fe87af1dc24c95f45a65ebfb0dc4885f0e9015  /tmp/jieqi-readback-projected.nnue
+3ebe1fddf2d5ed7368a0fcde7b7476ccc8a542b54bfe41a0eac4b36dfbe8199c /tmp/jieqi-readback-residual.nnue
+Verified Git-based NNUE /tmp/jieqi-readback-projected.nnue ('i3i4', {'ms': 11.5, 'nodes': 6424, 'depth': 6, 'time': 3})
+Verified Git-based NNUE /tmp/jieqi-readback-residual.nnue ('a3a4', {'ms': 10.33, 'nodes': 4080, 'depth': 6, 'time': 4})

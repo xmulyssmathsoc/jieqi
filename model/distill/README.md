@@ -73,3 +73,16 @@ python3 model/distill/fit.py --data "$work/full.npz" --net "$base" \
 python3 model/distill/validate_native.py --extractor "$work/extractor" --data "$work" \
   --profile "$work/student.json" --net "$work/student.nnue" --out "$work/native-validation.json"
 ```
+
+## 安静局面评估
+
+`quiet.py` 用独立裁判剔除正在被将军或教师最佳着为吃子的局面。对于无吃子的揭子着，评分仍包含揭子的不确定性。保留两个观察方向激活的差值，使新加的评估项在红黑观察方向交换时变号。每个局面区间从共享岭回归解学习修正，并将其量化写入原网络第一层直达输出的神经元，推理开销与原网络相同。
+
+最初的 16,384 节点标签版本在 20,494 个训练局面拟合，对 649 个保留的十一月搜索标签产生 117.76 cp 的平均绝对差，原网络为 118.67 cp；按 400 cp 尺度计算的胜分均方差由 0.00369 变为 0.00379。双方均使用官方发布二进制、各自加载指定网络的 50 毫秒开发赛结果为 9 胜、0 和、15 负。[模型权重与训练统计](student-768-quiet.json) · [开发棋谱](../diagnostics/quiet-value-50/)
+
+```sh
+bash arena/build.sh
+python3 model/distill/quiet.py --data "$work" --games /path/to/jqe/results/formal \
+  --base "$base" --labels "$work/labels/teacher.jsonl" \
+  --out "$work/quiet.json" --net-out "$work/quiet.nnue"
+```

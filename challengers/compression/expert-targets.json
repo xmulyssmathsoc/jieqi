@@ -1,0 +1,83 @@
+{
+  "rows": 95005,
+  "sources": {
+    "f2s1-v015g-musesfish": "de9f5d75ac9819b98b1967eb04e77c3d55490e3e0600c5d3b70a46b16b0ec44b",
+    "f2s1-v015g-universe": "7785b1778605a789fb7bb7eed9ae6d5641416cb7fab7c719c9e0efb1f4e5254f",
+    "f60t8-v015g-abjchess": "17029e7713df35d3f7cd053d640c7880f8a0a64074857369cafdf00cbca6f363",
+    "f60t8-v015g-mistboard": "cf6926e2c4c5fbed33e1de929d11c1c13a39d4d69969b10592f087640bfa8c68",
+    "f60t8-v015g-pikaenh": "bda6cfcf708c22f00e858b3fe0bdedef41c18733f7728aa06f4f3a2efe76e343",
+    "f60t8-v015g-pikafish-old": "40ae70b1ebbc20c3d2e1f87c28eede48b70111751132b9d54f9ed19f4bdb4929"
+  },
+  "per_player": [
+    {
+      "player": "abjchess",
+      "dark": false,
+      "training_rows": 1036,
+      "validation_rows": 210,
+      "fitted_scale": 562.7002240160097
+    },
+    {
+      "player": "abjchess",
+      "dark": true,
+      "training_rows": 9165,
+      "validation_rows": 1979,
+      "fitted_scale": 105.39859361432795
+    },
+    {
+      "player": "jqe",
+      "dark": false,
+      "training_rows": 3345,
+      "validation_rows": 740,
+      "fitted_scale": 442.49284776319274
+    },
+    {
+      "player": "jqe",
+      "dark": true,
+      "training_rows": 35963,
+      "validation_rows": 7645,
+      "fitted_scale": 360.72451869509086
+    },
+    {
+      "player": "mistboard",
+      "dark": false,
+      "training_rows": 803,
+      "validation_rows": 132,
+      "fitted_scale": 232.51852164256033
+    },
+    {
+      "player": "mistboard",
+      "dark": true,
+      "training_rows": 8704,
+      "validation_rows": 1879,
+      "fitted_scale": 733.0905162783746
+    },
+    {
+      "player": "pikaenh",
+      "dark": false,
+      "training_rows": 795,
+      "validation_rows": 176,
+      "fitted_scale": 140.00613546177195
+    },
+    {
+      "player": "pikaenh",
+      "dark": true,
+      "training_rows": 8849,
+      "validation_rows": 1873,
+      "fitted_scale": 663.3149136074802
+    },
+    {
+      "player": "pikafish-old",
+      "dark": false,
+      "training_rows": 678,
+      "validation_rows": 203,
+      "fitted_scale": 702.9367198871082
+    },
+    {
+      "player": "pikafish-old",
+      "dark": true,
+      "training_rows": 8967,
+      "validation_rows": 1863,
+      "fitted_scale": 790.5385138655221
+    }
+  ]
+}

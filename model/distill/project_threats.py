@@ -10,19 +10,19 @@ import numpy as np
 from scipy.linalg import solve
 from scipy.sparse import csr_matrix
 
-from dataset import DT_META, Hnn, extract
+from dataset import Hnn, extract
 
 SIZE=1440
 FT_DTYPE=np.dtype([('rows','<i2',(32,)),('h','<i2',(128,))])
 
 
-def patch_ft(raw, pairs, csv):
+def patch_ft(raw, pairs, delta_file):
     """Add the learned threat surrogate to selected first-half transformer lanes."""
     out=bytearray(raw)
     width=len(pairs)*2
     offset=40+2*width
     ft=np.frombuffer(out, '<i2', count=8670*width, offset=offset).reshape(8670,width)
-    delta=np.load(csv)['delta']
+    delta=np.load(delta_file)['delta']
     for j, pair in enumerate(pairs):
         if pair < 128:
             ft[:8640,j]=np.clip(ft[:8640,j].astype('i4')+delta[:,pair],-32767,32767)

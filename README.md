@@ -29,3 +29,5 @@ python3 research/summarize.py experiments/holdout-native-policy-50
 - [逐项实验表](research/results.tsv)列出使用不同模型、预算和样本进行的对局。[Git 提交记录](https://github.com/xmulyssmathsoc/jieqi/commits/main/)
 - [搜索调参](tuning/README.md)、[开局策略](book/README.md)和[按实际胜负训练开局](bandit/README.md)包含策略、训练记录及开发结果。
 - [网络蒸馏](model/distill/README.md)包含不同宽度的学习权重、真实教师标签与重训命令。[双网络搜索](challengers/dualsearch/README.md)记录了主网络与辅助网络的使用方式。
+
+可以直接下载[已编译的原生候选和对应源码](artifacts/native-policy-v1)，或下载[完整 384 通道蒸馏网络](artifacts/projected-384)。我们从远端干净检出构建了裁判，重放两组共 400 局独立验证，并用官方程序载入下载和重建的网络执行搜索。[远端复核日志](research/readback/verified-3c24962.log)

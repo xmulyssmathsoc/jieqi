@@ -1,0 +1,8 @@
+1/64 pair=0 red=baseline plies=16 winner=candidate RED_LOSES
+2/64 pair=0 red=candidate plies=65 winner=None DRAW
+3/64 pair=1 red=baseline plies=75 winner=baseline BLACK_LOSES
+4/64 pair=1 red=candidate plies=58 winner=baseline RED_LOSES
+5/64 pair=2 red=baseline plies=28 winner=None DRAW
+6/64 pair=2 red=candidate plies=95 winner=candidate BLACK_LOSES
+7/64 pair=3 red=baseline plies=81 winner=baseline BLACK_LOSES
+8/64 pair=3 red=candidate plies=61 winner=candidate BLACK_LOSES

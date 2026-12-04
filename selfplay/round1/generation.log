@@ -6,4 +6,10 @@ completed shard-0004: 32 games, 2575 plies
 completed shard-0005: 32 games, 2392 plies
 completed shard-0006: 32 games, 2415 plies
 completed shard-0007: 32 games, 2565 plies
-hess-20261127/abjchess-android-x86_64", "--net", "/tmp/jieqi-residual-v1.nnue", "--campaign", "jieqi-round1-20261204", "--nodes", "8192", "--games-per-shard", "32", "--shards", "16", "--out", "selfplay/round1/shards"]
+completed shard-0008: 32 games, 2499 plies
+completed shard-0009: 32 games, 2421 plies
+completed shard-0010: 32 games, 2501 plies
+completed shard-0011: 32 games, 2405 plies
+completed shard-0012: 32 games, 2407 plies
+completed shard-0013: 32 games, 2426 plies
+completed shard-0014: 32 games, 2149 plies

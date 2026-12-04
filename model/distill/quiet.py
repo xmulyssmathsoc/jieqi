@@ -91,11 +91,16 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('data','games','base','labels','out','net-out'):
         p.add_argument('--'+name,type=Path,required=True)
+    p.add_argument('--upgrade-labels', type=Path,
+                   help='replace matching positions with higher-node AB scores')
     a=p.parse_args()
     with np.load(a.data/'full.npz') as d:
         train,meta,x,bucket=[d[k] for k in ('train','meta','x','bucket')]
     fens=gzip.open(a.data/'fens.txt.gz','rt').read().splitlines()
     labels={r['i']:r for r in map(json.loads,a.labels.open())}
+    if a.upgrade_labels:
+        upgrade={r['i']:r for r in map(json.loads,a.upgrade_labels.open())}
+        labels.update(upgrade)
     rules=NativeRules(ROOT/'arena'/'build'/'libjieqi_rules.so')
     ix,score,w,source,calib=examples(learn_clock(a.games),labels,fens,rules,train)
     X=x[ix,:384].astype(float)-x[ix,384:]
@@ -119,6 +124,9 @@ def main():
         ids=np.flatnonzero(bucket[ix]==b)
         new[ids],_=forward(x[ix[ids]].astype(float)@heads[b].astype(float).T+net.bias[b],net.tails[b],meta[ix[ids]])
     report={'training':int(it.sum()),'clock_scale':calib,'labels_sha256':hashlib.sha256(a.labels.read_bytes()).hexdigest()}
+    if a.upgrade_labels:
+        report['upgrade_labels_sha256']=hashlib.sha256(a.upgrade_labels.read_bytes()).hexdigest()
+        report['upgraded_positions']=len(upgrade)
     for name in ('jqe','AB'):
         hold=(~it)&(source==name)
         report[name]={'base':evaluate(S[hold],score[hold]),'tuned':evaluate(new[hold],score[hold])}

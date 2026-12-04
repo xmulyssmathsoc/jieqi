@@ -52,13 +52,10 @@ def ridge(x, y, weights, penalty):
     return np.linalg.solve(gram, a @ y)
 
 
-def learn(x, y, weight, split, bucket, penalty, fixed_pairs=None):
+def learn(x, y, weight, split, bucket, penalty):
     warm = ridge(x[split], y[split], weight[split], penalty)
-    if fixed_pairs is None:
-        impact = x[split].std(axis=0) * warm
-        keep = np.sort(np.argsort(-(impact[:128]**2 + impact[128:]**2), kind="stable")[:64])
-    else:
-        keep = fixed_pairs
+    impact = x[split].std(axis=0) * warm
+    keep = np.sort(np.argsort(-(impact[:128]**2 + impact[128:]**2), kind="stable")[:64])
     used = x[:, np.r_[keep, 128 + keep]]
     warm = ridge(used[split], y[split], weight[split], penalty)
     coefs = np.tile(warm, (16, 1))
@@ -90,7 +87,8 @@ def run():
     digest = hashlib.sha256(args.delta.read_bytes()).hexdigest()
     delta = np.load(args.delta)["delta"]
     if args.labels:
-        rows = [json.loads(r) for r in args.labels.read_text().splitlines()]
+        with (gzip.open(args.labels, "rt") if args.labels.suffix == ".gz" else args.labels.open()) as source:
+            rows = [json.loads(r) for r in source]
         ix = np.asarray([r["i"] for r in rows])
         trg = np.asarray([r["score"] if r["type"] == "cp" else np.sign(r["score"]) * 32000 for r in rows])
         with np.load(args.data) as data:

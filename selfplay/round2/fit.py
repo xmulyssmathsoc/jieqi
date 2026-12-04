@@ -12,7 +12,7 @@ from scipy.special import expit
 from selfplay.network import arrays, materialize, sha
 from selfplay.records import games
 from selfplay.train import examples, extract, fen, loss
-from selfplay.round2.probe import eligible
+from selfplay.round2.probe import atomic_json, eligible
 
 SCALE = 400.0
 
@@ -145,7 +145,7 @@ def main():
             net_path=a.net_out if use_anchor else Path(temp)/"ablation.nnue"
             model=update(parent,data,rows,reliable,use_anchor)
             model["network_sha256"]=materialize(a.parent,model,net_path)
-            (a.out/(mode+"-head.json")).write_text(json.dumps(model,separators=(",",":"))+"\n")
+            atomic_json(a.out/(mode+"-head.json"), model)
             new=extract(a.extractor,net_path,fens)["meta"][:,1]
             evaluated={}
             for name, subset in (("validation",test),("original_accurate_stable",test&reliable),
@@ -173,7 +173,7 @@ def main():
     report={"schema":1,"parent_sha256":sha(parent),"extractor_sha256":sha(a.extractor.read_bytes()),
             "deals":len(deals),"probes":int(probed.sum()),"round1_deals_excluded":len(known),
             "datasets":sources,"metrics":diagnostics}
-    (a.out/"metrics.json").write_text(json.dumps(report,indent=2)+"\n")
+    atomic_json(a.out/"metrics.json", report)
     print(json.dumps(diagnostics,indent=2),flush=True)
 
 

@@ -1,0 +1,13 @@
+{
+  "native_legal_alternatives": 207679,
+  "baseline": {
+    "positions": 9008,
+    "nll": 2.3460829506317458,
+    "top1_including_ties": 0.3060612788632327
+  },
+  "candidate": {
+    "positions": 9008,
+    "nll": 2.320714576286553,
+    "top1_including_ties": 0.31205595026642985
+  }
+}

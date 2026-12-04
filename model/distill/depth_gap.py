@@ -11,17 +11,7 @@ from scipy.special import expit
 from dataset import Hnn
 from fit import forward, stats
 
-
-def patch_output(raw, profile):
-    width = struct.unpack_from('<I', raw, 12)[0]
-    offset = 40 + (8671*width)*2 + 8670*16*4
-    stride = 64 + width*16 + 1188
-    modified = bytearray(raw)
-    for b, output in enumerate(profile['output']):
-        final = offset + (b+1)*stride - 36
-        struct.pack_into('<i32b', modified, final, output['bias'], *output['weight'])
-    return bytes(modified)
-
+from restore import patch_output
 
 def latent(fc1, tail):
     a=np.zeros((len(fc1),32),dtype='i4')

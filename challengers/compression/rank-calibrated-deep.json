@@ -1,0 +1,34 @@
+{
+  "validation_positions": 541,
+  "labels_sha256": "6e192eef87a886a9815be229e3aa54c97a8bb55af59a996c86c8f0befec4cb19",
+  "models": [
+    {
+      "model": "abjchess-20261127.nnue",
+      "sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      "width": 768,
+      "score_mse": 0.003354479800824948,
+      "mean_probability_error": -0.010265029135761465
+    },
+    {
+      "model": "expert-head-768.nnue",
+      "sha256": "2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc",
+      "width": 768,
+      "score_mse": 0.0030342727908961712,
+      "mean_probability_error": -0.007676269596755112
+    },
+    {
+      "model": "expert-rank-768.nnue",
+      "sha256": "aeee653b9a88cee23c1d85934f7ff6b2688315d8d0127a1f80e44ce047fdc660",
+      "width": 768,
+      "score_mse": 0.005594097644430843,
+      "mean_probability_error": -0.03853512501832845
+    },
+    {
+      "model": "expert-rank-calibrated.nnue",
+      "sha256": "96cbc84a31312361e3d68cf60d3e9f66cc1e5c2bc82fab2ec674d4b30dbc5af1",
+      "width": 768,
+      "score_mse": 0.002989295527906615,
+      "mean_probability_error": -0.008538138268378834
+    }
+  ]
+}

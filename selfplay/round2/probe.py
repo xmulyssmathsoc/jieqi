@@ -19,7 +19,7 @@ def eligible(ply, row):
 
 
 def atomic_json(path, value):
-    with tempfile.TemporaryDirectory(dir=path.parents[1]) as temp:
+    with tempfile.TemporaryDirectory(dir=path.parent) as temp:
         stage = Path(temp) / path.name
         stage.write_text(json.dumps(value, separators=(",", ":")) + "\n")
         stage.replace(path)

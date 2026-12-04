@@ -4,6 +4,27 @@
 
 原版十一月引擎进一步搜索了其中随机抽取的 8,000 个局面，每局面一个线程、16 MiB 哈希表、16,384 个搜索节点预算。标签记录包括 FEN、建议着法、分数类型、最后一次迭代报告的节点数和深度。中位报告深度为 10，中位报告节点数为 13,155.5。模型使用 7,406 条普通分值记录中的训练子集微调，对 594 条杀棋分值保留原始记录。[教师记录](labels/teacher.jsonl) · [参数与文件指纹](labels/manifest.json)
 
+## 运行深浅搜索差值模型
+
+在 Linux x86-64 上从仓库根目录运行。还原这个模型只需要 Python 3 标准库。第一条命令下载并校验十一月版官方程序及基底网络。引擎启动后通过标准 UCI 接收局面和搜索指令。
+
+```sh
+python3 opponent/prepare.py
+base=.cache/AB-JChess-20261127/abjchess-20261127.nnue
+python3 model/distill/restore.py "$base" model/distill/student-768-depth.json .cache/distilled/student-768-depth.nnue
+.cache/AB-JChess-20261127/abjchess-android-x86_64
+```
+
+以下为引擎启动后输入的一个例子，模型路径相对于启动目录。
+
+```text
+uci
+setoption name EvalFile value .cache/distilled/student-768-depth.nnue
+isready
+position startpos
+go movetime 50
+```
+
 ## 网络与验证
 
 每个输入通道由两个整数累加器通道相乘得到，红黑双方各提供一份激活。压缩时把相关系数高、仍能解释新信息的一组通道留在变换层。随后对 16 个局面区间分别重新拟合第一层 16 个神经元的全部权重和偏置，量化后仍使用原生整数推理。样本过少的区间会借用其它训练局面，在该区间用原网络重算目标。512 和 768 通道版本还根据原版引擎的搜索结果微调评估层中直接通向输出的神经元。
@@ -125,3 +146,5 @@ python3 model/distill/compose.py --base "$base" --data "$work" \
 ```
 
 两种 262,144 节点蒸馏模型的 12 对换色开发赛都以未改动的官方发布程序运行，双方仅有网络文件不同。深浅搜索差值模型获得 15 胜、0 和、9 负，升级安静局面模型获得 11 胜、0 和、13 负。两组均完成独立裁判重放。[差值模型短赛](../diagnostics/depth-50/) · [安静局面模型短赛](../diagnostics/quiet-deep-50/)
+
+深浅搜索差值模型与组合模型在第二批开发赛之前均已冻结权重和 32 对新发牌。前者 64 局取得 **36 胜、1 和、27 负，胜率 56.25%**。按发牌成对重采样的 95% 区间为 45.31% 至 67.19%。执红 22 胜、10 负，执黑 14 胜、1 和、17 负。全部 64 局通过独立裁判重放。这个记录用于挑选进入正式验证的候选。[冻结记录](../diagnostics/depth-guard-50/design.json) · [对局与统计](../diagnostics/depth-guard-50/)

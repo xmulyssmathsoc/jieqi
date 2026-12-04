@@ -1,0 +1,27 @@
+[
+  {
+    "ply": 19,
+    "wall_ms": 78.18,
+    "go_ms": 50,
+    "output": [
+      "bestmove c7c4 ponder h2h7"
+    ]
+  },
+  {
+    "ply": 21,
+    "wall_ms": 70.34,
+    "go_ms": 50,
+    "output": [
+      "bestmove c9a7"
+    ]
+  },
+  {
+    "ply": 23,
+    "wall_ms": 51.07,
+    "go_ms": 50,
+    "output": [
+      "info string inferred root weights 806 0 801 857 814 818",
+      "bestmove b3b2 ponder e0d0"
+    ]
+  }
+]

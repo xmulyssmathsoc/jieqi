@@ -27,4 +27,8 @@ if [[ "$variant" = calibrated ]]; then
   python3 "$root/belief/prepare_gate.py" "$build/source"
 fi
 ln -sfn "$root/.cache/AB-JChess-20261127/abjchess-20261127.nnue" "$build/bin/abjchess-20261127.nnue"
-JOBS=1 bash "$build/source/abjchess/src/isa/build_tier.sh" "${ABJ_TIER:-x86-64-avx512icl}" "$build/bin" -march=native -mtune=native
+tuning=(-march=native -mtune=native)
+if [[ -n "${ABJ_TIER:-}" ]]; then
+  tuning=()
+fi
+JOBS=1 bash "$build/source/abjchess/src/isa/build_tier.sh" "${ABJ_TIER:-x86-64-avx512icl}" "$build/bin" "${tuning[@]}"

@@ -1,4 +1,4 @@
-"""Restore the two public full-size candidates from Git and try a legal move."""
+"""Restore the published split NNUE archives and play a legal move with each."""
 import hashlib
 import json
 import lzma
@@ -35,9 +35,11 @@ def main():
     backend = ROOT / ".cache" / official["release"] / "abjchess-android-x86_64"
     selfplay = json.loads((ROOT / "selfplay/round1/model/restore-check.json").read_text())
     expert = json.loads((ROOT / "experiments/dev-expert-head-50/manifest.json").read_text())
+    depth = json.loads((ROOT / "experiments/holdout-depth-50/freeze.json").read_text())
     inputs = {
         "artifacts/selfplay-round1/round1.nnue.xz": selfplay["restored_sha256"],
         "challengers/compression/weights/expert-head-768.nnue.xz": expert["candidate"]["sha256"]["EvalFile"],
+        "artifacts/depth-768/student.nnue.xz": depth["candidate"]["EvalFile"],
     }
     with tempfile.TemporaryDirectory() as folder:
         for name, expected in inputs.items():

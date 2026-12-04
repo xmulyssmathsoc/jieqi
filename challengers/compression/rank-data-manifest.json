@@ -1,0 +1,14 @@
+{
+  "source": "devinokeefe/jieqi",
+  "source_commit": "331a6e612a038c4a04cf980f7b9482910fd50078",
+  "extractor_source": "nguyenhungitc/maskfish",
+  "extractor_source_commit": "7b5fc71b8faa4a719245b220faf91e39060a8f44",
+  "native_row_bytes": 800,
+  "choices": 1149479,
+  "generated_bytes": 919583200,
+  "generated_sha256": "520833d8edbd7386d9cbfe5cad976fa6dee67853b94796d0b403b3d5d29e98b4",
+  "observer_fen_sequence_sha256": "95f2690c145d6b641951d37b3b7352ea773b784bc3bc7023df0523b9d0df846f",
+  "parent_nnue_sha256": "2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc",
+  "training_positions": 41796,
+  "validation_positions": 9008
+}

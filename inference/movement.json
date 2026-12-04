@@ -1,0 +1,8 @@
+{
+  "sample": "previously separated held-out events",
+  "hidden_identity_mean_TV": 0.035414137120537,
+  "next_live_reveal_mean_TV": 0.005372424204945871,
+  "next_live_reveal_p90_TV": 0.010146333861327187,
+  "next_live_reveal_max_TV": 0.08397159440334942,
+  "scope": "implied one-loss model for the original capture; calculations ignore second capture on the response"
+}

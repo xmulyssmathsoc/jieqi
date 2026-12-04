@@ -1,0 +1,29 @@
+[
+  {
+    "shallow_depth": 1,
+    "deep_depth": 6,
+    "samples": 456,
+    "stock_mae": 0.010407704289588189,
+    "stock_mse": 0.0004769781979284182,
+    "learned_mae": 0.00863122109176717,
+    "learned_mse": 0.0002507531819032654
+  },
+  {
+    "shallow_depth": 1,
+    "deep_depth": 7,
+    "samples": 456,
+    "stock_mae": 0.009477891379181647,
+    "stock_mse": 0.00044021853037078487,
+    "learned_mae": 0.00812035374389453,
+    "learned_mse": 0.0002107778268417226
+  },
+  {
+    "shallow_depth": 2,
+    "deep_depth": 8,
+    "samples": 456,
+    "stock_mae": 0.018808833868276725,
+    "stock_mse": 0.0013098164584874454,
+    "learned_mae": 0.015124716984160671,
+    "learned_mse": 0.000956780385547428
+  }
+]

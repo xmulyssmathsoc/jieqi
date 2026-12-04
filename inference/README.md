@@ -31,3 +31,5 @@ python3 arena/match.py --candidate inference/engine \
   --baseline .cache/AB-JChess-20261127/abjchess-android-x86_64 \
   --movetime 50 --hash 16 --pairs 12 --seed 795013 --out inference/dev-50
 ~~~
+
+身份推断改善传到落子搜索时还被剩余棋子数稀释。在保留样本上，估计被吃身份的概率分布与原棋池之间的平均总变差距离为 0.0354；若只有一枚未知暗吃，下一枚存活暗子的平均揭子分布改变量为 0.00537，90 分位为 0.01015。这里是条件分布的变化量，并非棋力提升。[分布变化测量](movement.json)

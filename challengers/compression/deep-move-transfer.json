@@ -1,0 +1,39 @@
+{
+  "held_public_positions": 541,
+  "teacher_sha256": "6e192eef87a886a9815be229e3aa54c97a8bb55af59a996c86c8f0befec4cb19",
+  "condition": "Deep teacher played a revealed quiet move with at least one other legal revealed quiet",
+  "networks": [
+    {
+      "name": "abjchess-20261127.nnue",
+      "sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      "positions": 275,
+      "legal_alternatives": 6451,
+      "nll": 2.230894527127443,
+      "top1": 0.36
+    },
+    {
+      "name": "expert-head-768.nnue",
+      "sha256": "2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc",
+      "positions": 275,
+      "legal_alternatives": 6451,
+      "nll": 2.2164652181152538,
+      "top1": 0.36363636363636365
+    },
+    {
+      "name": "expert-rank-768.nnue",
+      "sha256": "aeee653b9a88cee23c1d85934f7ff6b2688315d8d0127a1f80e44ce047fdc660",
+      "positions": 275,
+      "legal_alternatives": 6451,
+      "nll": 2.1425883061929887,
+      "top1": 0.3709090909090909
+    },
+    {
+      "name": "expert-rank-calibrated.nnue",
+      "sha256": "96cbc84a31312361e3d68cf60d3e9f66cc1e5c2bc82fab2ec674d4b30dbc5af1",
+      "positions": 275,
+      "legal_alternatives": 6451,
+      "nll": 2.192658397060108,
+      "top1": 0.3490909090909091
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "stage": "First independent 200-game evaluation of this action-conditioned model. Seed drawn after both fixed development batches and after verification of their frozen executable hashes.",
+  "seed": 11682319626076742723,
+  "seed_decimal_sha256": "bcdeac8de4ad60ef37e6d44b12f551dd5af950a507859d171fbbd3ee94ec4e08",
+  "pairs": 100,
+  "go": "movetime 50",
+  "hash_mb": 16,
+  "threads": 1,
+  "jobs": 1,
+  "ponder": false,
+  "candidate": {
+    "engine": "28198736d5b9eb6f4b649be2ac652a669e79eec984a9e23230ca4760f7bdf286",
+    "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+  },
+  "baseline": {
+    "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+  },
+  "runner_sha256": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "dependencies": {
+    "inference/result.json": "7e4ca460118ff090dcb4d8f9109945d6f795a6bd40226d4f7952854859f677f9",
+    "inference/engine": "28198736d5b9eb6f4b649be2ac652a669e79eec984a9e23230ca4760f7bdf286",
+    "inference/player.py": "b60d4ef8492dd7b8061f75b52bab9305446d4915e06eeaa490d9afca281cc593",
+    "inference/patch.py": "9cea52c297fd694f9eb0b0ae9243b49c9c492a55858b6d4488f927a485e42482",
+    ".cache/action-belief/bin/abjchess-x86-64-avx512icl": "c0a5dedbe8e5b05e98587d284f7be3a3d297b9bd591f25a9d021af8f3185e4e0",
+    ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+    ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "inference/extract.py": "e706caf51858e9f5be07c1d8592e4a78d54baa375db24f68620f0056d1bf8d92",
+    "inference/confirm.py": "f149094eb6f10df8830ed80dd6c2bc9e87c85f22d8510c29bd841f1c56e13028",
+    "arena/match.py": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+    "arena/build/libjieqi_rules.so": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+    "inference/formal.py": "fea4a8563f3cb7a7a53ed2f99011b74120db9af42d40fa9bcd6f17c3fcc0f9fd",
+    ".cache/action-belief/bin/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+    "arena/audit.py": "95886e43fcfaaef51a9dde07f27f69ef4ae329ed69a9749bcacd4286d1dba137",
+    "inference/triggers.py": "ed5c81a95fd465f41f2ec2c60fcd5e0ac2ff1f9cd1a06c4c5733bc7d5e0fa6a6"
+  },
+  "selection": "14/24 then 35/64 wins across separate development deals (49/88 total); 404 observed posterior adjustments in the latter. The 54.6875% second development estimate is below 55%. The implemention and frozen parameters are unchanged; neither development set contributes to the new 200.",
+  "endpoint": "Wins divided by all 200 scheduled games, with full paired CI, real timings and posterior trigger counts. Complete all pairs. Record defects and anomalous games for inspection."
+}

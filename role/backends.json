@@ -1,0 +1,124 @@
+{
+  "stratified": {
+    "executable": ".cache/belief-build/bin/abjchess-x86-64-avx512icl",
+    "options": {
+      "EvalFile": ".cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/belief-build/bin/abjchess-x86-64-avx512icl": "8f61fd13ff60793317319eeef47b5ad3ead6ca5c39c75705d4b2ed3fdb1759db"
+    }
+  },
+  "posterior": {
+    "executable": ".cache/live-urn/bin/abjchess-x86-64-avx512icl",
+    "options": {
+      "EvalFile": ".cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/live-urn/bin/abjchess-x86-64-avx512icl": "29d955c8f4eb127537d0610c98b9707c5f1e0b264cbd564cae99078bafabd86e"
+    }
+  },
+  "gated": {
+    "executable": ".cache/calibrated-urn/bin/abjchess-x86-64-avx512icl",
+    "options": {
+      "EvalFile": ".cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/calibrated-urn/bin/abjchess-x86-64-avx512icl": "eedcfaa4e6e7f96a1970b2f4826d1e03307c5f9845d662bf07cff7da8a9cf1cd"
+    }
+  },
+  "capture": {
+    "executable": ".cache/capture-voi/bin/abjchess-x86-64-avx512icl",
+    "options": {
+      "EvalFile": ".cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/capture-voi/bin/abjchess-x86-64-avx512icl": "f072e8aaa7751fc56756f9f9426b435cc17e839b1226c16eb3e68d4ed8d9b0e7"
+    }
+  },
+  "covariance": {
+    "executable": ".cache/reveal-covariance/bin/abjchess-x86-64-avx512icl",
+    "options": {
+      "EvalFile": ".cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/reveal-covariance/bin/abjchess-x86-64-avx512icl": "7a54f5b6fbe7c2ae5a2110bea3de58f60fef7654c92a46fa4f902d69ac354edc"
+    }
+  },
+  "inference": {
+    "executable": "inference/engine",
+    "options": {},
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/action-belief/bin/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/action-belief/bin/abjchess-x86-64-avx512icl": "c0a5dedbe8e5b05e98587d284f7be3a3d297b9bd591f25a9d021af8f3185e4e0",
+      "inference/engine": "28198736d5b9eb6f4b649be2ac652a669e79eec984a9e23230ca4760f7bdf286",
+      "inference/extract.py": "e706caf51858e9f5be07c1d8592e4a78d54baa375db24f68620f0056d1bf8d92",
+      "inference/player.py": "b60d4ef8492dd7b8061f75b52bab9305446d4915e06eeaa490d9afca281cc593",
+      "inference/result.json": "7e4ca460118ff090dcb4d8f9109945d6f795a6bd40226d4f7952854859f677f9"
+    }
+  },
+  "depth": {
+    "executable": ".cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {
+      "EvalFile": ".cache/distilled/student-768-depth.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+      ".cache/distilled/student-768-depth.nnue": "3087897218e1b3668b95ae6b23ca8c386b8b3a22fc754addeee6699b6693f3d3"
+    }
+  },
+  "composed": {
+    "executable": ".cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {
+      "EvalFile": ".cache/distilled/student-768-composed.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+      ".cache/distilled/student-768-composed.nnue": "a79bfa0254dbf561fadfbc360b2b0541cecfe415a8c3366afa34fe795b2af493"
+    }
+  },
+  "book": {
+    "executable": "book/v2/engine",
+    "options": {
+      "EvalFile": ".cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/native-abj-policy/bin/abjchess-x86-64-avx512icl": "2f6a86383db4b7546c7d367018f87259315a05cd5e003da1f94db8f3f3519a97",
+      "book/play.py": "f0cbde7a101941ff7ef3336cde692738c163da9203598679a69384c42bbc4156",
+      "book/policy.py": "60a5de0ac3e7d1a9a7d31cccee597fa33c39964256ea48930a89bb5873d8c65f",
+      "book/v2/engine": "ce8cae3c1eb452f8e40f4aba287935fc0218b6f153d552b7b97c1ae9bdcaf59a",
+      "book/v2/policy.jsonl": "e2e8e9ceaef56111292ee9b918b80d6de52a0bfd90e6f2e9204c7d515bae97fc"
+    }
+  },
+  "warmstart": {
+    "executable": "warmstart/engine",
+    "options": {},
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/warmstart/bin/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/warmstart/bin/abjchess-x86-64-avx512icl": "67ea15289d606c97a7d0f927669a15c7a057574de7b004749057b943b2ae293e",
+      ".cache/warmstart/opening.tt": "ad2a1b2293238f7fc576a67ce557ac8b114526f3fa9ea534c8f945e92a7191ac",
+      "warmstart/engine": "0b7abbd2ed0989b029e7f766717d5fccf6277fdfcb1b21443874c9052632fcb4"
+    }
+  },
+  "calibration": {
+    "executable": "calibration/player.py",
+    "options": {
+      "EvalFile": ".cache/AB-JChess-20261127/abjchess-20261127.nnue"
+    },
+    "dependencies": {
+      ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+      ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+      "calibration/player.py": "dedfc87d847f1c1a61e4732fa6a838d20ef31b89e3e79716742006d8c37af02d",
+      "calibration/scale.json": "96e05fbf73b7099f9c65834b0a3f6b9ef1dc7435d05771b349021bfd8eb2cebd"
+    }
+  }
+}

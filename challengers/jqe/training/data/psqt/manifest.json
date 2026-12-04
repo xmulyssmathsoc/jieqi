@@ -1,0 +1,61 @@
+{
+  "shape": [
+    139306,
+    2,
+    62
+  ],
+  "dtype": "<i2",
+  "layout": "[position,perspective,active feature id or -1]",
+  "sha256": "c7f98a407ee306d024393a11cf7d81cd4a2e0b2ad0c6f1f7ea275d6bbf24c41d",
+  "blocks": [
+    {
+      "file": "features-00.zst",
+      "rows": 20000,
+      "raw_sha256": "e8306e1c3868f7a883043bbe620b8e90eeee1d36e8c0fd5a40b96af8bddddf00",
+      "bytes": 1247179,
+      "sha256": "a21a13efc0a4185a7cb4247c611cf1c64728536afe31ea2a0cb72f178ba62ee0"
+    },
+    {
+      "file": "features-01.zst",
+      "rows": 20000,
+      "raw_sha256": "5595d56e282ff172e7494522fc301fe06a5e76a834a0e058bf888a591369cd7a",
+      "bytes": 1153344,
+      "sha256": "bf05c22f991021bed534597147263143b06c9e5f7235a912a8fdb116a074ac2d"
+    },
+    {
+      "file": "features-02.zst",
+      "rows": 20000,
+      "raw_sha256": "7fef525621db8cb77f59ccb4e51b515873a463d4996d5735090584ee54d48751",
+      "bytes": 1103380,
+      "sha256": "3992179b26793989f27a8b132ae090812cef5d461d0a66de3f126187936ac046"
+    },
+    {
+      "file": "features-03.zst",
+      "rows": 20000,
+      "raw_sha256": "21b6813c1b9f6dcfadc3eca22e629a5d7f5d15082ff01893572c0e8e043fa445",
+      "bytes": 1109074,
+      "sha256": "3ac7d73bcf888688057c3418186f8bf12d8c9e8922f2c5cb795703303e26bee6"
+    },
+    {
+      "file": "features-04.zst",
+      "rows": 20000,
+      "raw_sha256": "9b557d3c29d4a83f9568166e8409f2f92a3ed54f809638ebdb08692f1089716d",
+      "bytes": 1097714,
+      "sha256": "76351fc3dc6be139b97a41649e25943f6ee3afba218ba2a5eec741ef94c48a15"
+    },
+    {
+      "file": "features-05.zst",
+      "rows": 20000,
+      "raw_sha256": "c9861478dfda0e92709c76d233300a905a6e31ce8f04b075e14708e1cf56c264",
+      "bytes": 1104634,
+      "sha256": "8eb7da71997c810ead5fb28a357c10f8741359882864bf3a31d0ae07bda1359d"
+    },
+    {
+      "file": "features-06.zst",
+      "rows": 19306,
+      "raw_sha256": "70dfb97ca952b59e683b75d0941139a1a4a074f4707858a559a6d6789141b7d1",
+      "bytes": 864692,
+      "sha256": "533111b3923f5f207307eb8eada51187b8cf12da92d714500ca4b6154fb454d1"
+    }
+  ]
+}

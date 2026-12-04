@@ -1,0 +1,14 @@
+{
+  "left": "clock/official-fischer",
+  "right": "clock/capture-fischer",
+  "comparable_games": 100,
+  "paired_deals": 50,
+  "right_minus_left_outright_win_rate": -0.06,
+  "paired_bootstrap_95": [
+    -0.15,
+    0.04
+  ],
+  "right_gained_win_games": 10,
+  "right_lost_win_games": 16,
+  "unchanged_win_indicator": 74
+}

@@ -1,0 +1,67 @@
+{
+  "belief/stratified-ms50-s50501": {
+    "games_sha256": "f6ca6a88ec72e5baeb8d0c8e25fa6b4cb8793654654d43c1e5965b5f0b4c0f2b",
+    "manifest_sha256": "8b9c6445fd9253d5543872d18eca46d9d5eda8f90fde6347a04eae1712965568",
+    "pairs": 50
+  },
+  "belief/posterior-ms50-s50502": {
+    "games_sha256": "2854e0a8edd7dde60e20a17b2840d3916d3350eaf374e10f18ff375898023e36",
+    "manifest_sha256": "af77f32d6807ffda047e13eb542f4e5c2dc9eddd7fcb537c6132dbb66145347a",
+    "pairs": 50
+  },
+  "belief/calibrated-ms50-s50503": {
+    "games_sha256": "1feb69753ecfbb1158de76eec473dc62580096d1c618a33309e3b751d8090aab",
+    "manifest_sha256": "53f3c5939b828bb7a6b266097f400351fddadb321fb658597ca11751f05d4108",
+    "pairs": 50
+  },
+  "belief/private-ms50-s50504": {
+    "games_sha256": "f6a437a17a02df9bd6f17f2c2cc8aec53e1f542b9bb4fa62189620cfcb310ee4",
+    "manifest_sha256": "565c95366d24cf21829e18d9040bfa0433e417c26ad2cd101fe7aa947490b1ad",
+    "pairs": 50
+  },
+  "belief/covariance-ms50-s50507": {
+    "games_sha256": "b355c2b523c61b8e289f7976b1bfa7669301a514f3fe913314532e20af3e9f7f",
+    "manifest_sha256": "6d9e3bb57b8cadf8742eb9365689206c8934e625b3f94683e05c791665ac276f",
+    "pairs": 50
+  },
+  "inference/dev-50": {
+    "games_sha256": "cc032fd0175cdba1733dfe065ea00b8b8cb584f9a66033e450244938430ce0d4",
+    "manifest_sha256": "73239d0de4a629d25a82f738c7e3bd174cd5efb2525205832c2825a1a2229922",
+    "pairs": 12
+  },
+  "inference/confirm-50": {
+    "games_sha256": "c7ae1fb6b4127293f4c76c3425ed41f66f26c84716b3bcbe6c175169c232055d",
+    "manifest_sha256": "cc23e4572e093ce39330dcb2cceff62ff71c7013403463ad5c198ff44da328d7",
+    "pairs": 32
+  },
+  "model/diagnostics/depth-50": {
+    "games_sha256": "71048c4095972630f8ae4053c244b3c8052780758ea91257ac501a91944053a7",
+    "manifest_sha256": "06aca0717ed38c207a8ac07606d6113ca65fd11674d95bd612c81aa22e698ba6",
+    "pairs": 12
+  },
+  "model/diagnostics/depth-guard-50": {
+    "games_sha256": "c8fa25691085eb68d6d15f995d08fde5595aa1a40931e3c17dc3355ea8fbfd11",
+    "manifest_sha256": "9f2b9ded19d2d5fd3a3dea5d7c6f840e712ffe0dc25235953823bef16adbff71",
+    "pairs": 32
+  },
+  "model/diagnostics/composed-guard-50": {
+    "games_sha256": "7912e0f7cf329bff8ac4d1e114c36a30aab32536d41f8887a49dfa3c5e498dc9",
+    "manifest_sha256": "3eda3e756ebd57c6bf5c0e1acafdc31986686e858c8eb3477cc8ce3d1a470315",
+    "pairs": 32
+  },
+  "experiments/dev-book-v2-50": {
+    "games_sha256": "49858a160984c84c8011001a0ea4d844c92e2df1c56612840125b5b06d760d8b",
+    "manifest_sha256": "6b4eef0495e4a4e59ca1fd30a682649de9039d8cb757c862c2e5f9350f7477b3",
+    "pairs": 32
+  },
+  "warmstart/dev-50": {
+    "games_sha256": "f96173869955e0046a356a9ee7b324a3d3b96ff2b8f8a36ecc95355e1e4c9317",
+    "manifest_sha256": "f432a30be94170670ab62c0d288fff4ec300049290bd43a745452248da798fe2",
+    "pairs": 32
+  },
+  "calibration/dev-50": {
+    "games_sha256": "aa328a29fbe31bba29ec990a80187668bfb0a52723c4279497c6729c7bb774da",
+    "manifest_sha256": "ec42df43392e6e12d2db0c96f0a16bdd8ee7a10199614db2f078106559fc6362",
+    "pairs": 40
+  }
+}

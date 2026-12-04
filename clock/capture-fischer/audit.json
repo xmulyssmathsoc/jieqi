@@ -1,0 +1,43 @@
+{
+  "played": 100,
+  "planned": 100,
+  "valid_complete_pairs": 50,
+  "complete": true,
+  "wins": 45,
+  "draws": 5,
+  "losses": 50,
+  "technical": 0,
+  "by_candidate_color": {
+    "red": {
+      "wins": 26,
+      "losses": 23,
+      "draws": 1
+    },
+    "black": {
+      "wins": 19,
+      "losses": 27,
+      "draws": 4
+    }
+  },
+  "median_response_ms": {
+    "candidate": 111.597443,
+    "baseline": 107.938692
+  },
+  "win_rate": 0.45,
+  "score_rate": 0.475,
+  "paired_bootstrap_95": [
+    0.37,
+    0.53
+  ],
+  "board_wins": {
+    "candidate": 45,
+    "baseline": 50
+  },
+  "flags_lost": {},
+  "candidate_board_wins_over_all_games": 0.45,
+  "median_charged_ms": {
+    "candidate": 111.597443,
+    "baseline": 107.938692
+  },
+  "audit": "All boards, results, seeds, UCI clocks and nanosecond balances replay-verified."
+}

@@ -1,5 +1,6 @@
 directory	budget	pairs	wins	draws	losses	technical	wins_per_scheduled
 arena/diagnostics/maskfish-selfcheck	nodes 128	1	1	0	1	0	50.0000%
+artifacts/maskfish-policy/installation-test	nodes 8192	2	1	0	3	0	25.0000%
 belief/calibrated-ms50-s50503	movetime 50	50	47	4	49	0	47.0000%
 belief/covariance-ms50-s50507	movetime 50	50	48	2	50	0	48.0000%
 belief/posterior-ms50-s50502	movetime 50	50	48	7	45	0	48.0000%
@@ -8,6 +9,9 @@ belief/stratified-ms50-s50501	movetime 50	50	53	3	44	0	53.0000%
 calibration/dev-50	movetime 50	40	38	4	38	0	47.5000%
 challengers/jqe/reference-50	movetime 50	16	12	0	20	0	37.5000%
 challengers/jqe/training/it014-50	movetime 50	16	16	1	15	0	50.0000%
+challengers/jqe/training/qat-50	movetime 50	32	21	2	41	0	32.8125%
+challengers/jqe/training/xpl-50	movetime 50	32	19	2	43	0	29.6875%
+clock/capture-fischer	Fischer 5000ms + 50ms/move	50	45	5	50	0	45.0000%
 clock/fischer-5plus005	Fischer 5000ms + 50ms/move	40	43	1	36	0	53.7500%
 clock/official-fischer	Fischer 5000ms + 50ms/move	50	51	3	46	0	51.0000%
 compute/dev-fischer	Fischer 5000ms + 50ms/move	50	42	4	54	0	42.0000%

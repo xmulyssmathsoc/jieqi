@@ -37,3 +37,6 @@
 {"utc":"2026-12-04T05:20:08.709890+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18015290922,"cgroup_throttled_us":2464172268,"cgroup_periods":93123,"cgroup_throttled_periods":28474}
 {"utc":"2026-12-04T05:20:38.712047+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18134680401,"cgroup_throttled_us":2472882008,"cgroup_periods":93423,"cgroup_throttled_periods":28685}
 {"utc":"2026-12-04T05:21:08.713505+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18253302803,"cgroup_throttled_us":2473435845,"cgroup_periods":93723,"cgroup_throttled_periods":28770}
+{"utc":"2026-12-04T05:21:38.714172+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18372291769,"cgroup_throttled_us":2476618560,"cgroup_periods":94023,"cgroup_throttled_periods":28886}
+{"utc":"2026-12-04T05:22:08.715852+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18491215904,"cgroup_throttled_us":2478555858,"cgroup_periods":94323,"cgroup_throttled_periods":29015}
+{"utc":"2026-12-04T05:22:38.717197+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18610518561,"cgroup_throttled_us":2489942467,"cgroup_periods":94623,"cgroup_throttled_periods":29195}

@@ -44,5 +44,6 @@
       "archive_sha256": "8527929d535cc9ae31ea53af72f0f6af3899b49e3bf4d82d5f4fffdde172ea4e"
     }
   ],
-  "quantized_inputs": "qat-inputs/manifest.json"
+  "quantized_inputs": "qat-inputs/manifest.json",
+  "sparse_piece_urn_features": "psqt/manifest.json"
 }

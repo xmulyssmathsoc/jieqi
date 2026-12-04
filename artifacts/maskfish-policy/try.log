@@ -1,0 +1,6 @@
+1/4 pair=0 red=baseline plies=57 winner=baseline BLACK_LOSES
+2/4 pair=0 red=candidate plies=89 winner=candidate BLACK_LOSES
+3/4 pair=1 red=baseline plies=77 winner=baseline BLACK_LOSES
+4/4 pair=1 red=candidate plies=140 winner=baseline RED_LOSES
+{"wins": 1, "draws": 0, "losses": 3, "technical": 0, "scheduled": 4, "win_rate": 0.25}
+4 games, 2 complete colour-swapped pairs replayed

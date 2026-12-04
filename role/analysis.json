@@ -1,0 +1,256 @@
+{
+  "primary": {
+    "layouts": 442,
+    "observed_pairs": 474,
+    "candidates": [
+      {
+        "backend": "book",
+        "pairs": 32,
+        "red_raw": 0.5625,
+        "black_raw": 0.3125,
+        "raw_pair_mean": 0.4375,
+        "shared_deal_color_adjustment": 0.01861386900683369,
+        "fitted_red": 0.5343486026563218,
+        "fitted_black": 0.39603114417912116,
+        "fitted_pooled": 0.4651898734177215
+      },
+      {
+        "backend": "calibration",
+        "pairs": 40,
+        "red_raw": 0.5,
+        "black_raw": 0.45,
+        "raw_pair_mean": 0.475,
+        "shared_deal_color_adjustment": -0.004144259340450746,
+        "fitted_red": 0.52259925352096,
+        "fitted_black": 0.4477330249600527,
+        "fitted_pooled": 0.48516613924050633
+      },
+      {
+        "backend": "capture",
+        "pairs": 50,
+        "red_raw": 0.58,
+        "black_raw": 0.5,
+        "raw_pair_mean": 0.54,
+        "shared_deal_color_adjustment": -0.0008537409324867809,
+        "fitted_red": 0.5702728146159186,
+        "fitted_black": 0.48514969650279505,
+        "fitted_pooled": 0.5277112555593568
+      },
+      {
+        "backend": "composed",
+        "pairs": 32,
+        "red_raw": 0.59375,
+        "black_raw": 0.34375,
+        "raw_pair_mean": 0.46875,
+        "shared_deal_color_adjustment": 0.03088910280409602,
+        "fitted_red": 0.5472955966032118,
+        "fitted_black": 0.418798435946517,
+        "fitted_pooled": 0.4830470162748644
+      },
+      {
+        "backend": "covariance",
+        "pairs": 50,
+        "red_raw": 0.46,
+        "black_raw": 0.5,
+        "raw_pair_mean": 0.48,
+        "shared_deal_color_adjustment": -0.012657019614101438,
+        "fitted_red": 0.505142110120222,
+        "fitted_black": 0.4691993199174106,
+        "fitted_pooled": 0.4871707150188163
+      },
+      {
+        "backend": "depth",
+        "pairs": 44,
+        "red_raw": 0.6818181818181818,
+        "black_raw": 0.4772727272727273,
+        "raw_pair_mean": 0.5795454545454546,
+        "shared_deal_color_adjustment": 0.02059855858046045,
+        "fitted_red": 0.6144108708468892,
+        "fitted_black": 0.49001950889994644,
+        "fitted_pooled": 0.5522151898734178
+      },
+      {
+        "backend": "gated",
+        "pairs": 50,
+        "red_raw": 0.48,
+        "black_raw": 0.46,
+        "raw_pair_mean": 0.47,
+        "shared_deal_color_adjustment": -0.0067553802732941105,
+        "fitted_red": 0.5106804353410432,
+        "fitted_black": 0.45014748118307574,
+        "fitted_pooled": 0.4804139582620595
+      },
+      {
+        "backend": "inference",
+        "pairs": 44,
+        "red_raw": 0.7045454545454546,
+        "black_raw": 0.4090909090909091,
+        "raw_pair_mean": 0.5568181818181818,
+        "shared_deal_color_adjustment": 0.02139049800130511,
+        "fitted_red": 0.6210654225029354,
+        "fitted_black": 0.45395319253801775,
+        "fitted_pooled": 0.5375093075204765
+      },
+      {
+        "backend": "posterior",
+        "pairs": 50,
+        "red_raw": 0.48,
+        "black_raw": 0.48,
+        "raw_pair_mean": 0.48,
+        "shared_deal_color_adjustment": -0.008722593386896555,
+        "fitted_red": 0.5133388314386074,
+        "fitted_black": 0.46100259859902526,
+        "fitted_pooled": 0.4871707150188163
+      },
+      {
+        "backend": "stratified",
+        "pairs": 50,
+        "red_raw": 0.5,
+        "black_raw": 0.56,
+        "raw_pair_mean": 0.53,
+        "shared_deal_color_adjustment": -0.014624232727703886,
+        "fitted_red": 0.5348275332448131,
+        "fitted_black": 0.507081464360387,
+        "fitted_pooled": 0.5209544988026
+      },
+      {
+        "backend": "warmstart",
+        "pairs": 32,
+        "red_raw": 0.5,
+        "black_raw": 0.4375,
+        "raw_pair_mean": 0.46875,
+        "shared_deal_color_adjustment": -0.0030207463770987025,
+        "fitted_red": 0.5233595916652619,
+        "fitted_black": 0.4427344408844669,
+        "fitted_pooled": 0.4830470162748644
+      }
+    ],
+    "single": "depth",
+    "red": "inference",
+    "black": "stratified",
+    "out_of_fold_gain": 0.016613247863247832,
+    "folds": [
+      {
+        "fold": 0,
+        "single": "capture",
+        "red": "capture",
+        "black": "stratified",
+        "single_win_rate": 0.34615384615384615,
+        "routed_win_rate": 0.3653846153846154,
+        "difference": 0.019230769230769273
+      },
+      {
+        "fold": 1,
+        "single": "depth",
+        "red": "inference",
+        "black": "stratified",
+        "single_win_rate": 0.6111111111111112,
+        "routed_win_rate": 0.5833333333333333,
+        "difference": -0.0277777777777779
+      },
+      {
+        "fold": 2,
+        "single": "depth",
+        "red": "depth",
+        "black": "depth",
+        "single_win_rate": 0.5,
+        "routed_win_rate": 0.5,
+        "difference": 0.0
+      },
+      {
+        "fold": 3,
+        "single": "inference",
+        "red": "inference",
+        "black": "depth",
+        "single_win_rate": 0.46875,
+        "routed_win_rate": 0.54375,
+        "difference": 0.07499999999999996
+      }
+    ],
+    "bootstrap_ci95": [
+      -0.13128077651515152,
+      0.21635694349510137
+    ],
+    "valid_bootstraps": 979,
+    "strictly_positive_folds": 2,
+    "qualifies": false
+  },
+  "matched": {
+    "layouts": 32,
+    "observed_pairs": 64,
+    "candidates": [
+      {
+        "backend": "composed",
+        "pairs": 32,
+        "red_raw": 0.59375,
+        "black_raw": 0.34375,
+        "raw_pair_mean": 0.46875,
+        "shared_deal_color_adjustment": 0.0,
+        "fitted_red": 0.6138392857142857,
+        "fitted_black": 0.3638392857142857,
+        "fitted_pooled": 0.4888392857142857
+      },
+      {
+        "backend": "depth",
+        "pairs": 32,
+        "red_raw": 0.6875,
+        "black_raw": 0.4375,
+        "raw_pair_mean": 0.5625,
+        "shared_deal_color_adjustment": 0.0,
+        "fitted_red": 0.6674107142857143,
+        "fitted_black": 0.4174107142857143,
+        "fitted_pooled": 0.5424107142857143
+      }
+    ],
+    "single": "depth",
+    "red": "depth",
+    "black": "depth",
+    "out_of_fold_gain": 0.0,
+    "folds": [
+      {
+        "fold": 0,
+        "single": "depth",
+        "red": "depth",
+        "black": "depth",
+        "single_win_rate": 0.6176470588235294,
+        "routed_win_rate": 0.6176470588235294,
+        "difference": 0.0
+      },
+      {
+        "fold": 1,
+        "single": "depth",
+        "red": "depth",
+        "black": "depth",
+        "single_win_rate": 0.5625,
+        "routed_win_rate": 0.5625,
+        "difference": 0.0
+      },
+      {
+        "fold": 2,
+        "single": "depth",
+        "red": "depth",
+        "black": "depth",
+        "single_win_rate": 0.5,
+        "routed_win_rate": 0.5,
+        "difference": 0.0
+      },
+      {
+        "fold": 3,
+        "single": "depth",
+        "red": "depth",
+        "black": "depth",
+        "single_win_rate": 0.375,
+        "routed_win_rate": 0.375,
+        "difference": 0.0
+      }
+    ],
+    "bootstrap_ci95": [
+      -0.1204873511904762,
+      0.08033854166666643
+    ],
+    "valid_bootstraps": 944,
+    "strictly_positive_folds": 0,
+    "qualifies": false
+  },
+  "selected": null
+}

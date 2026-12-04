@@ -10,7 +10,7 @@
 | 原生 AB 搜索 + 学习安静着排序 | 单线程，每步 50 ms | 85 / 9 / 106 | 42.5% | 36.5%–48.5% |
 | Maskfish + 学习安静着排序 | 单线程，每步 8,192 节点 | 103 / 6 / 91 | 51.5% | 44.5%–58.5% |
 
-每组使用 100 份新布局，每份交换红黑进行两局。深浅差值模型在开发赛中先取得 15/24 胜，再取得 36/64 胜。冻结权重后，200 局独立验证取得 98 胜。三组独立验证均已逐局重放，最高实测胜率为 51.5%。[深浅差值正式赛与冻结记录](experiments/holdout-depth-50) · [完整模型下载](artifacts/depth-768) · [原生排序限时赛](experiments/holdout-native-policy-50) · [等节点正式赛](model/diagnostics/quiet-policy-secondary-8k) · [评测约定](research/protocol.md)
+每组使用 100 份新布局，每份交换红黑进行两局。深浅差值模型在开发赛中先取得 15/24 胜，再取得 36/64 胜。冻结权重后，200 局独立验证取得 98 胜。三组独立验证均已逐局重放，最高实测胜率为 51.5%。[下载该候选、运行命令及对应源码](artifacts/maskfish-policy) · [深浅差值正式赛与冻结记录](experiments/holdout-depth-50) · [完整模型下载](artifacts/depth-768) · [原生排序限时赛](experiments/holdout-native-policy-50) · [等节点正式赛](model/diagnostics/quiet-policy-secondary-8k) · [评测约定](research/protocol.md)
 
 ## 运行与复查
 

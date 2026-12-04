@@ -1,4 +1,4 @@
-"""Verify a frozen NNUE experiment and compare its deal IDs with the archived data."""
+"""Verify a frozen match and compare its deal IDs with the archived data."""
 import argparse
 import gzip
 import hashlib
@@ -24,16 +24,27 @@ def collect_ids(path, field):
         return {str(json.loads(line)[field]) for line in stream if line.endswith(b"\n")}
 
 
-def check(directory):
+def check(directory, verify_runtime=False):
     directory = directory.resolve()
     freeze = read_json(directory / "freeze.json")
     actual = read_json(directory / "manifest.json")
     for key in ("seed", "pairs", "go", "threads", "hash_mb", "jobs", "ponder", "runner_sha256", "referee_sha256"):
         if freeze[key] != actual[key]:
             raise ValueError(f"Protocol mismatch for {key}")
+    physical_files = {ROOT / name: value for name, value in freeze.get("dependencies", {}).items()}
     for side in ("candidate", "baseline"):
         if freeze[side] != actual[side]["sha256"]:
             raise ValueError(f"{side} components differ from freeze")
+        spec = actual[side]
+        for key, expected in freeze[side].items():
+            path = Path(spec["path"] if key == "engine" else spec["options"][key])
+            if path.is_relative_to("/workspace/jieqi"):
+                path = ROOT / path.relative_to("/workspace/jieqi")
+            physical_files[path] = expected
+    if verify_runtime:
+        for path, expected in physical_files.items():
+            if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+                raise ValueError(f"Runtime file differs from the frozen copy: {path}")
     planned = planned_deals(actual["seed"], actual["pairs"])
     checked = {"other_arena_logs": set(), "published_training_games": set(), "native_selfplay_deal_ids": set()}
     files = subprocess.check_output(["git", "ls-files", "-co", "--exclude-standard", "-z"], cwd=ROOT)
@@ -50,10 +61,13 @@ def check(directory):
     comparison = {name: {"unique_ids": len(ids), "common_ids": sorted(ids & planned)} for name, ids in checked.items()}
     if any(item["common_ids"] for item in comparison.values()):
         raise ValueError(f"Overlapping deal IDs: {comparison}")
-    return {"frozen_components_match": True, "distinct_planned_deals": len(planned), "id_overlap_check": comparison}
+    return {"frozen_components_match": True, "runtime_files_rehashed": len(physical_files) if verify_runtime else None,
+            "distinct_planned_deals": len(planned), "id_overlap_check": comparison}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
-    print(json.dumps(check(parser.parse_args().directory), indent=2))
+    parser.add_argument("--runtime", action="store_true", help="Also rehash the installed executable, weights and declared dependencies")
+    args = parser.parse_args()
+    print(json.dumps(check(args.directory, args.runtime), indent=2))

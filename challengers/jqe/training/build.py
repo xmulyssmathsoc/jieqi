@@ -1,11 +1,24 @@
 """Compile a data-only tracer for the pinned, native JQE quantized path."""
 import argparse
+import hashlib
 from pathlib import Path
 import subprocess
+import tarfile
 import tempfile
 
 HERE=Path(__file__).resolve().parent
-PIN="331a6e612a038c4a04cf980f7b9482910fd50078"
+ARCHIVE_SHA="17c435e839443c60a19f4626294a2267b75657b1d65d507ef04544dbbc286ed2"
+
+
+def check_source(source):
+    archive=HERE.parent/"upstream-src.tar.gz"
+    if hashlib.sha256(archive.read_bytes()).hexdigest()!=ARCHIVE_SHA:
+        raise ValueError("Unexpected JQE source archive")
+    with tarfile.open(archive,"r:gz") as tar:
+        for member in tar.getmembers():
+            if member.isfile() and member.name.startswith("engine/src/"):
+                if (source/member.name).read_bytes()!=tar.extractfile(member).read():
+                    raise ValueError(f"Changed JQE source file {member.name}")
 
 
 def main():
@@ -13,8 +26,7 @@ def main():
     ap.add_argument("source",type=Path)
     ap.add_argument("out",type=Path)
     args=ap.parse_args()
-    if subprocess.check_output(["git","-C",args.source,"rev-parse","HEAD"],text=True).strip()!=PIN:
-        raise ValueError("Expected pinned JQE revision")
+    check_source(args.source)
     src=args.source/"engine/src"
     code=(src/"nnue.cpp").read_text()
     at="    if (L2p == 32) {\n        // The four output vectors"

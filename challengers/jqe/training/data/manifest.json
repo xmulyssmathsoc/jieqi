@@ -34,6 +34,15 @@
       "file": "fens.txt.gz",
       "archive_bytes": 2459426,
       "archive_sha256": "8d876c43b66f919711d5c0b18cadc9e601cd9106cea5f0c01329de91d199e309"
+    },
+    {
+      "raw": "dense-teacher.npz",
+      "raw_bytes": 219312,
+      "raw_sha256": "8527929d535cc9ae31ea53af72f0f6af3899b49e3bf4d82d5f4fffdde172ea4e",
+      "file": "dense-teacher.npz",
+      "archive_bytes": 219312,
+      "archive_sha256": "8527929d535cc9ae31ea53af72f0f6af3899b49e3bf4d82d5f4fffdde172ea4e"
     }
-  ]
+  ],
+  "quantized_inputs": "qat-inputs/manifest.json"
 }

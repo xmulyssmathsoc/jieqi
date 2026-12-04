@@ -1,0 +1,35 @@
+545e7075f58b0449749df47956c91ccf3c1c4320
+1149479 rows; 919583200 bytes; 520833d8edbd7386d9cbfe5cad976fa6dee67853b94796d0b403b3d5d29e98b4
+ac172fe570e98fb2d140b602544ef63c0e229e540ac8e920434b8c8de86ce698  /tmp/jieqi-data-readback.4vmOMn4y/.cache/distill/work/full.npz
+72818a709d426b4a2d0310551ed064ede8f88d50b4c0db079df4c03c8a3e8d41  /tmp/jieqi-data-readback.4vmOMn4y/.cache/distill/work/corrected.npy
+ac172fe570e98fb2d140b602544ef63c0e229e540ac8e920434b8c8de86ce698  /tmp/jieqi-data-readback.4vmOMn4y/.cache/distill/work/full.npz
+72818a709d426b4a2d0310551ed064ede8f88d50b4c0db079df4c03c8a3e8d41  /tmp/jieqi-data-readback.4vmOMn4y/.cache/distill/work/corrected.npy
+Native chase assertions passed: 34
+Native repetition assertions passed: 32
+Native checks passed: 156
+Native session assertions passed: 112
+200 games, 100 complete colour-swapped pairs replayed
+200 games, 100 complete colour-swapped pairs replayed
+200 games, 100 complete colour-swapped pairs replayed
+artifacts/selfplay-round1/round1.nnue.xz 97b41b3127ca195a1990458a41944f9d8485f6db1cd8b7580b0003a69578a9ef legal=a3a4 nodes=4417
+challengers/compression/weights/expert-head-768.nnue.xz 2fb760664087469410840c54fdd6a29e79bfaa9fac787c751f09e2803fcdb0fc legal=a3a4 nodes=5333
+artifacts/depth-768/student.nnue.xz 3087897218e1b3668b95ae6b23ca8c386b8b3a22fc754addeee6699b6693f3d3 legal=a3a4 nodes=5328
+/tmp/jieqi-data-readback.4vmOMn4y/.cache/depth.nnue 3087897218e1b3668b95ae6b23ca8c386b8b3a22fc754addeee6699b6693f3d3
+{
+  "frozen_components_match": true,
+  "distinct_planned_deals": 100,
+  "id_overlap_check": {
+    "other_arena_logs": {
+      "unique_ids": 1214,
+      "common_ids": []
+    },
+    "published_training_games": {
+      "unique_ids": 500,
+      "common_ids": []
+    },
+    "native_selfplay_deal_ids": {
+      "unique_ids": 864,
+      "common_ids": []
+    }
+  }
+}

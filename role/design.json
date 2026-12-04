@@ -1,0 +1,23 @@
+{
+  "kind": "development-only color specialization; decisions recorded before fitting",
+  "budget": "movetime 50, one engine thread, 16 MiB, complete color-swapped pairs against official AB-JChess",
+  "sources": {
+    "stratified": ["belief/stratified-ms50-s50501"],
+    "posterior": ["belief/posterior-ms50-s50502"],
+    "gated": ["belief/calibrated-ms50-s50503"],
+    "capture": ["belief/private-ms50-s50504"],
+    "covariance": ["belief/covariance-ms50-s50507"],
+    "inference": ["inference/dev-50", "inference/confirm-50"],
+    "depth": ["model/diagnostics/depth-50", "model/diagnostics/depth-guard-50"],
+    "composed": ["model/diagnostics/composed-guard-50"],
+    "book": ["experiments/dev-book-v2-50"],
+    "warmstart": ["warmstart/dev-50"],
+    "calibration": ["calibration/dev-50"]
+  },
+  "eligibility": "At least 32 paired layouts per reproducible backend, public development stage, matching source and weight fingerprints. Only explicitly allowlisted runs enter. All holdout, secondary, model fitting, selfplay and live runs excluded.",
+  "primary": "All eligible backends. Paired raw wins. Shrink backend intercept and role interaction by 24 and 48 pseudo-layouts respectively. Fit shared color advantage with a ridge layout intercept (2 pseudo-observations) for color imbalance. Candidate roles use only own color.",
+  "matched_sensitivity": "Restrict depth and composed to common 32 layouts of master seed 78460117; run the same rule with direct color- and layout-matched test comparisons.",
+  "cv": "Four outer folds split on full hidden deal identifier by SHA256; both colors, all backends, and repeated source sets for that deal stay in the same fold. Test-gain point estimate is equal-weight mean of the four fold differences against choosing one backend on training data for both colors. Source-stratified cluster bootstrap by entire deals refits all selections.",
+  "gate": "If full-data red and black backends differ, held-out point gain is positive and at least three of four held-out folds gain, advance a frozen candidate. Primary analysis has priority; matched sensitivity alone may qualify if primary does not. Otherwise retain negative evidence.",
+  "prospective": "New 100-game development race, master seed 50633, jobs=1, colors swapped, 50 ms if qualified; all games finish and replay."
+}

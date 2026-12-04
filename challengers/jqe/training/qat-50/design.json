@@ -1,0 +1,11 @@
+{
+  "model": "it014-qat",
+  "pairs": 32,
+  "seed": 673712586,
+  "ms_per_move": 50,
+  "jobs": 1,
+  "threads": 1,
+  "hash_mib": 16,
+  "stage": "frozen development",
+  "model_sha256": "dd801e73518bc096e1c729951e47e069b2626aa8155a847280ee8f9439f4793f"
+}

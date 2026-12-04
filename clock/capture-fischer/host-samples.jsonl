@@ -29,3 +29,11 @@
 {"utc":"2026-12-04T05:16:08.687397+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17116858671,"cgroup_throttled_us":2410039970,"cgroup_periods":90723,"cgroup_throttled_periods":27132}
 {"utc":"2026-12-04T05:16:38.688609+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17212169367,"cgroup_throttled_us":2410290738,"cgroup_periods":91023,"cgroup_throttled_periods":27157}
 {"utc":"2026-12-04T05:17:08.689803+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17303640806,"cgroup_throttled_us":2410293761,"cgroup_periods":91323,"cgroup_throttled_periods":27159}
+{"utc":"2026-12-04T05:17:38.691224+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17417310966,"cgroup_throttled_us":2412712653,"cgroup_periods":91623,"cgroup_throttled_periods":27255}
+{"utc":"2026-12-04T05:18:08.693165+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17537244480,"cgroup_throttled_us":2430293464,"cgroup_periods":91923,"cgroup_throttled_periods":27531}
+{"utc":"2026-12-04T05:18:38.707508+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17657101540,"cgroup_throttled_us":2447794303,"cgroup_periods":92223,"cgroup_throttled_periods":27819}
+{"utc":"2026-12-04T05:19:08.708437+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17776655687,"cgroup_throttled_us":2454087524,"cgroup_periods":92523,"cgroup_throttled_periods":28060}
+{"utc":"2026-12-04T05:19:38.709104+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":17895776307,"cgroup_throttled_us":2459028196,"cgroup_periods":92823,"cgroup_throttled_periods":28262}
+{"utc":"2026-12-04T05:20:08.709890+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18015290922,"cgroup_throttled_us":2464172268,"cgroup_periods":93123,"cgroup_throttled_periods":28474}
+{"utc":"2026-12-04T05:20:38.712047+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18134680401,"cgroup_throttled_us":2472882008,"cgroup_periods":93423,"cgroup_throttled_periods":28685}
+{"utc":"2026-12-04T05:21:08.713505+00:00","cpu_max":"400000 100000","affinity_count":5,"cgroup_usage_us":18253302803,"cgroup_throttled_us":2473435845,"cgroup_periods":93723,"cgroup_throttled_periods":28770}

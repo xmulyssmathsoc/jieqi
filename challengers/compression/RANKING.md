@@ -28,6 +28,8 @@ python3 challengers/compression/rank_calibrate.py .cache/AB-JChess-20261127/abjc
 
 校准后完整模型的 SHA-256 为 `96cbc84a31312361e3d68cf60d3e9f66cc1e5c2bc82fab2ec674d4b30dbc5af1`。
 
+与官方 20261127 程序进行每步 8,192 节点的 32 对换色开发赛，校准模型取得 27 胜、0 和、37 负，实际胜率 42.19%。64 局全部通过逐手重放。[配对统计与颜色分项](../../experiments/dev-expert-rank-calibrated-8192/paired.json)
+
 ## 重建训练局面
 
 Git 仓库保存完整的原生训练集，可以从 58 个分块解压还原。以下命令也可从 `model/distill/dataset.py` 生成的 FEN 和激活缓存重新生成同一结果。二进制训练集包含 1,149,479 条固定 800 字节的记录，共 919,583,200 字节。[完整训练数据与解压方法](../../research/data/rank-activations/) · [生成数据指纹与行数](rank-data-manifest.json)

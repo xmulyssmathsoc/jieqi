@@ -1,0 +1,18 @@
+{
+  "compressor": "zstd 1.5.7 --single-thread",
+  "recovery": "restore.py under Python 3 -S, independent empty destination",
+  "verification": [
+    {
+      "name": "full.npz",
+      "compared_bytes": 103449975,
+      "restored_sha256": "ac172fe570e98fb2d140b602544ef63c0e229e540ac8e920434b8c8de86ce698",
+      "cmp_exit_status": 0
+    },
+    {
+      "name": "corrected.npy",
+      "compared_bytes": 92489600,
+      "restored_sha256": "72818a709d426b4a2d0310551ed064ede8f88d50b4c0db079df4c03c8a3e8d41",
+      "cmp_exit_status": 0
+    }
+  ]
+}

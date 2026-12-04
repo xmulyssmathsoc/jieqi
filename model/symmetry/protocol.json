@@ -1,0 +1,12 @@
+{
+  "frozen_before_scoring": true,
+  "base_network_sha256": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+  "released_engine_sha256": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+  "deep_teacher_sha256": "6e192eef87a886a9815be229e3aa54c97a8bb55af59a996c86c8f0befec4cb19",
+  "training_split": "Public game seed modulo 5 is nonzero",
+  "holdout_split": "Public game seed modulo 5 is zero. All positions and tournament/color duplicates of a deal stay together.",
+  "primary_metric": "Mean squared error of sigmoid(cp/430) against the 262144-node search. Convert mate scores to terminal probabilities. Compare raw score, mirrored score and arithmetic mean of the two scores.",
+  "primary_gate": "Use the arithmetic-mean teacher only if MSE improves on train and the upper bound of the 95% paired deal-cluster bootstrap interval for (mean minus original) held-out MSE is below zero.",
+  "bootstrap": {"seed": 44192017, "draws": 20000},
+  "auxiliary": "Report centipawn absolute errors for ordinary search scores and the distribution of mirror disagreements; these do not alter the gate."
+}

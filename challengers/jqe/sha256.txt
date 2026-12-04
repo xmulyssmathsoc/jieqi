@@ -1,0 +1,4 @@
+007a83f7c731157add3cb7bf60ee5a014ac6d13167478d876b34baa534d96834  .cache/jqe/jqe
+f90bd44e8ee244405eb08eb4f784e3f156900f0691f651b5124d50032f8ba160  challengers/jqe/weights/it014.jqn
+e96b073bb24bb1dbf521f02ee6589180feabb890d4a74900b972ceb49aa6f245  challengers/jqe/weights/xpl-r5.jqn
+17c435e839443c60a19f4626294a2267b75657b1d65d507ef04544dbbc286ed2  challengers/jqe/upstream-src.tar.gz

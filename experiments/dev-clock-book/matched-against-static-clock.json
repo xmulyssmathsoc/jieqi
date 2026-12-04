@@ -1,0 +1,14 @@
+{
+  "left": "clock/official-fischer",
+  "right": "experiments/dev-clock-book",
+  "comparable_games": 100,
+  "paired_deals": 50,
+  "right_minus_left_outright_win_rate": 0.0,
+  "paired_bootstrap_95": [
+    -0.11,
+    0.11
+  ],
+  "right_gained_win_games": 18,
+  "right_lost_win_games": 18,
+  "unchanged_win_indicator": 64
+}

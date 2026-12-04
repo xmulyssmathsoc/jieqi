@@ -1,0 +1,69 @@
+{
+  "format": "zstd split frames; concatenate parts in manifest order, then decompress whole frame",
+  "chunk_limit_bytes": 7340032,
+  "files": [
+    {
+      "name": "full.npz",
+      "bytes": 103449975,
+      "sha256": "ac172fe570e98fb2d140b602544ef63c0e229e540ac8e920434b8c8de86ce698",
+      "compression": "zstd 1.5.7 -10 --single-thread --long=27",
+      "reference": null,
+      "parts": [
+        {
+          "name": "full.npz.zst.part-000",
+          "bytes": 6291456,
+          "sha256": "2313caafc8b692b769dac1c0b69f71a2242e9a4b3a69df4dca494df4db1e908f"
+        },
+        {
+          "name": "full.npz.zst.part-001",
+          "bytes": 6291456,
+          "sha256": "2b51003ed205e8d8e5b6b257b06e8f6adbcf9650f94eb85b25a3f0b05af6a78e"
+        },
+        {
+          "name": "full.npz.zst.part-002",
+          "bytes": 6291456,
+          "sha256": "2f9c2032f3ed9d6c7c32f75f7705e96c5b284b15c6f4204aba9e9caf7dbffeb0"
+        },
+        {
+          "name": "full.npz.zst.part-003",
+          "bytes": 6291456,
+          "sha256": "37fca4e3af8ca1da8ca299528851fa171a335077f9902ec2b25b5ca32a497d77"
+        },
+        {
+          "name": "full.npz.zst.part-004",
+          "bytes": 6291456,
+          "sha256": "a0c69cd3d3fcdc11de4b7ec52fd817c838c051df6da4ec4d0b8d2e7e620a67c0"
+        },
+        {
+          "name": "full.npz.zst.part-005",
+          "bytes": 2212137,
+          "sha256": "364fe7aadc72de6fb1a6ea3ef3bcf23f16d35f14a16d2272784a0460abbe1922"
+        }
+      ]
+    },
+    {
+      "name": "corrected.npy",
+      "bytes": 92489600,
+      "sha256": "72818a709d426b4a2d0310551ed064ede8f88d50b4c0db079df4c03c8a3e8d41",
+      "compression": "zstd 1.5.7 -10 --single-thread --long=27",
+      "reference": "full.npz",
+      "parts": [
+        {
+          "name": "corrected.npy.zst.part-000",
+          "bytes": 6291456,
+          "sha256": "562d5255b305e1c584d0badd6dc76d20fb8b333a0cc083e5ee58cb2febbf4f0c"
+        },
+        {
+          "name": "corrected.npy.zst.part-001",
+          "bytes": 6291456,
+          "sha256": "d25f507e34d13a7ca39928c5e18dfda50088cd57953b1a60c0fbc029015e2c5c"
+        },
+        {
+          "name": "corrected.npy.zst.part-002",
+          "bytes": 2477197,
+          "sha256": "51d65da45b68f7c781a1b3a10fb5de2c2f98fe2c137b6055a6df6d7208758f18"
+        }
+      ]
+    }
+  ]
+}

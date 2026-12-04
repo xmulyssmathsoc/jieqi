@@ -1,0 +1,71 @@
+{
+  "positions": 3200,
+  "training": 2659,
+  "holdout": 541,
+  "native_checks": {
+    "positions": 3200,
+    "mirrored_legal_move_sets": 3200,
+    "mirrored_native_piece_feature_sets": 6400,
+    "off_centred_identical_threat_activations": 1483,
+    "exactly_symmetric_public_boards": 0
+  },
+  "metrics": {
+    "train": {
+      "original": {
+        "mse": 0.006946926587830247,
+        "mean_probability_error": -0.00869784423963387,
+        "ordinary_score_mae_cp": 564.2067965188562,
+        "ordinary_score_count": 2413
+      },
+      "mirror": {
+        "mse": 0.006797223673808096,
+        "mean_probability_error": -0.008326716501705723,
+        "ordinary_score_mae_cp": 565.9937836717779,
+        "ordinary_score_count": 2413
+      },
+      "average": {
+        "mse": 0.0067440382986674674,
+        "mean_probability_error": -0.008513029566561777,
+        "ordinary_score_mae_cp": 563.217985909656,
+        "ordinary_score_count": 2413
+      }
+    },
+    "holdout": {
+      "original": {
+        "mse": 0.003354479800824948,
+        "mean_probability_error": -0.010265029135761465,
+        "ordinary_score_mae_cp": 553.8846153846154,
+        "ordinary_score_count": 494
+      },
+      "mirror": {
+        "mse": 0.0033898689025828235,
+        "mean_probability_error": -0.010240470865990142,
+        "ordinary_score_mae_cp": 551.2995951417004,
+        "ordinary_score_count": 494
+      },
+      "average": {
+        "mse": 0.003222818767071571,
+        "mean_probability_error": -0.010195625951159113,
+        "ordinary_score_mae_cp": 550.745951417004,
+        "ordinary_score_count": 494
+      }
+    }
+  },
+  "average_minus_original_holdout": {
+    "deal_clusters": 87,
+    "resamples": 20000,
+    "mean": -0.00013166103375337747,
+    "interval_95": [
+      -0.00030899428675773094,
+      3.0555608400801745e-05
+    ]
+  },
+  "mirrored_disagreement": {
+    "nonzero": 2928,
+    "median_cp": 37.0,
+    "p95_cp": 207.04999999999973,
+    "max_cp": 536
+  },
+  "distillation_gate": false,
+  "paired_file_sha256": "a285cfd1383bddd9746a2aab5fcfd2cdd2b1094b6009bcb99f2edc8abc198e27"
+}

@@ -1,0 +1,9 @@
+{
+  "chunks": 58,
+  "archive_bytes": 191343528,
+  "largest_chunk_bytes": 3390308,
+  "restored_rows": 1149479,
+  "restored_bytes": 919583200,
+  "restored_sha256": "520833d8edbd7386d9cbfe5cad976fa6dee67853b94796d0b403b3d5d29e98b4",
+  "raw_comparison": "cmp against the native extractor output exited 0"
+}

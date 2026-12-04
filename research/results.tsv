@@ -1,12 +1,14 @@
 directory	budget	pairs	wins	draws	losses	technical	wins_per_scheduled
 arena/diagnostics/maskfish-selfcheck	nodes 128	1	1	0	1	0	50.0000%
 belief/calibrated-ms50-s50503	movetime 50	50	47	4	49	0	47.0000%
+belief/covariance-ms50-s50507	movetime 50	50	48	2	50	0	48.0000%
 belief/posterior-ms50-s50502	movetime 50	50	48	7	45	0	48.0000%
 belief/private-ms50-s50504	movetime 50	50	54	1	45	0	54.0000%
 belief/stratified-ms50-s50501	movetime 50	50	53	3	44	0	53.0000%
 calibration/dev-50	movetime 50	40	38	4	38	0	47.5000%
 clock/fischer-5plus005	Fischer 5000ms + 50ms/move	40	43	1	36	0	53.7500%
 clock/official-fischer	Fischer 5000ms + 50ms/move	50	51	3	46	0	51.0000%
+compute/dev-fischer	Fischer 5000ms + 50ms/move	50	42	4	54	0	42.0000%
 experiments/dev-ab-oracle-50	movetime 50	12	10	0	14	0	41.6667%
 experiments/dev-book-50	movetime 50	12	13	1	10	0	54.1667%
 experiments/dev-book-v2-50	movetime 50	32	28	3	33	0	43.7500%
@@ -26,8 +28,10 @@ experiments/dev-expert-head-8192	nodes 8192	32	35	0	29	0	54.6875%
 experiments/dev-mask-tuned-50	movetime 50	12	12	1	11	0	50.0000%
 experiments/dev-residual-50	movetime 50	12	12	0	12	0	50.0000%
 experiments/dev-stock-50	movetime 50	12	12	1	11	0	50.0000%
+experiments/holdout-depth-50	movetime 50	100	98	3	99	0	49.0000%
 experiments/holdout-native-policy-50	movetime 50	100	85	9	106	0	42.5000%
 experiments/stratified-200	movetime 200	40	40	2	38	0	50.0000%
+inference/dev-50	movetime 50	12	14	0	10	0	58.3333%
 model/diagnostics/chance-calibrated-50	movetime 50	12	11	0	13	0	45.8333%
 model/diagnostics/composed-guard-50	movetime 50	32	30	1	33	0	46.8750%
 model/diagnostics/depth-50	movetime 50	12	15	0	9	0	62.5000%

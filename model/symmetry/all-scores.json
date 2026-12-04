@@ -1,0 +1,20 @@
+{
+  "positions": 120429,
+  "nonzero_disagreements": 110528,
+  "median_abs_difference_cp": 39.0,
+  "p95_abs_difference_cp": 202.0,
+  "fen_text_sha256": "95f2690c145d6b641951d37b3b7352ea773b784bc3bc7023df0523b9d0df846f",
+  "scores_sha256": "114eb29094b63f4d25dc9747dc57a7596edbe43e74c648fd81fb7486959aa889",
+  "array": {
+    "key": "cp",
+    "dtype": "int32",
+    "shape": [
+      120429,
+      2
+    ],
+    "columns": [
+      "original",
+      "file_mirror"
+    ]
+  }
+}

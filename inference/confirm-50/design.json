@@ -1,0 +1,10 @@
+{
+  "seed": 7087777527955432536,
+  "pairs": 32,
+  "go": "movetime 50",
+  "threads": 1,
+  "jobs": 1,
+  "hash_mb": 16,
+  "qualification": "development confirmation, no candidate changes after 14/24 pilot",
+  "completion_gate": "start after experiments/holdout-depth-50/summary.json exists"
+}

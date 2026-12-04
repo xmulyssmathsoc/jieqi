@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "codec": "zstd -5, single-thread; 800 byte columns in order per block",
+  "native_row_bytes": 800,
+  "native_rows": 1149479,
+  "native_bytes": 919583200,
+  "native_sha256": "520833d8edbd7386d9cbfe5cad976fa6dee67853b94796d0b403b3d5d29e98b4",
+  "archive_bytes": 191343528,
+  "blocks": [
+    {
+      "file": "block-0000.zst",
+      "first_row": 0,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3318990,
+      "native_sha256": "4546b88a8ff9788fa9c2edad3021154a7d7c3b71beefd0b1768d944df74ebfb3",
+      "archive_sha256": "b775112673098018f7af1d627792d52d229534e87e54ceae2f5ed8634f6569ec"
+    },
+    {
+      "file": "block-0001.zst",
+      "first_row": 20000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3281295,
+      "native_sha256": "29c7b8d985ed9d0089331b8a1ad0de5ac9a855d0988aa187557d054130f8e598",
+      "archive_sha256": "e03defcdc49deeefa359ef20565a46c7d7191673e8e769b8bfa6ae319a1ee274"
+    },
+    {
+      "file": "block-0002.zst",
+      "first_row": 40000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3344243,
+      "native_sha256": "a1d400788ce3d633462fcfe510155504fb2ab6a9547000407e46a415996d0675",
+      "archive_sha256": "c7d4597da44bde9d55182c1c4c873d19b0344ba119319451f80773a7acae83ed"
+    },
+    {
+      "file": "block-0003.zst",
+      "first_row": 60000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3353425,
+      "native_sha256": "2a34e4619763e136b6b75a4e3ba90ebc6b18b85885c19a885f28ef5c166b413a",
+      "archive_sha256": "4cc9812048a9a5bbe07e53f3e7429a575973617a38f348d3d2654eb19d503e45"
+    },
+    {
+      "file": "block-0004.zst",
+      "first_row": 80000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3300131,
+      "native_sha256": "544e0b28618183c7b48d986dee8d606c180a6090421acfd8014c116868022986",
+      "archive_sha256": "214f4ea60ec6e6d3a209caad6620b06123110ba75a34c561812e61f400e2b48e"
+    },
+    {
+      "file": "block-0005.zst",
+      "first_row": 100000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3331895,
+      "native_sha256": "4f518b868ad558e22091eacabf19eb52f34dbc486b9a3574d570ab925930f987",
+      "archive_sha256": "c2168296511b40e46bb00c0d17014e498e27f6321a130eee0e44dacb5e6b13a8"
+    },
+    {
+      "file": "block-0006.zst",
+      "first_row": 120000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3300848,
+      "native_sha256": "cf9a29c2ea6d5ff683bba511ca2f4ec0b025077ffcd2405980555fa30933456f",
+      "archive_sha256": "148d3a4b31ff24dae043620c9ec470cbeb3d7f0caafc47f2df328dc33f7709c8"
+    },
+    {
+      "file": "block-0007.zst",
+      "first_row": 140000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3347100,
+      "native_sha256": "52b37e409c5e56c85fc522ff6d0d77c1eef6cea54dbfa8c26f5040bd42c86f44",
+      "archive_sha256": "0228356885dc05b76d9910f270132dd92e5e265cfa4c93b810d99b610bea7f02"
+    },
+    {
+      "file": "block-0008.zst",
+      "first_row": 160000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3365698,
+      "native_sha256": "b52af764150323bc3441f457595322071d4c7139c4cb5f11cb024087603f6710",
+      "archive_sha256": "e32a99c8b909523ad8fd67ec3bf90e5c1da8fb8a903cb4c73a7abeb772a8dd0c"
+    },
+    {
+      "file": "block-0009.zst",
+      "first_row": 180000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3357617,
+      "native_sha256": "0df3b5df519babc840778e2c9f80f544b307b3243d629be6a5cdc8e1792cd8ae",
+      "archive_sha256": "8805e6416aef137dde076fedb9fdb89f44623a3dfe5680d490c7364be5271ba4"
+    },
+    {
+      "file": "block-0010.zst",
+      "first_row": 200000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3368795,
+      "native_sha256": "48365c229d987719dcf177c23b4b708222a6432ba7329bccc64541414b72a4a0",
+      "archive_sha256": "e6447206224fbf17a45d08a800fe6592be297676cb93d6c59c655f1976c45628"
+    },
+    {
+      "file": "block-0011.zst",
+      "first_row": 220000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3375578,
+      "native_sha256": "b6b415f84645a48512a939832d4004673032f507bd0aaaada19acc0b88e43a49",
+      "archive_sha256": "6d6af119b3e9f2602c0a029e4d405c5f7b5f0c5cfda59ab7b5d9daafb39a497f"
+    },
+    {
+      "file": "block-0012.zst",
+      "first_row": 240000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3375627,
+      "native_sha256": "356160bb4f94c8f05dd4d633cdca6b6c170932d74477f0bdba0832c38364fd64",
+      "archive_sha256": "48d409a25da918a3c5b9944ccab8c27f2db2613621fc20a99a3768e64549ae19"
+    },
+    {
+      "file": "block-0013.zst",
+      "first_row": 260000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3390308,
+      "native_sha256": "3e1623102e0d676b0ae98f6c308fd9e25f0abda735cfe96058d00fccb11d98c8",
+      "archive_sha256": "cce2911e915e3e05679a0cb9f3c2b952c55cb7288a64080e913a6e7fac391a68"
+    },
+    {
+      "file": "block-0014.zst",
+      "first_row": 280000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3327657,
+      "native_sha256": "647793af29ef7e6995a00a3c4e804cd01244c64c2ad43221113d535f2a8922bd",
+      "archive_sha256": "5c421dc0bdc475a3eb642dc6274911adead40a822eb3f14c1de6f37c5c65997e"
+    },
+    {
+      "file": "block-0015.zst",
+      "first_row": 300000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3318977,
+      "native_sha256": "62f9f346447e927c24be813295dcb74ef18ecbab077e25ce50c2b695ca3bdeb0",
+      "archive_sha256": "b06880efc8bd7f67c502efd842cc20903dc0c66f3f7895a6a7c8785c9276e3e2"
+    },
+    {
+      "file": "block-0016.zst",
+      "first_row": 320000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3271876,
+      "native_sha256": "33352d94b20fefcff10ff613edee6a531946778721d01a4145c4b63ad96e092a",
+      "archive_sha256": "1db5f012be4b24ce14797b917bfea6bfa6f1a113e03b86df8bf83e3136e16328"
+    },
+    {
+      "file": "block-0017.zst",
+      "first_row": 340000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3339962,
+      "native_sha256": "0977c862b3e979d449d696c3f7fc0551f818c871ec2027bdca400b3800fac528",
+      "archive_sha256": "216ac659aa133505eaaa16e0269753bbcae7c2fd943ebffb699fc86de0aca390"
+    },
+    {
+      "file": "block-0018.zst",
+      "first_row": 360000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3272477,
+      "native_sha256": "2379b390c746ea6d6ae9aff4a9cc533ab93771e29026b74b2f542688006ca3b0",
+      "archive_sha256": "fc5b5456362915031a259f56a2be8dfb7629a6ef07819a3744a51cbbcccdf0b7"
+    },
+    {
+      "file": "block-0019.zst",
+      "first_row": 380000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3307575,
+      "native_sha256": "68192ebf0d7b3ca13b6db6c3baf6393ce1b30fdf39c708796b2d93c1b4bba379",
+      "archive_sha256": "82e4bdeb39c24a33f4416619d10be5de108268570ed692e504ab3467f38e3b7b"
+    },
+    {
+      "file": "block-0020.zst",
+      "first_row": 400000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3345377,
+      "native_sha256": "67f69d2a2d1c438160580cf9350f3ca584f1866871d7d22044fe4b2b6413e35d",
+      "archive_sha256": "4ca36ab0d594142efe4a70209f817ed3a147da2a557b74411650dd9580501705"
+    },
+    {
+      "file": "block-0021.zst",
+      "first_row": 420000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3352125,
+      "native_sha256": "d52525927e62eca6cd44af6c8bbc1aa3f02e7843e6d55c76028e80a9c262f8b9",
+      "archive_sha256": "a3e2ac34d850d0480e5c26ecb345b98ac7a1abd947b8ade95ed22a890239ab37"
+    },
+    {
+      "file": "block-0022.zst",
+      "first_row": 440000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3331005,
+      "native_sha256": "a1299494fb63fe381e880e1a525e772c98d80c0082f4f1599032a17ac97cbb2d",
+      "archive_sha256": "a50b6d3e103fbf9c54148f1005fbd88573097babf1ff58d25df3aac61cf85c16"
+    },
+    {
+      "file": "block-0023.zst",
+      "first_row": 460000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3350166,
+      "native_sha256": "9fc5609d83751262433d4074ffc4c0c0e9427cba52e27cae3c8c418657ad67c6",
+      "archive_sha256": "a264dfb894961ac638144079cff3bf92596b22a45c84ae64e75ebb584c3de8b4"
+    },
+    {
+      "file": "block-0024.zst",
+      "first_row": 480000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3324167,
+      "native_sha256": "a10d96a25a07a27faa6d760dc5d9061bf20ad3c53781c5809b9b0c0cfc4c1671",
+      "archive_sha256": "ed4287a8b3a86ea703f16c3864b1615aec58fe9b409aedf9775735c49391593c"
+    },
+    {
+      "file": "block-0025.zst",
+      "first_row": 500000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3335278,
+      "native_sha256": "c24f1de3039ec3a8159db7f5c5c58ef654da503ee517c64647417a085492e644",
+      "archive_sha256": "61f82be4301ab08f36f4c32aa015f7b568a0a9f5da999fc99aa3d2f4ad3b57d9"
+    },
+    {
+      "file": "block-0026.zst",
+      "first_row": 520000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3302380,
+      "native_sha256": "36e1f36650e6896267257cd5f4f067273944a5b595d08a1bceea00922bb68718",
+      "archive_sha256": "6080165310318084d92874b64db630646657e0708984dd83651c0379e539b914"
+    },
+    {
+      "file": "block-0027.zst",
+      "first_row": 540000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3358839,
+      "native_sha256": "955242e2bf59f0cb3e025d44f7cd2edf9acf1ca1a2d8ba3eeb8b65f014df5e10",
+      "archive_sha256": "cbdcd458f3bbf53494c7ba9ead7998cb77d7bd33d6a1d911f9894f414bb667ab"
+    },
+    {
+      "file": "block-0028.zst",
+      "first_row": 560000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3327753,
+      "native_sha256": "0a1ed1dad44d88e5182e4ad565b7678ad132ca13bb2eecd8f12bce825bb95938",
+      "archive_sha256": "d21c9a280d0ecb825d1d85fd4ea88c5d682b358f6bfd726ec5197bf9a296115f"
+    },
+    {
+      "file": "block-0029.zst",
+      "first_row": 580000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3300464,
+      "native_sha256": "b59b6b4133fcd934b45836a897694353a7ae855f3fe5b26d0d0de5a92008224d",
+      "archive_sha256": "d6eeb949f6ab71e14cb007647ddfeaf10fa710621c3e2aff5659fcf58f575574"
+    },
+    {
+      "file": "block-0030.zst",
+      "first_row": 600000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3335706,
+      "native_sha256": "c325f75e1de4e885fc65f20a9212e0bde55cecc570ef4001750568d89b550290",
+      "archive_sha256": "a824d7ee760bbbffd3bf0158cbe0ebfdf995ca4260695ed764e356fd5d4b4d85"
+    },
+    {
+      "file": "block-0031.zst",
+      "first_row": 620000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3314429,
+      "native_sha256": "5707b3709fc9e54a402de35b7c03eaea87820cf17de4abc719677c0fa15c7148",
+      "archive_sha256": "8bb0787122619f6db6fb1e3cb09923425b71af227e4f651e96ff2624ca26d952"
+    },
+    {
+      "file": "block-0032.zst",
+      "first_row": 640000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3329926,
+      "native_sha256": "064e2e8d95984e952824f5ce5b66c247d81ff5f208d89f8a9d88552ebe982d9e",
+      "archive_sha256": "e0f918823c9552e701eaa60ae4831b41d54446ad58c3752c916c0bc2bf9a03de"
+    },
+    {
+      "file": "block-0033.zst",
+      "first_row": 660000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3310273,
+      "native_sha256": "9e058ac854af265018ebf91fce561c7f22a5ee1d189b0cc4b94e05611ebbf87f",
+      "archive_sha256": "8d374e8163dfce2d9d5bc0e1b41714168a9f4ce0c78f7a81ee380a0834a28326"
+    },
+    {
+      "file": "block-0034.zst",
+      "first_row": 680000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3377495,
+      "native_sha256": "61db174b502d7768f36201b30b2e9e222ab665e39c4a4319b4a3035a3bd43397",
+      "archive_sha256": "96d1c5365ef60cdabb938f5c60164c9f5d42ffd262e7af4c1130cdf5b876e481"
+    },
+    {
+      "file": "block-0035.zst",
+      "first_row": 700000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3339677,
+      "native_sha256": "850b36f81ec35f327cd1dd9fabf2630ea10bdd251436b1742b4fbdde518a095d",
+      "archive_sha256": "24a9fcad56ad74f88352e47c37c5680f9932e5170a50d31914d8d236dc367c80"
+    },
+    {
+      "file": "block-0036.zst",
+      "first_row": 720000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3308142,
+      "native_sha256": "ebf90312eea8de926c51c6b57b1767ad7ac0708bb3ef972114dc67f253613570",
+      "archive_sha256": "5a8eefa3fb3cce5b6d1086acd9e6e3871b088fd22503f5240064788d2a262b0e"
+    },
+    {
+      "file": "block-0037.zst",
+      "first_row": 740000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3321359,
+      "native_sha256": "2dacd111cdb2148bbb4278f0cf70a24c74872e6ee4f966e092acbf2ce279161a",
+      "archive_sha256": "01b3143c97c8d03d595b2925f9b61e0633ac58b9fc9fd9925d6ed1a47336d8d8"
+    },
+    {
+      "file": "block-0038.zst",
+      "first_row": 760000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3354230,
+      "native_sha256": "cebcbeae24fec69625a835779798890467ff3c253cd363c1b8360374e50df1f4",
+      "archive_sha256": "f77c621b1739f9dbbcbfb6e035cbbe4c33f9a2395a3d92ad2640d23d301242e9"
+    },
+    {
+      "file": "block-0039.zst",
+      "first_row": 780000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3342517,
+      "native_sha256": "ab1f1d7be74384cf183f7250084be20c6f0f02801a02d7d9a0a2a3fee5520ec8",
+      "archive_sha256": "85762bf6a15e06fc610690fee8478f880017a2654b85681ce8bef5024ddb4156"
+    },
+    {
+      "file": "block-0040.zst",
+      "first_row": 800000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3312321,
+      "native_sha256": "49f4f3f0524e09ce8c23f82b5e32606e748f233324ea1bbcffee4faee4e1aaa7",
+      "archive_sha256": "13e7a1af067caff87f2edfbde0ffbd434ecacca9089ee5ed20fa130f48fe2b7c"
+    },
+    {
+      "file": "block-0041.zst",
+      "first_row": 820000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3340242,
+      "native_sha256": "c68cc1450a27c2a46d2f0542a210237ceffae9c64624d038f3a4c744c3da509f",
+      "archive_sha256": "bc6b70ae9712693c1ef3832ce5ba7ad7d365017540d7f7ce409fd960923c586c"
+    },
+    {
+      "file": "block-0042.zst",
+      "first_row": 840000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3295413,
+      "native_sha256": "f22f7f45e69a7f7d6d8863bb8babacfcb60d03057024807bb93d689f6920a7da",
+      "archive_sha256": "ca294d393f013544121092c061275d1f6436a94e0bd60118c76138f53b7b54e8"
+    },
+    {
+      "file": "block-0043.zst",
+      "first_row": 860000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3320718,
+      "native_sha256": "e8cca7b00a614bed009345116f7d8050dbce0b89896ce9402c4252affde9983c",
+      "archive_sha256": "a483eac9a66306933ca766a27ef5bf207a9e884afb3cc9df08df561f2d5c419c"
+    },
+    {
+      "file": "block-0044.zst",
+      "first_row": 880000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3313501,
+      "native_sha256": "8ed4a10c939fea31647685920ed085d684982e30194ae5da21a523c807b3421b",
+      "archive_sha256": "349e29ab6d383ef6ca2296854ae7bd18645d6e27e3dcce3923c0cb1f445f02b0"
+    },
+    {
+      "file": "block-0045.zst",
+      "first_row": 900000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3322335,
+      "native_sha256": "3a508192d1745cd92df3873e5d1ca6b660b68fe5b3edbd9bac6c6ba9cd4c016a",
+      "archive_sha256": "b472181a511e76c15bb316f9d2a697f79935aba3396019aa20b29551110e7724"
+    },
+    {
+      "file": "block-0046.zst",
+      "first_row": 920000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3311550,
+      "native_sha256": "2eb36d371d2cef96ef2a48fa2450b6c742e9bfdd6e14ab50534a9f168958f33f",
+      "archive_sha256": "c1e361da9e22ea0ec481f385290274774ac526dc5710dd3d6c79d0d044f52006"
+    },
+    {
+      "file": "block-0047.zst",
+      "first_row": 940000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3349809,
+      "native_sha256": "9fe11523ae514c7e6e83e1ea5de5317fbdf5b013cf4ed57b70276899aadc8ba6",
+      "archive_sha256": "52c2b2bfdfee0f44067925c1ae75b91a3a19b652b45d30cc787333f5e9b64988"
+    },
+    {
+      "file": "block-0048.zst",
+      "first_row": 960000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3298980,
+      "native_sha256": "a491bcb55519f51589c89107028b9650684536229e7e4f421a7df1c153c1db78",
+      "archive_sha256": "6ae8f21c2bfb7c3c2aa032d8342b883c1591c55b7f188b2e5de65b9cf790edad"
+    },
+    {
+      "file": "block-0049.zst",
+      "first_row": 980000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3341294,
+      "native_sha256": "823b8136f1c4b5e8bbc07a37f69f0acc007cd5e2fe373fa32dd366b4222cc6de",
+      "archive_sha256": "a307fc738cd2e97d13084920dbd86c7a0053942612db615aae4a25765af28ee3"
+    },
+    {
+      "file": "block-0050.zst",
+      "first_row": 1000000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3303012,
+      "native_sha256": "e4109a208193169e552884d5c50c6d7632b0a443577a76849581ae0517407737",
+      "archive_sha256": "7a364ff8d09d8a3b63ef79488663ab7ff245ac58cb4f94d1331e519543ca0f5e"
+    },
+    {
+      "file": "block-0051.zst",
+      "first_row": 1020000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3324658,
+      "native_sha256": "af7006924bd2938ee58544ad5ae68c7b1bacf8c6390c3329ce0d2965e03fdae5",
+      "archive_sha256": "3f6400b9e51400edce51f325752042a404ca20ad5929768952dd11bec759cf76"
+    },
+    {
+      "file": "block-0052.zst",
+      "first_row": 1040000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3358898,
+      "native_sha256": "d043c95919db7990d9e5b71f7e3b1603a49e1390458ec25580b45c09663743a0",
+      "archive_sha256": "c23f0d5858a8911185ff53f2091beb0c85206a948247a2d76ec1c4867db281d1"
+    },
+    {
+      "file": "block-0053.zst",
+      "first_row": 1060000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3329511,
+      "native_sha256": "8b38de3d361d3b82a164f48b3579f51d63563163a121af1204e8c80658cd92a6",
+      "archive_sha256": "0fca3c03ea2b0651369daaa4483d01cf67a89b68073fa8c2674f15bca68b3470"
+    },
+    {
+      "file": "block-0054.zst",
+      "first_row": 1080000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3294636,
+      "native_sha256": "896298d2b8836934e72385e71df44c03e134208ecbca1a9581703f0a4ba31d3e",
+      "archive_sha256": "9ae1c92d8e9ab0462a6176a3c8e81ec417dbf1177412b4bcb3a9087cb49613cd"
+    },
+    {
+      "file": "block-0055.zst",
+      "first_row": 1100000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3342652,
+      "native_sha256": "10824d4fd6f92dfe07d0f51e6694b826cb570b4e36c1f336be8769b63fa4d19c",
+      "archive_sha256": "8e3319917ad324b07fba9f0810de250f612593c045f42b4d5d56cd3d2b63aec7"
+    },
+    {
+      "file": "block-0056.zst",
+      "first_row": 1120000,
+      "rows": 20000,
+      "native_bytes": 16000000,
+      "archive_bytes": 3296526,
+      "native_sha256": "57165456b27b54dd12b48894690d999ec731cc6ace63be3f46d6f6304931778c",
+      "archive_sha256": "bb1edd5a41ee3c8cdc6147eb2215d86f11b4462327a8b41f7bf33dead9776fa2"
+    },
+    {
+      "file": "block-0057.zst",
+      "first_row": 1140000,
+      "rows": 9479,
+      "native_bytes": 7583200,
+      "archive_bytes": 1576090,
+      "native_sha256": "13e123866f441c59f64bde7e8ba8002aac1b064b7acced85fb010962d58908b7",
+      "archive_sha256": "da9d0af4ae6a231ba05b5bcd47551eac66f0bca2a91f2a76c9fc0a731b71e855"
+    }
+  ]
+}

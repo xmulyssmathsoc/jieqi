@@ -1,0 +1,25 @@
+{
+  "baseline": {
+    "path": "/workspace/jieqi/.cache/AB-JChess-20261127/abjchess-android-x86_64",
+    "options": {},
+    "sha256": {
+      "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d"
+    }
+  },
+  "candidate": {
+    "path": "/workspace/jieqi/inference/engine",
+    "options": {},
+    "sha256": {
+      "engine": "28198736d5b9eb6f4b649be2ac652a669e79eec984a9e23230ca4760f7bdf286"
+    }
+  },
+  "go": "movetime 50",
+  "hash_mb": 16,
+  "threads": 1,
+  "ponder": false,
+  "jobs": 1,
+  "pairs": 12,
+  "seed": 795013,
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "runner_sha256": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6"
+}

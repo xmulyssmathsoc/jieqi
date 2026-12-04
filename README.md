@@ -6,10 +6,11 @@
 
 | 候选 | 双方搜索预算 | 胜 / 和 / 负 | 胜率 | 按发牌配对的 95% 区间 |
 |---|---|---|---|---|
+| 官方 AB 搜索 + 深浅搜索差值 NNUE | 单线程，每步 50 ms | 98 / 3 / 99 | 49.0% | 43.0%–55.0% |
 | 原生 AB 搜索 + 学习安静着排序 | 单线程，每步 50 ms | 85 / 9 / 106 | 42.5% | 36.5%–48.5% |
 | Maskfish + 学习安静着排序 | 单线程，每步 8,192 节点 | 103 / 6 / 91 | 51.5% | 44.5%–58.5% |
 
-两次验证各使用 100 个新布局，每个布局进行两局。第一行模型在 24 局开发集上取得 14 胜，第二行在 32 局开发集上取得 18 胜。冻结模型后的两次结果均未达到目标。[限时验证与棋谱](experiments/holdout-native-policy-50) · [等节点验证与棋谱](model/diagnostics/quiet-policy-secondary-8k) · [评测约定](research/protocol.md)
+每组使用 100 份新布局，每份交换红黑进行两局。深浅差值模型在开发赛中先取得 15/24 胜，再取得 36/64 胜；冻结权重后，200 局独立验证取得 98 胜。三组独立验证均已逐局重放，最高实测胜率为 51.5%。[深浅差值正式赛与冻结记录](experiments/holdout-depth-50) · [完整模型下载](artifacts/depth-768) · [原生排序限时赛](experiments/holdout-native-policy-50) · [等节点正式赛](model/diagnostics/quiet-policy-secondary-8k) · [评测约定](research/protocol.md)
 
 ## 运行与复查
 
@@ -33,3 +34,5 @@ python3 research/summarize.py experiments/holdout-native-policy-50
 可以直接下载[已编译的原生候选和对应源码](artifacts/native-policy-v1)，或下载[完整 384 通道蒸馏网络](artifacts/projected-384)。我们从远端干净检出构建了裁判，重放两组共 400 局独立验证，并用官方程序载入下载和重建的网络执行搜索。[远端复核日志](research/readback/verified-3c24962.log)
 
 第一轮本地自对弈生成 512 局、39,816 条逐步记录。训练按布局留出 107 局。更新后的网络在每步 50 毫秒的 64 局开发赛中取得 30 胜、1 和、33 负。开放[完整 NNUE 下载](artifacts/selfplay-round1)、[训练与验证数据](selfplay/round1/shards)和[逐局记录](selfplay/round1/development)。另一个用公开专家局面训练的网络在每步 8,192 节点的 64 局开发赛中取得 35 胜、29 负；在每步 50 毫秒的另一批 48 局中取得 21 胜、2 和、25 负。[专家网络与完整参数](challengers/compression)
+
+[23 个实验权重](artifacts/variants)以相同的官方基底作无损差分保存。每个都已展开与原文件逐字节核对。还保存了[蒸馏激活训练集](research/data/distill-activations)和[1,149,479 个合法着法后继的原始激活](research/data/rank-activations)，两者均附分块清单、恢复程序与原始 SHA-256。

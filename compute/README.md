@@ -5,3 +5,5 @@
 对局时双方均使用官方引擎与官方 NNUE，基础钟制 5 秒、每步加 50 毫秒。包装器以预测的换着概率和已拟合的剩余步数调整本方搜索时长。时钟、真实耗时、先后手及终局均由裁判记录。预测搜索结果会改变只衡量继续计算的潜在价值，实际胜率需经对战测量。
 
 从仓库根目录执行 `OPENBLAS_NUM_THREADS=1 python3 compute/train.py` 可按指纹重训。执行 `python3 clock/match.py compute/dev-fischer/design.json compute/dev-fischer` 可复现开发对局。
+
+在已冻结的 50 对开发布局上，动态分配模型取得 **42 胜、4 和、54 负**。双方没有超时，100 局全部通过棋盘与计时重放。同一批布局中，只有静态用时模型的一组取得 51 胜，另加开局库的一组也取得 51 胜。动态模型相对静态模型的胜率差为 −9 个百分点，按布局配对的 95% 区间为 −21 至 +3 个百分点。[动态分配逐手棋谱](dev-fischer) · [同布局差异](dev-fischer/matched-against-static-clock.json) · [开局库同布局差异](../experiments/dev-clock-book/matched-against-static-clock.json)

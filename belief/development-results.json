@@ -1,0 +1,87 @@
+{
+  "records": [
+    {
+      "directory": "calibrated-ms50-s50503",
+      "seed": 50503,
+      "games": 100,
+      "wins": 47,
+      "draws": 4,
+      "losses": 49,
+      "technical": 0,
+      "pairs": 50,
+      "raw_win_rate": 0.47,
+      "paired_ci95": [
+        0.37,
+        0.57
+      ],
+      "candidate_sha256": "eedcfaa4e6e7f96a1970b2f4826d1e03307c5f9845d662bf07cff7da8a9cf1cd"
+    },
+    {
+      "directory": "covariance-ms50-s50507",
+      "seed": 50507,
+      "games": 100,
+      "wins": 48,
+      "draws": 2,
+      "losses": 50,
+      "technical": 0,
+      "pairs": 50,
+      "raw_win_rate": 0.48,
+      "paired_ci95": [
+        0.4,
+        0.56
+      ],
+      "candidate_sha256": "7a54f5b6fbe7c2ae5a2110bea3de58f60fef7654c92a46fa4f902d69ac354edc"
+    },
+    {
+      "directory": "posterior-ms50-s50502",
+      "seed": 50502,
+      "games": 100,
+      "wins": 48,
+      "draws": 7,
+      "losses": 45,
+      "technical": 0,
+      "pairs": 50,
+      "raw_win_rate": 0.48,
+      "paired_ci95": [
+        0.4,
+        0.57
+      ],
+      "candidate_sha256": "29d955c8f4eb127537d0610c98b9707c5f1e0b264cbd564cae99078bafabd86e"
+    },
+    {
+      "directory": "private-ms50-s50504",
+      "seed": 50504,
+      "games": 100,
+      "wins": 54,
+      "draws": 1,
+      "losses": 45,
+      "technical": 0,
+      "pairs": 50,
+      "raw_win_rate": 0.54,
+      "paired_ci95": [
+        0.46,
+        0.62
+      ],
+      "candidate_sha256": "f072e8aaa7751fc56756f9f9426b435cc17e839b1226c16eb3e68d4ed8d9b0e7"
+    },
+    {
+      "directory": "stratified-ms50-s50501",
+      "seed": 50501,
+      "games": 100,
+      "wins": 53,
+      "draws": 3,
+      "losses": 44,
+      "technical": 0,
+      "pairs": 50,
+      "raw_win_rate": 0.53,
+      "paired_ci95": [
+        0.44,
+        0.62
+      ],
+      "candidate_sha256": "8f61fd13ff60793317319eeef47b5ad3ead6ca5c39c75705d4b2ed3fdb1759db"
+    }
+  ],
+  "scope": "Five separate 50 ms development variants, one thread and 16 MiB per engine. Results belong to the indicated distinct candidate.",
+  "fully_replayed_games": 500,
+  "truncated_experiment": "covariance-interrupted-s50506 (4 saved games; capacity scheduling change; excluded from every full experiment)"
+}

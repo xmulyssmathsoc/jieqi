@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "moves": 4013,
+    "mean_wall_ms": 47.13101420383753,
+    "median_wall_ms": 48.21,
+    "p95_wall_ms": 55.91,
+    "mean_nodes": 22337.359332170447,
+    "median_nodes": 20293,
+    "median_last_reported_depth": 11
+  },
+  "candidate": {
+    "moves": 4011,
+    "mean_wall_ms": 46.679778110196956,
+    "median_wall_ms": 47.5,
+    "p95_wall_ms": 55.65,
+    "mean_nodes": 22504.8047868362,
+    "median_nodes": 21251,
+    "median_last_reported_depth": 11
+  }
+}

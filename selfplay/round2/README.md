@@ -33,3 +33,7 @@ nice -n 12 python3 -m selfplay.round2.run \
 python3 -m selfplay.network .cache/AB-JChess-20261127/abjchess-20261127.nnue \
   selfplay/round2/model/anchored-head.json .cache/selfplay/round2.nnue
 ~~~
+
+## 开发赛结果
+
+冻结的加约束网络在 32 对布局上取得 29 胜、1 和、34 负，胜率为 45.31%，配对自举 95% 区间为 34.38% 至 56.25%。执红 16 胜、1 和、15 负，执黑 13 胜、19 负。对 7,790 个留出局面，加约束网络对混合训练目标的交叉熵由 0.451952 变为 0.451966，实际胜负交叉熵由 0.459080 变为 0.459131。第三轮开始前再次重放全部 64 局，并将还原网络与出场文件逐字节核对。[逐局结果](development/analysis.json) · [复核日志](development/recheck.log) · [两个头部的完整指标](model/metrics.json)

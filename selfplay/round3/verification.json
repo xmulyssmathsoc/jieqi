@@ -1,0 +1,58 @@
+{
+  "native_sha256": "91cffef4ef9fe500d4832cc499392102b3c18995d12371a28c2b150dadca77b1",
+  "weights_file_sha256": "0d7687627fcea81daa4b913f51ad7d36545b2b86c4d1e7a3091303ad94172508",
+  "public_corpus": {
+    "game_archives": {
+      "f2s1-v015g-musesfish": "de9f5d75ac9819b98b1967eb04e77c3d55490e3e0600c5d3b70a46b16b0ec44b",
+      "f2s1-v015g-universe": "7785b1778605a789fb7bb7eed9ae6d5641416cb7fab7c719c9e0efb1f4e5254f",
+      "f60t8-v015g-abjchess": "17029e7713df35d3f7cd053d640c7880f8a0a64074857369cafdf00cbca6f363",
+      "f60t8-v015g-mistboard": "cf6926e2c4c5fbed33e1de929d11c1c13a39d4d69969b10592f087640bfa8c68",
+      "f60t8-v015g-pikaenh": "bda6cfcf708c22f00e858b3fe0bdedef41c18733f7728aa06f4f3a2efe76e343",
+      "f60t8-v015g-pikafish-old": "40ae70b1ebbc20c3d2e1f87c28eede48b70111751132b9d54f9ed19f4bdb4929"
+    },
+    "unique_deals": 500,
+    "replayed_positions": 120429,
+    "shallow_labels": 8000,
+    "deep_labels": 3200
+  },
+  "native_replay": {
+    "round1": {
+      "games": 512,
+      "records": 39816,
+      "train_games": 405,
+      "draws": 18,
+      "validation_games": 107,
+      "black_wins": 213,
+      "red_wins": 281
+    },
+    "round2": {
+      "games": 1024,
+      "records": 81371,
+      "validation_games": 211,
+      "red_wins": 526,
+      "train_games": 813,
+      "black_wins": 453,
+      "draws": 45
+    }
+  },
+  "verified_supervision_terms": {
+    "public_depth_train": 1851,
+    "public_depth_validation": 393,
+    "selfplay_depth_train": 804,
+    "selfplay_depth_validation": 210,
+    "selfplay_result_train": 32505,
+    "selfplay_result_validation": 7790
+  },
+  "train_validation_shared_distinct_complete_FENs": 256,
+  "validation_terms_with_complete_FEN_seen_in_training": {
+    "public_depth": 0,
+    "selfplay_depth": 6,
+    "selfplay_result": 373
+  },
+  "public_native_seed_overlap": 0,
+  "development_seed_overlap_with_training_validation_or_other_matches": 0,
+  "development_deals": 32,
+  "development_plies_replayed": 5134,
+  "development_replay": "64 games, 32 complete colour-swapped pairs replayed",
+  "match_games_sha256": "a54a109923c757677d013b6ea8f5d0adc86538cd6141ee149a2e3b2084fc3091"
+}

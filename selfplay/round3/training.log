@@ -1,0 +1,41 @@
+{
+  "network": "91cffef4ef9fe500d4832cc499392102b3c18995d12371a28c2b150dadca77b1",
+  "metrics": {
+    "public_depth_train": {
+      "positions": 1851,
+      "mean_abs_change_cp": 9.719070772555375,
+      "base_ce": 0.4323735976767487,
+      "model_ce": 0.4323637393980607
+    },
+    "public_depth_validation": {
+      "positions": 393,
+      "mean_abs_change_cp": 9.086513994910941,
+      "base_ce": 0.4330055464076002,
+      "model_ce": 0.4330583761147829
+    },
+    "selfplay_depth_train": {
+      "positions": 804,
+      "mean_abs_change_cp": 9.220149253731343,
+      "base_ce": 0.4648521578026515,
+      "model_ce": 0.4645764757135518
+    },
+    "selfplay_depth_validation": {
+      "positions": 210,
+      "mean_abs_change_cp": 9.757142857142858,
+      "base_ce": 0.4380461135631136,
+      "model_ce": 0.43765048950816837
+    },
+    "selfplay_result_train": {
+      "positions": 32505,
+      "mean_abs_change_cp": 9.720781418243346,
+      "base_ce": 0.43264415898762054,
+      "model_ce": 0.4324950951497297
+    },
+    "selfplay_result_validation": {
+      "positions": 7790,
+      "mean_abs_change_cp": 10.046341463414635,
+      "base_ce": 0.4458313718063654,
+      "model_ce": 0.4458214615688021
+    }
+  }
+}

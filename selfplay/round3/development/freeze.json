@@ -1,0 +1,8 @@
+{
+  "candidate_sha256": "91cffef4ef9fe500d4832cc499392102b3c18995d12371a28c2b150dadca77b1",
+  "plan_sha256": "9465ea87cdd350294e60d3f23bc6c07a4ffb98981ec178eb1ce8ad1a52b4d203",
+  "fit_sha256": "f60acd2d7f7fabe2df20299a02dee98c2b3f0eb9c11da7b29b9ffbecd2c536d7",
+  "prior_match_manifests_checked": 80,
+  "prior_unique_arena_or_selfplay_seeds_checked": 3214,
+  "seed_overlap": 0
+}

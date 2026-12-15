@@ -1,0 +1,91 @@
+["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python", "-m", "selfplay.round2.fit", "--shards", "/workspace/jieqi/selfplay/round2/shards", "--probes", "/workspace/jieqi/selfplay/round2/probes", "--parent", ".cache/AB-JChess-20261127/abjchess-20261127.nnue", "--extractor", "/tmp/jieqi-distill/extractor", "--out", "/workspace/jieqi/selfplay/round2/model", "--net-out", ".cache/selfplay/round2.nnue", "--control", "/workspace/jieqi/selfplay/round1/shards"]
+{
+  "unanchored": {
+    "validation": {
+      "positions": 7790,
+      "parent_target_ce": 0.4519521383678665,
+      "student_target_ce": 0.45184455167121357,
+      "parent_outcome_ce": 0.45908043859000996,
+      "student_outcome_ce": 0.45855101327722664,
+      "mean_abs_delta_cp": 10.905006418485238
+    },
+    "original_accurate_stable": {
+      "positions": 4296,
+      "parent_target_ce": 0.3443706758458836,
+      "student_target_ce": 0.34421428038383767,
+      "parent_outcome_ce": 0.33812358941374004,
+      "student_outcome_ce": 0.33768219927040644,
+      "mean_abs_delta_cp": 12.687150837988828
+    },
+    "other_validation": {
+      "positions": 3494,
+      "parent_target_ce": 0.5842274569123539,
+      "student_target_ce": 0.5841798823668538,
+      "parent_outcome_ce": 0.6078012811948341,
+      "student_outcome_ce": 0.6071636134413078,
+      "mean_abs_delta_cp": 8.713795077275329
+    },
+    "training": {
+      "positions": 32505,
+      "parent_target_ce": 0.45805376335525005,
+      "student_target_ce": 0.45776583396307574,
+      "parent_outcome_ce": 0.4471220982815387,
+      "student_outcome_ce": 0.4458435445815487,
+      "mean_abs_delta_cp": 10.813044147054299
+    },
+    "validation_depth_probes": {
+      "positions": 211,
+      "absolute_depth_probability_shift": 0.030721973222818517,
+      "parent_ce_to_131072": 0.43270527350181975,
+      "student_ce_to_131072": 0.4327709861556593
+    }
+  },
+  "anchored": {
+    "validation": {
+      "positions": 7790,
+      "parent_target_ce": 0.4519521383678665,
+      "student_target_ce": 0.45196647847986887,
+      "parent_outcome_ce": 0.45908043859000996,
+      "student_outcome_ce": 0.45913061593261156,
+      "mean_abs_delta_cp": 3.543645699614891
+    },
+    "original_accurate_stable": {
+      "positions": 4296,
+      "parent_target_ce": 0.3443706758458836,
+      "student_target_ce": 0.3443663002517605,
+      "parent_outcome_ce": 0.33812358941374004,
+      "student_outcome_ce": 0.33818004395312135,
+      "mean_abs_delta_cp": 3.6708566108007448
+    },
+    "other_validation": {
+      "positions": 3494,
+      "parent_target_ce": 0.5842274569123539,
+      "student_target_ce": 0.5842648086653164,
+      "parent_outcome_ce": 0.6078012811948341,
+      "student_outcome_ce": 0.6078437404958313,
+      "mean_abs_delta_cp": 3.3872352604464795
+    },
+    "training": {
+      "positions": 32505,
+      "parent_target_ce": 0.45805376335525005,
+      "student_target_ce": 0.4579574590645085,
+      "parent_outcome_ce": 0.4471220982815387,
+      "student_outcome_ce": 0.4467283412321376,
+      "mean_abs_delta_cp": 3.499953853253346
+    },
+    "validation_depth_probes": {
+      "positions": 211,
+      "absolute_depth_probability_shift": 0.030721973222818517,
+      "parent_ce_to_131072": 0.43270527350181975,
+      "student_ce_to_131072": 0.4328262159508446
+    }
+  },
+  "round1_control": {
+    "positions": 3926,
+    "parent_target_ce": 0.4386549161539497,
+    "student_target_ce": 0.4386342247210629,
+    "parent_outcome_ce": 0.4323338954542955,
+    "student_outcome_ce": 0.4322977762703663,
+    "mean_abs_delta_cp": 3.6510443199184923
+  }
+}

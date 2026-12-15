@@ -1,0 +1,55 @@
+{
+  "stage": "First independent test of the combined-depth-outcome quantized native output layer",
+  "seed": 2886352020081729300,
+  "seed_decimal_sha256": "ac6a7693755a8dcca2f00c6fe91af5dfcf0a982a7da449e3184954632d88b058",
+  "seed_method": "One secrets.randbits(64) draw after completed model selection",
+  "release": "AB-JChess-20261127",
+  "pairs": 100,
+  "go": "nodes 8192",
+  "threads": 1,
+  "hash_mb": 16,
+  "ponder": false,
+  "jobs": 1,
+  "candidate": {
+    "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "EvalFile": "91cffef4ef9fe500d4832cc499392102b3c18995d12371a28c2b150dadca77b1"
+  },
+  "baseline": {
+    "engine": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    "EvalFile": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040"
+  },
+  "runner_sha256": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+  "referee_sha256": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+  "dependencies": {
+    "arena/match.py": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+    "arena/audit.py": "95886e43fcfaaef51a9dde07f27f69ef4ae329ed69a9749bcacd4286d1dba137",
+    "arena/timing.py": "0f1f2ab93f542e8252579d404bec84229ce5c0c55f8a4386f515886c82a0dac1",
+    "arena/referee/jieqi/__init__.py": "16a008ccb5b101f4fa67c4b24e3ec89f0606f019b1a53cb8fbe777ebc7093150",
+    "arena/referee/jieqi/native.py": "20fa64b5e6f2a093402141353962512801dcc7d0073646c3a204026044cf3605",
+    "arena/referee/jieqi/setup.py": "c2d8515f504814f54e820926720783f83452b90a07e0fc82b64b67fa33983d93",
+    "research/summarize.py": "f05bc967dd4198ffd5f414481079b50d757e52919049beab302048a0538ba2d4",
+    "research/check_holdout.py": "4e82bde7691630efc546fc1c4d6eb54ff2851658f3fd5db37cc8289ebd23e466",
+    "selfplay/round3/model/head.json": "0d7687627fcea81daa4b913f51ad7d36545b2b86c4d1e7a3091303ad94172508",
+    "selfplay/round3/fit.py": "f60acd2d7f7fabe2df20299a02dee98c2b3f0eb9c11da7b29b9ffbecd2c536d7",
+    "selfplay/round3/plan.json": "9465ea87cdd350294e60d3f23bc6c07a4ffb98981ec178eb1ce8ad1a52b4d203",
+    "model/distill/restore.py": "e9a821ec8eebd5f7bfba2872a3ed1c3d8222b984b4cb6a0f305dfc9701e42c7e",
+    "experiments/holdout-joint-8192/run.py": "97b7445f5ac8c1b16450ce5ca98212b292c77cf6c8ca09dfeee91f03ff087967",
+    "experiments/holdout-joint-8192/replication.md": "ff4002b2de0e134b8a3092827b1e6f3a0c2b5e00e84b78c252a88b3a89b83530"
+  },
+  "selection": {
+    "source": "selfplay/round3/development",
+    "wins": 36,
+    "draws": 0,
+    "losses": 28,
+    "games_sha256": "a54a109923c757677d013b6ea8f5d0adc86538cd6141ee149a2e3b2084fc3091"
+  },
+  "primary": "Wins divided by 200 scheduled games; draws count as zero wins. Complete all 100 color-swapped pairs and replay every game before applying the trigger.",
+  "replication": {
+    "trigger_candidate_wins_at_least": 111,
+    "games_in_first_batch": 200,
+    "new_pairs": 100,
+    "same_weights_and_resources": true,
+    "new_seed_after_trigger": true,
+    "freeze_and_verify_remote_before_start": true
+  }
+}

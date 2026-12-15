@@ -66,6 +66,22 @@
       "sha256": "778b3b2bb0d9abe49c5e75c3691443d423a977e6f32f97880368a79cab143d76",
       "bytes": 14090216
     },
+    "prior-384-full": {
+      "parts": [
+        "prior-384-full.zst"
+      ],
+      "archive_sha256": "66aa0d12d0fb779ed6b62c142e6e254badec56641d8483a27a50f8eba4fa0b75",
+      "sha256": "472b6b8cc1a4d15691e1d5199a6de4f8a0c909e3721120e2ecbf119c152a9c43",
+      "bytes": 19047296
+    },
+    "prior-384-stripped": {
+      "parts": [
+        "prior-384-stripped.zst"
+      ],
+      "archive_sha256": "5f1560dfd68d3df9acf41452c01f270b6789c86d3849903ff84adebaecfb113e",
+      "sha256": "5e41fde4d9091e14b2a2642ff5ebb63724dd4329b1438d528d2987bda314a365",
+      "bytes": 7332584
+    },
     "projected-threat-features": {
       "parts": [
         "projected-threat-features.zst"
@@ -88,6 +104,22 @@
       ],
       "archive_sha256": "58b8266a76118b2918cb640b3229329cfdb42a498a43e33c6850e4cd851be3b8",
       "sha256": "97b41b3127ca195a1990458a41944f9d8485f6db1cd8b7580b0003a69578a9ef",
+      "bytes": 25804928
+    },
+    "selfplay-round2": {
+      "parts": [
+        "selfplay-round2.zst"
+      ],
+      "archive_sha256": "1453a1abf878e65c7ae6fec6a3c3ed0418d3bc6d31804130ddc1777434f6be2e",
+      "sha256": "1c962e501766b5d0169f44f912614ba62a6c2aa8cf10324c9fcdbb92c5db9c5d",
+      "bytes": 25804928
+    },
+    "selfplay-round3": {
+      "parts": [
+        "selfplay-round3.zst"
+      ],
+      "archive_sha256": "a5e5a4590ef7a70f8f4d4161f96543a3253af19903da3c30f69f18f668804a14",
+      "sha256": "91cffef4ef9fe500d4832cc499392102b3c18995d12371a28c2b150dadca77b1",
       "bytes": 25804928
     },
     "student-128-projected": {
@@ -169,22 +201,6 @@
       "archive_sha256": "e6cc1b6349364a88f294267de8c5ea385136005348238938152aa07bc3dee366",
       "sha256": "dc849e7d2aaa5c46d3a9d27f9a7034cc6497b01c169977eccb67050bc76ce15b",
       "bytes": 25804928
-    },
-    "prior-384-full": {
-      "parts": [
-        "prior-384-full.zst"
-      ],
-      "archive_sha256": "66aa0d12d0fb779ed6b62c142e6e254badec56641d8483a27a50f8eba4fa0b75",
-      "sha256": "472b6b8cc1a4d15691e1d5199a6de4f8a0c909e3721120e2ecbf119c152a9c43",
-      "bytes": 19047296
-    },
-    "prior-384-stripped": {
-      "parts": [
-        "prior-384-stripped.zst"
-      ],
-      "archive_sha256": "5f1560dfd68d3df9acf41452c01f270b6789c86d3849903ff84adebaecfb113e",
-      "sha256": "5e41fde4d9091e14b2a2642ff5ebb63724dd4329b1438d528d2987bda314a365",
-      "bytes": 7332584
     }
   }
 }

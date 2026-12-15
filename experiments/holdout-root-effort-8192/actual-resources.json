@@ -1,0 +1,32 @@
+{
+  "games": 200,
+  "plies": 16742,
+  "frozen_node_request": 8192,
+  "method": "Re-run the complete original observer histories with terminal-counter output enabled (NodesTime=1000). One thread, 16 MiB, same go nodes 8192, same hash lifetime per game. This diagnostic reads reconstructed terminal counters, not original match wall clocks.",
+  "bestmove_mismatches": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "candidate": {
+    "n": 8375,
+    "minimum": 111,
+    "maximum": 9961,
+    "mean": 8669.324776119403,
+    "median": 8834,
+    "p95": 9314,
+    "below_request": 245,
+    "above_request": 8117
+  },
+  "baseline": {
+    "n": 8367,
+    "minimum": 111,
+    "maximum": 11158,
+    "mean": 8644.061551332616,
+    "median": 8841,
+    "p95": 9354,
+    "below_request": 267,
+    "above_request": 8093
+  },
+  "raw_sha256": "f19d86a8b416e5ee0e6193063338c9adaef60a260cec6d2dd2b8c18f20e2e12d",
+  "original_games_sha256": "3d35b2450ae3e6a83cc53fe81975d65b706463481fa7c372d9b32852cd38d256"
+}

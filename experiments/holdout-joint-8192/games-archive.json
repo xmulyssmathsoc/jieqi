@@ -1,0 +1,9 @@
+{
+  "raw_file": "games.jsonl",
+  "raw_bytes": 1319132,
+  "raw_sha256": "92fc8a942d9cea5b4ac68521197d9f3847002087e3b4a4e01d5b04a155ac79d9",
+  "archive": "games.jsonl.zst",
+  "archive_bytes": 171160,
+  "archive_sha256": "2d2ee1b63c7ac58d7e3dd730cb20c0540afaf5bb08d6c16e2b0533612b8e9019",
+  "games": 200
+}

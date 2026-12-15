@@ -1,0 +1,814 @@
+{
+  "targets": {
+    "proposed": {
+      "pairs": 100,
+      "distinct_original_layouts": 100,
+      "compared_distinct_reference_layouts": 5591,
+      "matches": [],
+      "ordered_layouts_sha256": "9dde45d51531699df71ac18e3505b8551a1ba3a76e8dec71e23ddb8049b140cb",
+      "master_seed": 10105376865851159787
+    }
+  },
+  "sources": {
+    "arena/diagnostics/maskfish-selfcheck": {
+      "distinct_layouts": 1,
+      "recorded_games": 2,
+      "files": [
+        "arena/diagnostics/maskfish-selfcheck/games.jsonl"
+      ]
+    },
+    "artifacts/maskfish-policy/installation-test": {
+      "distinct_layouts": 2,
+      "recorded_games": 4,
+      "files": [
+        "artifacts/maskfish-policy/installation-test/games.jsonl"
+      ]
+    },
+    "bandit_training": {
+      "distinct_layouts": 72,
+      "recorded_games": 720,
+      "files": [
+        "bandit/train/confirm-000.jsonl.gz",
+        "bandit/train/confirm-001.jsonl.gz",
+        "bandit/train/confirm-002.jsonl.gz",
+        "bandit/train/confirm-003.jsonl.gz",
+        "bandit/train/confirm-004.jsonl.gz",
+        "bandit/train/confirm-005.jsonl.gz",
+        "bandit/train/confirm-006.jsonl.gz",
+        "bandit/train/confirm-007.jsonl.gz",
+        "bandit/train/confirm-008.jsonl.gz",
+        "bandit/train/confirm-009.jsonl.gz",
+        "bandit/train/confirm-010.jsonl.gz",
+        "bandit/train/confirm-011.jsonl.gz",
+        "bandit/train/confirm-012.jsonl.gz",
+        "bandit/train/confirm-013.jsonl.gz",
+        "bandit/train/confirm-014.jsonl.gz",
+        "bandit/train/confirm-015.jsonl.gz",
+        "bandit/train/confirm-016.jsonl.gz",
+        "bandit/train/confirm-017.jsonl.gz",
+        "bandit/train/confirm-018.jsonl.gz",
+        "bandit/train/confirm-019.jsonl.gz",
+        "bandit/train/confirm-020.jsonl.gz",
+        "bandit/train/confirm-021.jsonl.gz",
+        "bandit/train/confirm-022.jsonl.gz",
+        "bandit/train/confirm-023.jsonl.gz",
+        "bandit/train/confirm-024.jsonl.gz",
+        "bandit/train/confirm-025.jsonl.gz",
+        "bandit/train/confirm-026.jsonl.gz",
+        "bandit/train/confirm-027.jsonl.gz",
+        "bandit/train/confirm-028.jsonl.gz",
+        "bandit/train/confirm-029.jsonl.gz",
+        "bandit/train/confirm-030.jsonl.gz",
+        "bandit/train/confirm-031.jsonl.gz",
+        "bandit/train/confirm-032.jsonl.gz",
+        "bandit/train/confirm-033.jsonl.gz",
+        "bandit/train/confirm-034.jsonl.gz",
+        "bandit/train/confirm-035.jsonl.gz",
+        "bandit/train/confirm-036.jsonl.gz",
+        "bandit/train/confirm-037.jsonl.gz",
+        "bandit/train/confirm-038.jsonl.gz",
+        "bandit/train/confirm-039.jsonl.gz",
+        "bandit/train/confirm-040.jsonl.gz",
+        "bandit/train/confirm-041.jsonl.gz",
+        "bandit/train/confirm-042.jsonl.gz",
+        "bandit/train/confirm-043.jsonl.gz",
+        "bandit/train/confirm-044.jsonl.gz",
+        "bandit/train/confirm-045.jsonl.gz",
+        "bandit/train/confirm-046.jsonl.gz",
+        "bandit/train/confirm-047.jsonl.gz",
+        "bandit/train/screen-000.jsonl.gz",
+        "bandit/train/screen-001.jsonl.gz",
+        "bandit/train/screen-002.jsonl.gz",
+        "bandit/train/screen-003.jsonl.gz",
+        "bandit/train/screen-004.jsonl.gz",
+        "bandit/train/screen-005.jsonl.gz",
+        "bandit/train/screen-006.jsonl.gz",
+        "bandit/train/screen-007.jsonl.gz",
+        "bandit/train/screen-008.jsonl.gz",
+        "bandit/train/screen-009.jsonl.gz",
+        "bandit/train/screen-010.jsonl.gz",
+        "bandit/train/screen-011.jsonl.gz",
+        "bandit/train/screen-012.jsonl.gz",
+        "bandit/train/screen-013.jsonl.gz",
+        "bandit/train/screen-014.jsonl.gz",
+        "bandit/train/screen-015.jsonl.gz",
+        "bandit/train/screen-016.jsonl.gz",
+        "bandit/train/screen-017.jsonl.gz",
+        "bandit/train/screen-018.jsonl.gz",
+        "bandit/train/screen-019.jsonl.gz",
+        "bandit/train/screen-020.jsonl.gz",
+        "bandit/train/screen-021.jsonl.gz",
+        "bandit/train/screen-022.jsonl.gz",
+        "bandit/train/screen-023.jsonl.gz"
+      ]
+    },
+    "belief/calibrated-ms50-s50503": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "belief/calibrated-ms50-s50503/games.jsonl"
+      ]
+    },
+    "belief/covariance-interrupted-s50506": {
+      "distinct_layouts": 2,
+      "recorded_games": 4,
+      "files": [
+        "belief/covariance-interrupted-s50506/games.jsonl"
+      ]
+    },
+    "belief/covariance-ms50-s50507": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "belief/covariance-ms50-s50507/games.jsonl"
+      ]
+    },
+    "belief/posterior-ms50-s50502": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "belief/posterior-ms50-s50502/games.jsonl"
+      ]
+    },
+    "belief/private-ms50-s50504": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "belief/private-ms50-s50504/games.jsonl"
+      ]
+    },
+    "belief/stratified-ms50-s50501": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "belief/stratified-ms50-s50501/games.jsonl"
+      ]
+    },
+    "calibration/dev-50": {
+      "distinct_layouts": 40,
+      "recorded_games": 80,
+      "files": [
+        "calibration/dev-50/games.jsonl"
+      ]
+    },
+    "challengers/jqe/reference-50": {
+      "distinct_layouts": 16,
+      "recorded_games": 32,
+      "files": [
+        "challengers/jqe/reference-50/games.jsonl"
+      ]
+    },
+    "challengers/jqe/training/it014-50": {
+      "distinct_layouts": 16,
+      "recorded_games": 32,
+      "files": [
+        "challengers/jqe/training/it014-50/games.jsonl"
+      ]
+    },
+    "challengers/jqe/training/qat-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "challengers/jqe/training/qat-50/games.jsonl"
+      ]
+    },
+    "challengers/jqe/training/xpl-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "challengers/jqe/training/xpl-50/games.jsonl"
+      ]
+    },
+    "clock/capture-fischer": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "clock/capture-fischer/games.jsonl"
+      ]
+    },
+    "clock/fischer-5plus005": {
+      "distinct_layouts": 40,
+      "recorded_games": 80,
+      "files": [
+        "clock/fischer-5plus005/games.jsonl"
+      ]
+    },
+    "clock/official-fischer": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "clock/official-fischer/games.jsonl"
+      ]
+    },
+    "compute/dev-fischer": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "compute/dev-fischer/games.jsonl"
+      ]
+    },
+    "experiments/dev-ab-oracle-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-ab-oracle-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-book-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-book-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-book-v2-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "experiments/dev-book-v2-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-clock-book": {
+      "distinct_layouts": 50,
+      "recorded_games": 100,
+      "files": [
+        "experiments/dev-clock-book/games.jsonl"
+      ]
+    },
+    "experiments/dev-distilled-full-anchor-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-distilled-full-anchor-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-distilled-guard-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "experiments/dev-distilled-guard-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-distilled-lazy-quiet-50": {
+      "distinct_layouts": 20,
+      "recorded_games": 40,
+      "files": [
+        "experiments/dev-distilled-lazy-quiet-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-distilled-qgate-50": {
+      "distinct_layouts": 20,
+      "recorded_games": 40,
+      "files": [
+        "experiments/dev-distilled-qgate-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-dualablate-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-dualablate-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-dualanchor-ablate-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-dualanchor-ablate-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-dualprobe-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-dualprobe-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-dualroute-ablate-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-dualroute-ablate-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-expectation-8192": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "experiments/dev-expectation-8192/games.jsonl"
+      ]
+    },
+    "experiments/dev-expectation-expert-8192": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "experiments/dev-expectation-expert-8192/games.jsonl"
+      ]
+    },
+    "experiments/dev-expert-head-50": {
+      "distinct_layouts": 24,
+      "recorded_games": 48,
+      "files": [
+        "experiments/dev-expert-head-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-expert-head-8192": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "experiments/dev-expert-head-8192/games.jsonl"
+      ]
+    },
+    "experiments/dev-expert-rank-calibrated-8192": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "experiments/dev-expert-rank-calibrated-8192/games.jsonl"
+      ]
+    },
+    "experiments/dev-mask-tuned-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-mask-tuned-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-residual-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-residual-50/games.jsonl"
+      ]
+    },
+    "experiments/dev-stock-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "experiments/dev-stock-50/games.jsonl"
+      ]
+    },
+    "experiments/holdout-depth-50": {
+      "distinct_layouts": 100,
+      "recorded_games": 200,
+      "files": [
+        "experiments/holdout-depth-50/games.jsonl"
+      ]
+    },
+    "experiments/holdout-inference-50": {
+      "distinct_layouts": 100,
+      "recorded_games": 200,
+      "files": [
+        "experiments/holdout-inference-50/games.jsonl"
+      ]
+    },
+    "experiments/holdout-joint-8192": {
+      "distinct_layouts": 100,
+      "recorded_games": 200,
+      "files": [
+        "experiments/holdout-joint-8192/games.jsonl"
+      ]
+    },
+    "experiments/holdout-native-policy-50": {
+      "distinct_layouts": 100,
+      "recorded_games": 200,
+      "files": [
+        "experiments/holdout-native-policy-50/games.jsonl"
+      ]
+    },
+    "experiments/stratified-200": {
+      "distinct_layouts": 40,
+      "recorded_games": 80,
+      "files": [
+        "experiments/stratified-200/games.jsonl"
+      ]
+    },
+    "inference/confirm-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "inference/confirm-50/games.jsonl"
+      ]
+    },
+    "inference/dev-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "inference/dev-50/games.jsonl"
+      ]
+    },
+    "jqe_additional": {
+      "distinct_layouts": 1550,
+      "recorded_games": 8100,
+      "files": [
+        "research/external-data/jqe-202610/exploiter/xpl-xpl1-e1-r5/games.jsonl.gz",
+        "research/external-data/jqe-202610/exploiter/xpl-xpl1-e2-r5/games.jsonl.gz",
+        "research/external-data/jqe-202610/exploiter/xpl-xpl1-sel-r4/games.jsonl.gz",
+        "research/external-data/jqe-202610/exploiter/xpl-xpl1-sel-r5/games.jsonl.gz",
+        "research/external-data/jqe-202610/exploiter/xpl-xpl1-sel-r6/games.jsonl.gz",
+        "research/external-data/jqe-202610/longclock/c300t8-v015g-abjchess/games.jsonl.gz"
+      ]
+    },
+    "jqe_formal": {
+      "distinct_layouts": 500,
+      "recorded_games": 6000,
+      "files": [
+        "research/data/jqe-formal/f2s1-v015g-musesfish/games.jsonl.gz",
+        "research/data/jqe-formal/f2s1-v015g-universe/games.jsonl.gz",
+        "research/data/jqe-formal/f60t8-v015g-abjchess/games.jsonl.gz",
+        "research/data/jqe-formal/f60t8-v015g-mistboard/games.jsonl.gz",
+        "research/data/jqe-formal/f60t8-v015g-pikaenh/games.jsonl.gz",
+        "research/data/jqe-formal/f60t8-v015g-pikafish-old/games.jsonl.gz"
+      ]
+    },
+    "mist": {
+      "distinct_layouts": 24,
+      "recorded_games": 48,
+      "files": [
+        "research/external-data/mist-jieqi/games.json.gz"
+      ]
+    },
+    "model/diagnostics/chance-calibrated-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/chance-calibrated-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/composed-guard-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "model/diagnostics/composed-guard-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/depth-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/depth-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/depth-guard-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "model/diagnostics/depth-guard-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/projected-anchor-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/projected-anchor-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/quiet-deep-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/quiet-deep-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/quiet-policy-8k": {
+      "distinct_layouts": 16,
+      "recorded_games": 32,
+      "files": [
+        "model/diagnostics/quiet-policy-8k/games.jsonl"
+      ]
+    },
+    "model/diagnostics/quiet-policy-secondary-8k": {
+      "distinct_layouts": 100,
+      "recorded_games": 200,
+      "files": [
+        "model/diagnostics/quiet-policy-secondary-8k/games.jsonl"
+      ]
+    },
+    "model/diagnostics/quiet-value-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/quiet-value-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/residual-maskfish-2k": {
+      "distinct_layouts": 8,
+      "recorded_games": 16,
+      "files": [
+        "model/diagnostics/residual-maskfish-2k/games.jsonl"
+      ]
+    },
+    "model/diagnostics/search-student-512-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/search-student-512-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/search-student-768-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/search-student-768-50/games.jsonl"
+      ]
+    },
+    "model/diagnostics/tiny-anchor-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "model/diagnostics/tiny-anchor-50/games.jsonl"
+      ]
+    },
+    "native/dev-pgo-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "native/dev-pgo-50/games.jsonl"
+      ]
+    },
+    "native/dev-policy-50": {
+      "distinct_layouts": 12,
+      "recorded_games": 24,
+      "files": [
+        "native/dev-policy-50/games.jsonl"
+      ]
+    },
+    "policy2/depth-study/v1": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "policy2/depth-study/v1/games.jsonl"
+      ]
+    },
+    "policy2/depth-study/v2": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "policy2/depth-study/v2/games.jsonl"
+      ]
+    },
+    "policy2/dev-8192": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "policy2/dev-8192/games.jsonl"
+      ]
+    },
+    "policy2/phase-policy/dev-32768": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "policy2/phase-policy/dev-32768/games.jsonl"
+      ]
+    },
+    "policy2/v1-control-8192": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "policy2/v1-control-8192/games.jsonl"
+      ]
+    },
+    "reserved/belief/covariance-interrupted-s50506": {
+      "distinct_layouts": 48,
+      "recorded_games": 0,
+      "files": [
+        "belief/covariance-interrupted-s50506/manifest.json"
+      ]
+    },
+    "rootpolicy/development-1": {
+      "distinct_layouts": 16,
+      "recorded_games": 32,
+      "files": [
+        "rootpolicy/development-1/games.jsonl"
+      ]
+    },
+    "rootpolicy/effort/control-1": {
+      "distinct_layouts": 16,
+      "recorded_games": 32,
+      "files": [
+        "rootpolicy/effort/control-1/games.jsonl"
+      ]
+    },
+    "rootpolicy/effort/control-2": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "rootpolicy/effort/control-2/games.jsonl"
+      ]
+    },
+    "rootpolicy/effort/development-1": {
+      "distinct_layouts": 16,
+      "recorded_games": 32,
+      "files": [
+        "rootpolicy/effort/development-1/games.jsonl"
+      ]
+    },
+    "rootpolicy/effort/development-2": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "rootpolicy/effort/development-2/games.jsonl"
+      ]
+    },
+    "selfplay/diagnostics": {
+      "distinct_layouts": 3,
+      "recorded_games": 3,
+      "files": [
+        "selfplay/diagnostics/initial-three-games.bin.gz"
+      ]
+    },
+    "selfplay/round1": {
+      "distinct_layouts": 512,
+      "recorded_games": 512,
+      "files": [
+        "selfplay/round1/shards/shard-0000/observations.bin.gz",
+        "selfplay/round1/shards/shard-0001/observations.bin.gz",
+        "selfplay/round1/shards/shard-0002/observations.bin.gz",
+        "selfplay/round1/shards/shard-0003/observations.bin.gz",
+        "selfplay/round1/shards/shard-0004/observations.bin.gz",
+        "selfplay/round1/shards/shard-0005/observations.bin.gz",
+        "selfplay/round1/shards/shard-0006/observations.bin.gz",
+        "selfplay/round1/shards/shard-0007/observations.bin.gz",
+        "selfplay/round1/shards/shard-0008/observations.bin.gz",
+        "selfplay/round1/shards/shard-0009/observations.bin.gz",
+        "selfplay/round1/shards/shard-0010/observations.bin.gz",
+        "selfplay/round1/shards/shard-0011/observations.bin.gz",
+        "selfplay/round1/shards/shard-0012/observations.bin.gz",
+        "selfplay/round1/shards/shard-0013/observations.bin.gz",
+        "selfplay/round1/shards/shard-0014/observations.bin.gz",
+        "selfplay/round1/shards/shard-0015/observations.bin.gz"
+      ]
+    },
+    "selfplay/round1/development": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "selfplay/round1/development/games.jsonl"
+      ]
+    },
+    "selfplay/round2": {
+      "distinct_layouts": 1024,
+      "recorded_games": 1024,
+      "files": [
+        "selfplay/round2/shards/shard-0000/observations.bin.gz",
+        "selfplay/round2/shards/shard-0001/observations.bin.gz",
+        "selfplay/round2/shards/shard-0002/observations.bin.gz",
+        "selfplay/round2/shards/shard-0003/observations.bin.gz",
+        "selfplay/round2/shards/shard-0004/observations.bin.gz",
+        "selfplay/round2/shards/shard-0005/observations.bin.gz",
+        "selfplay/round2/shards/shard-0006/observations.bin.gz",
+        "selfplay/round2/shards/shard-0007/observations.bin.gz",
+        "selfplay/round2/shards/shard-0008/observations.bin.gz",
+        "selfplay/round2/shards/shard-0009/observations.bin.gz",
+        "selfplay/round2/shards/shard-0010/observations.bin.gz",
+        "selfplay/round2/shards/shard-0011/observations.bin.gz",
+        "selfplay/round2/shards/shard-0012/observations.bin.gz",
+        "selfplay/round2/shards/shard-0013/observations.bin.gz",
+        "selfplay/round2/shards/shard-0014/observations.bin.gz",
+        "selfplay/round2/shards/shard-0015/observations.bin.gz",
+        "selfplay/round2/shards/shard-0016/observations.bin.gz",
+        "selfplay/round2/shards/shard-0017/observations.bin.gz",
+        "selfplay/round2/shards/shard-0018/observations.bin.gz",
+        "selfplay/round2/shards/shard-0019/observations.bin.gz",
+        "selfplay/round2/shards/shard-0020/observations.bin.gz",
+        "selfplay/round2/shards/shard-0021/observations.bin.gz",
+        "selfplay/round2/shards/shard-0022/observations.bin.gz",
+        "selfplay/round2/shards/shard-0023/observations.bin.gz",
+        "selfplay/round2/shards/shard-0024/observations.bin.gz",
+        "selfplay/round2/shards/shard-0025/observations.bin.gz",
+        "selfplay/round2/shards/shard-0026/observations.bin.gz",
+        "selfplay/round2/shards/shard-0027/observations.bin.gz",
+        "selfplay/round2/shards/shard-0028/observations.bin.gz",
+        "selfplay/round2/shards/shard-0029/observations.bin.gz",
+        "selfplay/round2/shards/shard-0030/observations.bin.gz",
+        "selfplay/round2/shards/shard-0031/observations.bin.gz"
+      ]
+    },
+    "selfplay/round2/development": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "selfplay/round2/development/games.jsonl"
+      ]
+    },
+    "selfplay/round3/development": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "selfplay/round3/development/games.jsonl"
+      ]
+    },
+    "tuning/cautious-n2048-s50102": {
+      "distinct_layouts": 28,
+      "recorded_games": 56,
+      "files": [
+        "tuning/cautious-n2048-s50102/games.jsonl"
+      ]
+    },
+    "tuning/compact-n2048-s50001": {
+      "distinct_layouts": 14,
+      "recorded_games": 28,
+      "files": [
+        "tuning/compact-n2048-s50001/games.jsonl"
+      ]
+    },
+    "tuning/compress_value-n2048-s50103": {
+      "distinct_layouts": 24,
+      "recorded_games": 48,
+      "files": [
+        "tuning/compress_value-n2048-s50103/games.jsonl"
+      ]
+    },
+    "tuning/distribution-n2048-s50001": {
+      "distinct_layouts": 14,
+      "recorded_games": 28,
+      "files": [
+        "tuning/distribution-n2048-s50001/games.jsonl"
+      ]
+    },
+    "tuning/distribution_tail-n2048-s50103": {
+      "distinct_layouts": 24,
+      "recorded_games": 48,
+      "files": [
+        "tuning/distribution_tail-n2048-s50103/games.jsonl"
+      ]
+    },
+    "tuning/dynamic_reveals-n2048-s50103": {
+      "distinct_layouts": 24,
+      "recorded_games": 48,
+      "files": [
+        "tuning/dynamic_reveals-n2048-s50103/games.jsonl"
+      ]
+    },
+    "tuning/expand_value-n2048-s50103": {
+      "distinct_layouts": 24,
+      "recorded_games": 48,
+      "files": [
+        "tuning/expand_value-n2048-s50103/games.jsonl"
+      ]
+    },
+    "tuning/initiative-n2048-s50001": {
+      "distinct_layouts": 14,
+      "recorded_games": 28,
+      "files": [
+        "tuning/initiative-n2048-s50001/games.jsonl"
+      ]
+    },
+    "tuning/lean-n2048-s50102": {
+      "distinct_layouts": 28,
+      "recorded_games": 56,
+      "files": [
+        "tuning/lean-n2048-s50102/games.jsonl"
+      ]
+    },
+    "tuning/precision-n2048-s50102": {
+      "distinct_layouts": 28,
+      "recorded_games": 56,
+      "files": [
+        "tuning/precision-n2048-s50102/games.jsonl"
+      ]
+    },
+    "tuning/rapid-n2048-s50102": {
+      "distinct_layouts": 28,
+      "recorded_games": 56,
+      "files": [
+        "tuning/rapid-n2048-s50102/games.jsonl"
+      ]
+    },
+    "tuning/selective-ms50-s50401": {
+      "distinct_layouts": 24,
+      "recorded_games": 48,
+      "files": [
+        "tuning/selective-ms50-s50401/games.jsonl"
+      ]
+    },
+    "tuning/selective-n2048-s50001": {
+      "distinct_layouts": 14,
+      "recorded_games": 28,
+      "files": [
+        "tuning/selective-n2048-s50001/games.jsonl"
+      ]
+    },
+    "tuning/selective-n2048-s50101": {
+      "distinct_layouts": 55,
+      "recorded_games": 110,
+      "files": [
+        "tuning/selective-n2048-s50101/games.jsonl"
+      ]
+    },
+    "tuning/sides-n2048-s50301": {
+      "distinct_layouts": 72,
+      "recorded_games": 144,
+      "files": [
+        "tuning/sides-n2048-s50301/games.jsonl"
+      ]
+    },
+    "warmstart/dev-50": {
+      "distinct_layouts": 32,
+      "recorded_games": 64,
+      "files": [
+        "warmstart/dev-50/games.jsonl"
+      ]
+    }
+  },
+  "scope": "Archived arena, bandit, native AB, external JQE and Mist complete games and deals. Original third-party network training deals are unavailable. Standalone observer FENs, features, policy histories and weights do not identify complete deals on their own."
+}

@@ -1,0 +1,6 @@
+{
+  "hypothesis": "When the fourth iteration begins, previous root child effort and score bounds predict the deep teacher's replacement better than static move order. Fix the resulting root order for this search; the current TT/PV move always remains first. Keep every legal move and the existing search windows and reductions.",
+  "data": "The 3200 original 262144-node official AB teacher heads. Collect the original Maskfish v1 search's candidate scores, previous bounds and effort at depth four. Fit conditional logit on changed-head roots, excluding the incumbent from the alternatives. Original public seed modulo 5 split.",
+  "model": "Integer feature vector in evidence.h; ridge lambda=24. Scale logistic weights by 1024 and round. Study teacher average rank in held-out switched roots. If mean rank improves, run 16 paired 8192-node development deals; at >=18 wins and zero failures run 32 more paired deals. No formal validation.",
+  "seeds": [1603120489,1241129502]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "Independent pre-match check on final freeze.json. The complete inventory and comparison rerun matched layout-preflight.json byte-for-byte. Separate pairwise cross-check uses the lexicographic minimum of coordinate-reflected, color-adjusted complete boards.",
+  "freeze_sha256": "870a045f0d24df362cdcdb6103c68e6c28126e962f7815a5064db41421e02f42",
+  "full_preflight_report": "layout-preflight.json",
+  "full_preflight_report_sha256": "f27626350f01cb273d0c237f0f9899e677996d0f5f60c88ef557927e9e46fe12",
+  "games_started_at_verification": false,
+  "pairs": 100,
+  "distinct_original_layouts": 100,
+  "compared_distinct_reference_layouts": 5591,
+  "matches": [],
+  "ordered_layouts_sha256": "9dde45d51531699df71ac18e3505b8551a1ba3a76e8dec71e23ddb8049b140cb",
+  "master_seed": 10105376865851159787,
+  "prior_formal_crosscheck": {
+    "model/diagnostics/quiet-policy-secondary-8k": {
+      "distinct_layouts_modulo_symmetries": 100,
+      "overlapping_layouts": 0
+    },
+    "experiments/holdout-native-policy-50": {
+      "distinct_layouts_modulo_symmetries": 100,
+      "overlapping_layouts": 0
+    },
+    "experiments/holdout-depth-50": {
+      "distinct_layouts_modulo_symmetries": 100,
+      "overlapping_layouts": 0
+    },
+    "experiments/holdout-inference-50": {
+      "distinct_layouts_modulo_symmetries": 100,
+      "overlapping_layouts": 0
+    },
+    "experiments/holdout-joint-8192": {
+      "distinct_layouts_modulo_symmetries": 100,
+      "overlapping_layouts": 0
+    }
+  }
+}

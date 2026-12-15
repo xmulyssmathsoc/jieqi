@@ -1,0 +1,6 @@
+{
+  "seed": 10105376865851159787,
+  "seed_decimal_sha256": "941b08be72882131ca0b27f14add34bcc9e0a6897e132501be7664ddb23e70d0",
+  "pairs": 100,
+  "method": "One secrets.randbits(64) draw after both completed development batches"
+}

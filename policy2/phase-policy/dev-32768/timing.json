@@ -1,0 +1,62 @@
+{
+  "baseline": {
+    "response_ms": {
+      "count": 2585,
+      "mean": 29.33,
+      "p50": 28.1,
+      "p95": 43.65,
+      "max": 620.63
+    },
+    "last_info_ms": {
+      "count": 2585,
+      "mean": 19.77,
+      "p50": 19,
+      "p95": 34,
+      "max": 114
+    },
+    "last_info_nodes": {
+      "count": 2585,
+      "mean": 23366.97,
+      "p50": 24600,
+      "p95": 32617,
+      "max": 34224
+    },
+    "last_info_depth": {
+      "count": 2585,
+      "mean": 16.01,
+      "p50": 11,
+      "p95": 36,
+      "max": 111
+    }
+  },
+  "candidate": {
+    "response_ms": {
+      "count": 2583,
+      "mean": 30.48,
+      "p50": 29.71,
+      "p95": 46.05,
+      "max": 155.39
+    },
+    "last_info_ms": {
+      "count": 2583,
+      "mean": 29.27,
+      "p50": 29,
+      "p95": 44,
+      "max": 154
+    },
+    "last_info_nodes": {
+      "count": 2583,
+      "mean": 32265.47,
+      "p50": 33391,
+      "p95": 33903,
+      "max": 35045
+    },
+    "last_info_depth": {
+      "count": 2583,
+      "mean": 15.39,
+      "p50": 11,
+      "p95": 31,
+      "max": 111
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "independent development",
+  "pairs": 32,
+  "seed": 3604297038,
+  "nodes": 8192,
+  "jobs": 1,
+  "threads": 1,
+  "hash_mib": 16,
+  "score": "wins / all games",
+  "compared_deals": {
+    "new_public": 1550,
+    "old_public": 500,
+    "prior_arena_and_training": 3022
+  },
+  "overlaps": {
+    "new_public": [],
+    "old_public": [],
+    "previous_matches_and_training": []
+  },
+  "sha256": {
+    ".cache/policy2/engine": "214616c42ed73777e1e0ef6c178551f81502bdb21c1aadd6b5d3316686f69c2c",
+    ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+    "arena/build/libjieqi_rules.so": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+    "arena/match.py": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+    "policy2/weights.json": "0ea335dd8afea072ad6f528b9e0f3e61004ad9062178b7968d8e71d41922e600",
+    "policy2/context.h": "ad3cfa82821f5c05c8f809b8e1d6943726d81db50acec06a98ee976273bc18f2"
+  }
+}

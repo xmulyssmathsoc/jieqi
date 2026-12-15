@@ -45,7 +45,7 @@ def main():
                 overlaps=overlap,sha256={str(f.relative_to(ROOT)):sha(f) for f in tracked})
     (a.out/'design.json').write_text(json.dumps(design,indent=2)+'\n')
     cmd=[sys.executable,ROOT/'arena/match.py','--candidate',bin,'--candidate-option',f'EvalFile={net}',
-         '--baseline',base,'--baseline-option',f'EvalFile={net}','--nodes','8192','--threads','1','--hash','16','--jobs','1',
+         '--baseline',base,'--baseline-option',f'EvalFile={net}','--nodes','8192','--hash','16','--jobs','1',
          '--pairs','32','--seed',str(a.seed),'--out',a.out]
     with (a.out/'run.log').open('w') as log: subprocess.run(cmd,cwd=ROOT,stdout=log,stderr=subprocess.STDOUT,check=True)
     for tool,file in [('arena/audit.py','replay.log'),('research/summarize.py','paired.json'),('arena/timing.py','timing.json')]:

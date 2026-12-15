@@ -1,0 +1,268 @@
+{
+  "protocol_sha256": "4ad5f02f9d218db1ba30ff52eaff11fded4c9728e21557246d4011e35b1f180b",
+  "verified_frozen_files": {
+    ".cache/quiet-policy/engine": "00dac8c68b7ce811254834ea8ff1591f242d01a6d629cae80c7ed8b4d8e4c5ad",
+    ".cache/policy2/engine": "214616c42ed73777e1e0ef6c178551f81502bdb21c1aadd6b5d3316686f69c2c",
+    ".cache/AB-JChess-20261127/abjchess-android-x86_64": "d8fe404465f096f58087323e6a0182b509d321c5b9bc2df0709cba76c689d60d",
+    ".cache/AB-JChess-20261127/abjchess-20261127.nnue": "26f4fc895f20f2fd76a0965118782298246fbe0ba70b996badb1b58cffeb6040",
+    "arena/build/libjieqi_rules.so": "61c355227f7fcceaab7ae624ca898ea38ec61da5bebb0ef6dcbff2f5ca30062c",
+    "arena/match.py": "a07d262f7d0960419af7ee0c28d6830fbc8e399b841f3b8e0c9c6d1769806ba6",
+    "arena/audit.py": "95886e43fcfaaef51a9dde07f27f69ef4ae329ed69a9749bcacd4286d1dba137",
+    "arena/timing.py": "0f1f2ab93f542e8252579d404bec84229ce5c0c55f8a4386f515886c82a0dac1",
+    "model/policy/order.json": "b67fd0f8a82ec912d1ba2886be0e6e46a5a5f2e140febe0030177e80c64678b6",
+    "policy2/weights.json": "0ea335dd8afea072ad6f528b9e0f3e61004ad9062178b7968d8e71d41922e600",
+    "policy2/context.h": "ad3cfa82821f5c05c8f809b8e1d6943726d81db50acec06a98ee976273bc18f2",
+    "policy2/study.py": "dcabda3d4e11fe8442410c2a23ab8485d424f5549fd682a4650620cdbb6860e2"
+  },
+  "distinct_deals_per_arm": 32,
+  "arms": {
+    "v1": {
+      "games_sha256": "bd11693305d5c8c14b2c31ed0c45ef0a42f3bcb03427fa16f850222ee86e137f",
+      "manifest_sha256": "c10a2c14fe2084f4d38eaddd14e539fd6f95d7351475141a3e18efa129617294",
+      "replay": "64 games, 32 complete colour-swapped pairs replayed",
+      "paired": {
+        "played": 64,
+        "planned": 64,
+        "valid_complete_pairs": 32,
+        "complete": true,
+        "wins": 35,
+        "draws": 2,
+        "losses": 27,
+        "technical": 0,
+        "by_candidate_color": {
+          "red": {
+            "wins": 17,
+            "losses": 14,
+            "draws": 1
+          },
+          "black": {
+            "wins": 18,
+            "losses": 13,
+            "draws": 1
+          }
+        },
+        "median_response_ms": {
+          "candidate": 56.91,
+          "baseline": 55.58
+        },
+        "win_rate": 0.546875,
+        "score_rate": 0.5625,
+        "paired_bootstrap_95": [
+          0.421875,
+          0.65625
+        ]
+      },
+      "resources": {
+        "candidate": {
+          "moves": 2831,
+          "commanded_node_budget_sum": 185532416,
+          "response_ms": {
+            "count": 2831,
+            "mean": 57.29,
+            "p50": 56.91,
+            "p95": 87.89,
+            "max": 153.9,
+            "missing": 0,
+            "sum": 162188.23
+          },
+          "last_info_ms": {
+            "count": 2831,
+            "mean": 56.23,
+            "p50": 56,
+            "p95": 86,
+            "max": 153,
+            "missing": 0,
+            "sum": 159192
+          },
+          "last_info_nodes": {
+            "count": 2831,
+            "mean": 63742.27,
+            "p50": 66252,
+            "p95": 66667,
+            "max": 67432,
+            "missing": 0,
+            "sum": 180454365
+          },
+          "last_info_depth": {
+            "count": 2831,
+            "mean": 17.01,
+            "p50": 12,
+            "p95": 37,
+            "max": 111,
+            "missing": 0,
+            "sum": 48169
+          }
+        },
+        "baseline": {
+          "moves": 2828,
+          "commanded_node_budget_sum": 185335808,
+          "response_ms": {
+            "count": 2828,
+            "mean": 55.95,
+            "p50": 55.58,
+            "p95": 86.19,
+            "max": 172.43,
+            "missing": 0,
+            "sum": 158218.56
+          },
+          "last_info_ms": {
+            "count": 2828,
+            "mean": 38.96,
+            "p50": 38.0,
+            "p95": 68,
+            "max": 142,
+            "missing": 0,
+            "sum": 110167
+          },
+          "last_info_nodes": {
+            "count": 2828,
+            "mean": 45795.29,
+            "p50": 48386.0,
+            "p95": 64816,
+            "max": 66738,
+            "missing": 0,
+            "sum": 129509084
+          },
+          "last_info_depth": {
+            "count": 2828,
+            "mean": 17.97,
+            "p50": 13.0,
+            "p95": 55,
+            "max": 111,
+            "missing": 0,
+            "sum": 50818
+          }
+        }
+      }
+    },
+    "v2": {
+      "games_sha256": "a8e2db5233a97fcb58c893e0f8e3020aa4f2aec741ade2af7461803db8ba22f2",
+      "manifest_sha256": "0e318d52ae1c3be70b26c4ed372091cdbfeb747ece9a9214e2ff117ccb8e251c",
+      "replay": "64 games, 32 complete colour-swapped pairs replayed",
+      "paired": {
+        "played": 64,
+        "planned": 64,
+        "valid_complete_pairs": 32,
+        "complete": true,
+        "wins": 27,
+        "draws": 3,
+        "losses": 34,
+        "technical": 0,
+        "by_candidate_color": {
+          "red": {
+            "losses": 17,
+            "wins": 12,
+            "draws": 3
+          },
+          "black": {
+            "wins": 15,
+            "losses": 17
+          }
+        },
+        "median_response_ms": {
+          "candidate": 76.92,
+          "baseline": 54.07
+        },
+        "win_rate": 0.421875,
+        "score_rate": 0.4453125,
+        "paired_bootstrap_95": [
+          0.3125,
+          0.53125
+        ]
+      },
+      "resources": {
+        "candidate": {
+          "moves": 2523,
+          "commanded_node_budget_sum": 165347328,
+          "response_ms": {
+            "count": 2523,
+            "mean": 77.03,
+            "p50": 76.92,
+            "p95": 117.52,
+            "max": 209.0,
+            "missing": 0,
+            "sum": 194334.44
+          },
+          "last_info_ms": {
+            "count": 2523,
+            "mean": 76.0,
+            "p50": 76,
+            "p95": 116,
+            "max": 208,
+            "missing": 0,
+            "sum": 191755
+          },
+          "last_info_nodes": {
+            "count": 2523,
+            "mean": 63492.05,
+            "p50": 66154,
+            "p95": 66659,
+            "max": 67479,
+            "missing": 0,
+            "sum": 160190445
+          },
+          "last_info_depth": {
+            "count": 2523,
+            "mean": 17.03,
+            "p50": 12,
+            "p95": 54,
+            "max": 111,
+            "missing": 0,
+            "sum": 42974
+          }
+        },
+        "baseline": {
+          "moves": 2524,
+          "commanded_node_budget_sum": 165412864,
+          "response_ms": {
+            "count": 2524,
+            "mean": 53.49,
+            "p50": 54.07,
+            "p95": 76.48,
+            "max": 138.56,
+            "missing": 0,
+            "sum": 135020.78
+          },
+          "last_info_ms": {
+            "count": 2524,
+            "mean": 37.43,
+            "p50": 37.0,
+            "p95": 63,
+            "max": 120,
+            "missing": 0,
+            "sum": 94473
+          },
+          "last_info_nodes": {
+            "count": 2524,
+            "mean": 45775.33,
+            "p50": 48128.0,
+            "p95": 64756,
+            "max": 66738,
+            "missing": 0,
+            "sum": 115536936
+          },
+          "last_info_depth": {
+            "count": 2524,
+            "mean": 17.88,
+            "p50": 13.0,
+            "p95": 60,
+            "max": 111,
+            "missing": 0,
+            "sum": 45122
+          }
+        }
+      }
+    }
+  },
+  "paired_v2_minus_v1": {
+    "v2_minus_v1_wins": -8,
+    "v2_minus_v1_win_rate": -0.125,
+    "paired_95": [
+      -0.265625,
+      0.015625
+    ]
+  },
+  "passes_strict_win_rate_gate": [],
+  "selected": null,
+  "counters": "Each UCI counter is the last info before bestmove. Response times are measured by the referee."
+}

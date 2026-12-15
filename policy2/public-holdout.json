@@ -1,0 +1,989 @@
+{
+  "purpose": "Post-freeze diagnostic on external teacher choices. No official match histories, fitting or model selection.",
+  "public_key": "Exact visible 90-square occupancy and side to move; excludes deal id, action, private captured identities, move counters and history.",
+  "unseen_public": "Held board absent among all accepted fit+inner examples across every source and teacher, independently of the label.",
+  "unseen_all_training_plies_either_mirror": "Held board and horizontal reflection both absent from every raw fit+inner position, including captures, forced moves and examples discarded during extraction.",
+  "ply12": "Zero-based pre-move ply >=12, i.e. at least 12 completed half moves.",
+  "prior_model_sha256": "b67fd0f8a82ec912d1ba2886be0e6e46a5a5f2e140febe0030177e80c64678b6",
+  "evaluated_weights_sha256": "0ea335dd8afea072ad6f528b9e0f3e61004ad9062178b7968d8e71d41922e600",
+  "choices_sha256": "c57fd6e8bb478cb27b329269305e57038514dc7885f5a573543357be491c9e86",
+  "source_manifest_sha256": "c79c3a6b4a397f38d42579d4ae282d497bc13e5fad5ccdc6fc7fa4bb49817d8a",
+  "matched_packed_headers": 162775,
+  "matched_extraction_tiers": [
+    {
+      "source": "longclock/c300t8-v015g-abjchess",
+      "player": "v015g",
+      "weight": 100,
+      "subsample_threshold": 256,
+      "recorded_quiet": 3073,
+      "positions": 2947,
+      "choices": 100193,
+      "duplicate": 11
+    },
+    {
+      "source": "longclock/c300t8-v015g-abjchess",
+      "player": "abjchess",
+      "weight": 80,
+      "subsample_threshold": 256,
+      "recorded_quiet": 3307,
+      "duplicate": 46,
+      "positions": 3108,
+      "choices": 95524
+    },
+    {
+      "source": "exploiter/xpl-xpl1-e2-r5",
+      "player": "champ",
+      "weight": 75,
+      "subsample_threshold": 128,
+      "recorded_quiet": 34960,
+      "positions": 16858,
+      "choices": 536762,
+      "duplicate": 66
+    },
+    {
+      "source": "exploiter/xpl-xpl1-e2-r5",
+      "player": "x",
+      "weight": 55,
+      "subsample_threshold": 128,
+      "recorded_quiet": 35246,
+      "duplicate": 977,
+      "positions": 15837,
+      "choices": 502933
+    },
+    {
+      "source": "exploiter/xpl-xpl1-e1-r5",
+      "player": "champ",
+      "weight": 42,
+      "subsample_threshold": 80,
+      "recorded_quiet": 31734,
+      "positions": 9235,
+      "choices": 292321,
+      "duplicate": 322
+    },
+    {
+      "source": "exploiter/xpl-xpl1-sel-r5",
+      "player": "champ",
+      "weight": 42,
+      "subsample_threshold": 80,
+      "recorded_quiet": 63894,
+      "positions": 19317,
+      "choices": 615558,
+      "duplicate": 49
+    },
+    {
+      "source": "exploiter/xpl-xpl1-sel-r4",
+      "player": "champ",
+      "weight": 42,
+      "subsample_threshold": 80,
+      "recorded_quiet": 62840,
+      "positions": 16246,
+      "choices": 496952,
+      "duplicate": 2547
+    },
+    {
+      "source": "exploiter/xpl-xpl1-sel-r6",
+      "player": "champ",
+      "weight": 42,
+      "subsample_threshold": 80,
+      "recorded_quiet": 64519,
+      "positions": 17501,
+      "choices": 544301,
+      "duplicate": 1797
+    },
+    {
+      "source": "exploiter/xpl-xpl1-e1-r5",
+      "player": "x",
+      "weight": 28,
+      "subsample_threshold": 80,
+      "recorded_quiet": 31806,
+      "positions": 9336,
+      "choices": 299330,
+      "duplicate": 256
+    },
+    {
+      "source": "exploiter/xpl-xpl1-sel-r5",
+      "player": "x",
+      "weight": 28,
+      "subsample_threshold": 80,
+      "recorded_quiet": 64074,
+      "positions": 18675,
+      "choices": 596485,
+      "duplicate": 592
+    },
+    {
+      "source": "exploiter/xpl-xpl1-sel-r4",
+      "player": "x",
+      "weight": 28,
+      "subsample_threshold": 80,
+      "recorded_quiet": 63176,
+      "duplicate": 2322,
+      "positions": 16507,
+      "choices": 509738
+    },
+    {
+      "source": "exploiter/xpl-xpl1-sel-r6",
+      "player": "x",
+      "weight": 28,
+      "subsample_threshold": 80,
+      "recorded_quiet": 64920,
+      "duplicate": 2194,
+      "positions": 17208,
+      "choices": 526461
+    }
+  ],
+  "training_accepted_distinct_public_boards": 130906,
+  "all_raw_training_distinct_mirror_board_keys": 495055,
+  "teacher_order": [
+    "300s JQE",
+    "300s historical AB",
+    "10s JQE it014",
+    "10s JQE xpl-r5",
+    "5000-node JQE it014",
+    "5000-node JQE xpl"
+  ],
+  "teacher_mass": [
+    0.19,
+    0.11,
+    0.22,
+    0.13,
+    0.22,
+    0.13
+  ],
+  "top1_note": "A tied highest score counts as top1, matching train.Corpus.evaluate. NLL is natural logarithmic loss.",
+  "results": {
+    "all_held": {
+      "rows": 26673,
+      "distinct_exact_public_boards": 25884,
+      "distinct_held_deals": 252,
+      "mask_sha256": "9b078dd7c1c21ab9a0f2c963c00b3b514a34b7875fcd0ee8bc7812371fe9d4af",
+      "family_sample_weight_per_row": [
+        0.000553935860058309,
+        0.0002997275204359673,
+        6.995230524642289e-05,
+        4.429301533219762e-05,
+        2.2092789716810606e-05,
+        1.309823677581864e-05
+      ],
+      "v1": {
+        "equal_group": {
+          "groups": 26673,
+          "choices": 839152,
+          "nll": 2.910171662046213,
+          "top1_including_ties": 0.148877141678851,
+          "mrr": 0.3177987662695433
+        },
+        "quality_weighted": {
+          "groups": 26673,
+          "choices": 839152,
+          "nll": 2.9252711504514775,
+          "top1_including_ties": 0.15039627519698523,
+          "mrr": 0.3158303275958403
+        },
+        "by_teacher": [
+          {
+            "groups": 343,
+            "choices": 12052,
+            "nll": 2.9407336722174944,
+            "top1_including_ties": 0.1690962099125364,
+            "mrr": 0.3214123147671162
+          },
+          {
+            "groups": 367,
+            "choices": 10804,
+            "nll": 2.9324495712955865,
+            "top1_including_ties": 0.13079019073569484,
+            "mrr": 0.30305472390553856
+          },
+          {
+            "groups": 3145,
+            "choices": 100024,
+            "nll": 2.94326941011834,
+            "top1_including_ties": 0.15166931637519881,
+            "mrr": 0.31595514991436247
+          },
+          {
+            "groups": 2935,
+            "choices": 92971,
+            "nll": 2.944898565674534,
+            "top1_including_ties": 0.13526405451448043,
+            "mrr": 0.3042196321518845
+          },
+          {
+            "groups": 9958,
+            "choices": 313343,
+            "nll": 2.887719119141382,
+            "top1_including_ties": 0.15354488853183348,
+            "mrr": 0.323214789643862
+          },
+          {
+            "groups": 9925,
+            "choices": 309958,
+            "nll": 2.910061614713911,
+            "top1_including_ties": 0.14730478589420656,
+            "mrr": 0.317384840599404
+          }
+        ]
+      },
+      "frozen_model": {
+        "equal_group": {
+          "groups": 26673,
+          "choices": 839152,
+          "nll": 2.5826916591195745,
+          "top1_including_ties": 0.2660368162561375,
+          "mrr": 0.42967583172096846
+        },
+        "quality_weighted": {
+          "groups": 26673,
+          "choices": 839152,
+          "nll": 2.5941861960716763,
+          "top1_including_ties": 0.27130439132159767,
+          "mrr": 0.43259491469803635
+        },
+        "by_teacher": [
+          {
+            "groups": 343,
+            "choices": 12052,
+            "nll": 2.6515249737266418,
+            "top1_including_ties": 0.29446064139941686,
+            "mrr": 0.4450387473986931
+          },
+          {
+            "groups": 367,
+            "choices": 10804,
+            "nll": 2.4726967855637163,
+            "top1_including_ties": 0.2806539509536784,
+            "mrr": 0.450780912653095
+          },
+          {
+            "groups": 3145,
+            "choices": 100024,
+            "nll": 2.610151512322779,
+            "top1_including_ties": 0.2680445151033389,
+            "mrr": 0.4273129599230612
+          },
+          {
+            "groups": 2935,
+            "choices": 92971,
+            "nll": 2.672768934663929,
+            "top1_including_ties": 0.2327086882453152,
+            "mrr": 0.3987953648066742
+          },
+          {
+            "groups": 9958,
+            "choices": 313343,
+            "nll": 2.5507490888584465,
+            "top1_including_ties": 0.2788712592890136,
+            "mrr": 0.441944229335014
+          },
+          {
+            "groups": 9925,
+            "choices": 309958,
+            "nll": 2.581090083734024,
+            "top1_including_ties": 0.26085642317380325,
+            "mrr": 0.42593594799076556
+          }
+        ]
+      },
+      "quality_weighted_delta": {
+        "nll": -0.3310849543798011,
+        "top1_including_ties": 0.12090811612461244,
+        "mrr": 0.11676458710219606
+      }
+    },
+    "ply12": {
+      "rows": 23582,
+      "distinct_exact_public_boards": 23535,
+      "distinct_held_deals": 252,
+      "mask_sha256": "3bb492e9d73f3848f5787bb45c26e9a259518b16f37fd5e51118850ebaa16052",
+      "family_sample_weight_per_row": [
+        0.0006666666666666666,
+        0.0003559870550161812,
+        8.148148148148148e-05,
+        4.927975739196361e-05,
+        2.501705708437571e-05,
+        1.4679313459801265e-05
+      ],
+      "v1": {
+        "equal_group": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.9462299069779108,
+          "top1_including_ties": 0.13629039097616813,
+          "mrr": 0.30295591036172465
+        },
+        "quality_weighted": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.97897190357944,
+          "top1_including_ties": 0.12970118451017557,
+          "mrr": 0.2927039830941046
+        },
+        "by_teacher": [
+          {
+            "groups": 285,
+            "choices": 9566,
+            "nll": 3.0276793378094577,
+            "top1_including_ties": 0.1263157894736842,
+            "mrr": 0.27722180227249293
+          },
+          {
+            "groups": 309,
+            "choices": 8344,
+            "nll": 2.994688917882333,
+            "top1_including_ties": 0.11650485436893206,
+            "mrr": 0.28508507911957987
+          },
+          {
+            "groups": 2700,
+            "choices": 81083,
+            "nll": 3.0116266576127373,
+            "top1_including_ties": 0.12259259259259261,
+            "mrr": 0.2852648665018602
+          },
+          {
+            "groups": 2638,
+            "choices": 79804,
+            "nll": 2.9821656778219423,
+            "top1_including_ties": 0.12850644427596664,
+            "mrr": 0.29164800291104276
+          },
+          {
+            "groups": 8794,
+            "choices": 264709,
+            "nll": 2.9178640675771392,
+            "top1_including_ties": 0.1421423697975893,
+            "mrr": 0.30996968853502505
+          },
+          {
+            "groups": 8856,
+            "choices": 264331,
+            "nll": 2.9394426982305237,
+            "top1_including_ties": 0.1379855465221319,
+            "mrr": 0.30620491902022784
+          }
+        ]
+      },
+      "frozen_model": {
+        "equal_group": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.6205972515283005,
+          "top1_including_ties": 0.2488762615554234,
+          "mrr": 0.4135210682259537
+        },
+        "quality_weighted": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.6409485733352787,
+          "top1_including_ties": 0.24607821258385504,
+          "mrr": 0.40982644182432715
+        },
+        "by_teacher": [
+          {
+            "groups": 285,
+            "choices": 9566,
+            "nll": 2.6944563215683193,
+            "top1_including_ties": 0.25263157894736843,
+            "mrr": 0.4113615273646073
+          },
+          {
+            "groups": 309,
+            "choices": 8344,
+            "nll": 2.5198583990120653,
+            "top1_including_ties": 0.2621359223300972,
+            "mrr": 0.4314594867008816
+          },
+          {
+            "groups": 2700,
+            "choices": 81083,
+            "nll": 2.686004310073219,
+            "top1_including_ties": 0.23037037037037048,
+            "mrr": 0.39319291874299916
+          },
+          {
+            "groups": 2638,
+            "choices": 79804,
+            "nll": 2.7220281960551738,
+            "top1_including_ties": 0.2168309325246399,
+            "mrr": 0.3820204172540378
+          },
+          {
+            "groups": 8794,
+            "choices": 264709,
+            "nll": 2.5787539367391377,
+            "top1_including_ties": 0.2639299522401642,
+            "mrr": 0.4284429411617239
+          },
+          {
+            "groups": 8856,
+            "choices": 264331,
+            "nll": 2.61313052738523,
+            "top1_including_ties": 0.24853206865401992,
+            "mrr": 0.41372818973761716
+          }
+        ]
+      },
+      "quality_weighted_delta": {
+        "nll": -0.33802333024416154,
+        "top1_including_ties": 0.11637702807367947,
+        "mrr": 0.11712245873022253
+      }
+    },
+    "unseen_public": {
+      "rows": 25629,
+      "distinct_exact_public_boards": 25479,
+      "distinct_held_deals": 252,
+      "mask_sha256": "752f6767ab7d7d80a1f22b89da5c41cb065687eba8dd180b3020d46cb6b68e1d",
+      "family_sample_weight_per_row": [
+        0.0005864197530864197,
+        0.0003107344632768362,
+        7.434944237918216e-05,
+        4.524886877828054e-05,
+        2.3075309418921754e-05,
+        1.356285863328117e-05
+      ],
+      "v1": {
+        "equal_group": {
+          "groups": 25629,
+          "choices": 793972,
+          "nll": 2.926795560619484,
+          "top1_including_ties": 0.13773459752623982,
+          "mrr": 0.30767135810418234
+        },
+        "quality_weighted": {
+          "groups": 25629,
+          "choices": 793972,
+          "nll": 2.9477246579907863,
+          "top1_including_ties": 0.13460711289235688,
+          "mrr": 0.3017875975139632
+        },
+        "by_teacher": [
+          {
+            "groups": 324,
+            "choices": 11255,
+            "nll": 2.9673318406319504,
+            "top1_including_ties": 0.1450617283950617,
+            "mrr": 0.3009436218794147
+          },
+          {
+            "groups": 354,
+            "choices": 10244,
+            "nll": 2.9587620687637957,
+            "top1_including_ties": 0.11581920903954802,
+            "mrr": 0.28960758099811484
+          },
+          {
+            "groups": 2959,
+            "choices": 92017,
+            "nll": 2.9818829816865398,
+            "top1_including_ties": 0.12571814802298073,
+            "mrr": 0.29304749079795794
+          },
+          {
+            "groups": 2873,
+            "choices": 90219,
+            "nll": 2.9533527952781347,
+            "top1_including_ties": 0.13261399234249913,
+            "mrr": 0.3008676729040707
+          },
+          {
+            "groups": 9534,
+            "choices": 295095,
+            "nll": 2.901616336088911,
+            "top1_including_ties": 0.14264736731697086,
+            "mrr": 0.31334945629836014
+          },
+          {
+            "groups": 9585,
+            "choices": 295142,
+            "nll": 2.9243235954609674,
+            "top1_including_ties": 0.13865414710485136,
+            "mrr": 0.30947192006432733
+          }
+        ]
+      },
+      "frozen_model": {
+        "equal_group": {
+          "groups": 25629,
+          "choices": 793972,
+          "nll": 2.5971470048153833,
+          "top1_including_ties": 0.2545553864762564,
+          "mrr": 0.42059124704699535
+        },
+        "quality_weighted": {
+          "groups": 25629,
+          "choices": 793972,
+          "nll": 2.611234422808379,
+          "top1_including_ties": 0.2562961149817967,
+          "mrr": 0.42084235608373455
+        },
+        "by_teacher": [
+          {
+            "groups": 324,
+            "choices": 11255,
+            "nll": 2.660659129902596,
+            "top1_including_ties": 0.27469135802469136,
+            "mrr": 0.43101414430682883
+          },
+          {
+            "groups": 354,
+            "choices": 10244,
+            "nll": 2.495059197917135,
+            "top1_including_ties": 0.2683615819209039,
+            "mrr": 0.4407813416488303
+          },
+          {
+            "groups": 2959,
+            "choices": 92017,
+            "nll": 2.6466679971687186,
+            "top1_including_ties": 0.2412977357215276,
+            "mrr": 0.405684414135007
+          },
+          {
+            "groups": 2873,
+            "choices": 90219,
+            "nll": 2.6793295585265913,
+            "top1_including_ties": 0.2304211625478595,
+            "mrr": 0.39588059127456143
+          },
+          {
+            "groups": 9534,
+            "choices": 295095,
+            "nll": 2.56020981355997,
+            "top1_including_ties": 0.267044262638976,
+            "mrr": 0.4329777186800362
+          },
+          {
+            "groups": 9585,
+            "choices": 295142,
+            "nll": 2.5955901183633276,
+            "top1_including_ties": 0.2522691705790301,
+            "mrr": 0.41918134614662994
+          }
+        ]
+      },
+      "quality_weighted_delta": {
+        "nll": -0.3364902351824073,
+        "top1_including_ties": 0.12168900208943983,
+        "mrr": 0.11905475856977132
+      }
+    },
+    "unseen_public_ply12": {
+      "rows": 23582,
+      "distinct_exact_public_boards": 23535,
+      "distinct_held_deals": 252,
+      "mask_sha256": "3bb492e9d73f3848f5787bb45c26e9a259518b16f37fd5e51118850ebaa16052",
+      "family_sample_weight_per_row": [
+        0.0006666666666666666,
+        0.0003559870550161812,
+        8.148148148148148e-05,
+        4.927975739196361e-05,
+        2.501705708437571e-05,
+        1.4679313459801265e-05
+      ],
+      "v1": {
+        "equal_group": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.9462299069779108,
+          "top1_including_ties": 0.13629039097616813,
+          "mrr": 0.30295591036172465
+        },
+        "quality_weighted": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.97897190357944,
+          "top1_including_ties": 0.12970118451017557,
+          "mrr": 0.2927039830941046
+        },
+        "by_teacher": [
+          {
+            "groups": 285,
+            "choices": 9566,
+            "nll": 3.0276793378094577,
+            "top1_including_ties": 0.1263157894736842,
+            "mrr": 0.27722180227249293
+          },
+          {
+            "groups": 309,
+            "choices": 8344,
+            "nll": 2.994688917882333,
+            "top1_including_ties": 0.11650485436893206,
+            "mrr": 0.28508507911957987
+          },
+          {
+            "groups": 2700,
+            "choices": 81083,
+            "nll": 3.0116266576127373,
+            "top1_including_ties": 0.12259259259259261,
+            "mrr": 0.2852648665018602
+          },
+          {
+            "groups": 2638,
+            "choices": 79804,
+            "nll": 2.9821656778219423,
+            "top1_including_ties": 0.12850644427596664,
+            "mrr": 0.29164800291104276
+          },
+          {
+            "groups": 8794,
+            "choices": 264709,
+            "nll": 2.9178640675771392,
+            "top1_including_ties": 0.1421423697975893,
+            "mrr": 0.30996968853502505
+          },
+          {
+            "groups": 8856,
+            "choices": 264331,
+            "nll": 2.9394426982305237,
+            "top1_including_ties": 0.1379855465221319,
+            "mrr": 0.30620491902022784
+          }
+        ]
+      },
+      "frozen_model": {
+        "equal_group": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.6205972515283005,
+          "top1_including_ties": 0.2488762615554234,
+          "mrr": 0.4135210682259537
+        },
+        "quality_weighted": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.6409485733352787,
+          "top1_including_ties": 0.24607821258385504,
+          "mrr": 0.40982644182432715
+        },
+        "by_teacher": [
+          {
+            "groups": 285,
+            "choices": 9566,
+            "nll": 2.6944563215683193,
+            "top1_including_ties": 0.25263157894736843,
+            "mrr": 0.4113615273646073
+          },
+          {
+            "groups": 309,
+            "choices": 8344,
+            "nll": 2.5198583990120653,
+            "top1_including_ties": 0.2621359223300972,
+            "mrr": 0.4314594867008816
+          },
+          {
+            "groups": 2700,
+            "choices": 81083,
+            "nll": 2.686004310073219,
+            "top1_including_ties": 0.23037037037037048,
+            "mrr": 0.39319291874299916
+          },
+          {
+            "groups": 2638,
+            "choices": 79804,
+            "nll": 2.7220281960551738,
+            "top1_including_ties": 0.2168309325246399,
+            "mrr": 0.3820204172540378
+          },
+          {
+            "groups": 8794,
+            "choices": 264709,
+            "nll": 2.5787539367391377,
+            "top1_including_ties": 0.2639299522401642,
+            "mrr": 0.4284429411617239
+          },
+          {
+            "groups": 8856,
+            "choices": 264331,
+            "nll": 2.61313052738523,
+            "top1_including_ties": 0.24853206865401992,
+            "mrr": 0.41372818973761716
+          }
+        ]
+      },
+      "quality_weighted_delta": {
+        "nll": -0.33802333024416154,
+        "top1_including_ties": 0.11637702807367947,
+        "mrr": 0.11712245873022253
+      }
+    },
+    "unseen_all_training_plies_either_mirror": {
+      "rows": 25401,
+      "distinct_exact_public_boards": 25284,
+      "distinct_held_deals": 252,
+      "mask_sha256": "5ee97c1169477e240db67598b5ea206d44556d729c068bd4cd130a7485bb78b5",
+      "family_sample_weight_per_row": [
+        0.0005900621118012422,
+        0.0003151862464183381,
+        7.495741056218057e-05,
+        4.5406915822563746e-05,
+        2.3297680821772742e-05,
+        1.370007376962799e-05
+      ],
+      "v1": {
+        "equal_group": {
+          "groups": 25401,
+          "choices": 784487,
+          "nll": 2.930077418231469,
+          "top1_including_ties": 0.13739616550529504,
+          "mrr": 0.30690093298116844
+        },
+        "quality_weighted": {
+          "groups": 25401,
+          "choices": 784487,
+          "nll": 2.9518438443355635,
+          "top1_including_ties": 0.1338345374601568,
+          "mrr": 0.3006863635855888
+        },
+        "by_teacher": [
+          {
+            "groups": 322,
+            "choices": 11208,
+            "nll": 2.9739759032511457,
+            "top1_including_ties": 0.1428571428571428,
+            "mrr": 0.2986720501726615
+          },
+          {
+            "groups": 349,
+            "choices": 10004,
+            "nll": 2.964763353736944,
+            "top1_including_ties": 0.11461318051575928,
+            "mrr": 0.2880499054632263
+          },
+          {
+            "groups": 2935,
+            "choices": 91000,
+            "nll": 2.9854971634243137,
+            "top1_including_ties": 0.1253833049403748,
+            "mrr": 0.29230028442758693
+          },
+          {
+            "groups": 2863,
+            "choices": 89769,
+            "nll": 2.954959824428447,
+            "top1_including_ties": 0.1323786238211666,
+            "mrr": 0.30035509387956894
+          },
+          {
+            "groups": 9443,
+            "choices": 291499,
+            "nll": 2.9052191100989377,
+            "top1_including_ties": 0.14222175156200353,
+            "mrr": 0.3125873564359577
+          },
+          {
+            "groups": 9489,
+            "choices": 291007,
+            "nll": 2.927400741968958,
+            "top1_including_ties": 0.13847613025608596,
+            "mrr": 0.3087057019807625
+          }
+        ]
+      },
+      "frozen_model": {
+        "equal_group": {
+          "groups": 25401,
+          "choices": 784487,
+          "nll": 2.6011910466752157,
+          "top1_including_ties": 0.25388764221881044,
+          "mrr": 0.41964956811465637
+        },
+        "quality_weighted": {
+          "groups": 25401,
+          "choices": 784487,
+          "nll": 2.615318566680939,
+          "top1_including_ties": 0.25563054840386884,
+          "mrr": 0.4199704586487958
+        },
+        "by_teacher": [
+          {
+            "groups": 322,
+            "choices": 11208,
+            "nll": 2.666255269989776,
+            "top1_including_ties": 0.2732919254658384,
+            "mrr": 0.4295504640437242
+          },
+          {
+            "groups": 349,
+            "choices": 10004,
+            "nll": 2.4975103243938936,
+            "top1_including_ties": 0.2693409742120343,
+            "mrr": 0.4409119243849643
+          },
+          {
+            "groups": 2935,
+            "choices": 91000,
+            "nll": 2.651540315727089,
+            "top1_including_ties": 0.24020442930153324,
+            "mrr": 0.40472767869882154
+          },
+          {
+            "groups": 2863,
+            "choices": 89769,
+            "nll": 2.680930053878709,
+            "top1_including_ties": 0.23017813482361157,
+            "mrr": 0.3954498215734257
+          },
+          {
+            "groups": 9443,
+            "choices": 291499,
+            "nll": 2.5644564847625677,
+            "top1_including_ties": 0.2663348512125382,
+            "mrr": 0.43207129910093744
+          },
+          {
+            "groups": 9489,
+            "choices": 291007,
+            "nll": 2.5997209737507028,
+            "top1_including_ties": 0.2516598166297817,
+            "mrr": 0.41808697598188094
+          }
+        ]
+      },
+      "quality_weighted_delta": {
+        "nll": -0.3365252776546246,
+        "top1_including_ties": 0.12179601094371204,
+        "mrr": 0.11928409506320697
+      }
+    },
+    "unseen_all_training_plies_either_mirror_ply12": {
+      "rows": 23582,
+      "distinct_exact_public_boards": 23535,
+      "distinct_held_deals": 252,
+      "mask_sha256": "3bb492e9d73f3848f5787bb45c26e9a259518b16f37fd5e51118850ebaa16052",
+      "family_sample_weight_per_row": [
+        0.0006666666666666666,
+        0.0003559870550161812,
+        8.148148148148148e-05,
+        4.927975739196361e-05,
+        2.501705708437571e-05,
+        1.4679313459801265e-05
+      ],
+      "v1": {
+        "equal_group": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.9462299069779108,
+          "top1_including_ties": 0.13629039097616813,
+          "mrr": 0.30295591036172465
+        },
+        "quality_weighted": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.97897190357944,
+          "top1_including_ties": 0.12970118451017557,
+          "mrr": 0.2927039830941046
+        },
+        "by_teacher": [
+          {
+            "groups": 285,
+            "choices": 9566,
+            "nll": 3.0276793378094577,
+            "top1_including_ties": 0.1263157894736842,
+            "mrr": 0.27722180227249293
+          },
+          {
+            "groups": 309,
+            "choices": 8344,
+            "nll": 2.994688917882333,
+            "top1_including_ties": 0.11650485436893206,
+            "mrr": 0.28508507911957987
+          },
+          {
+            "groups": 2700,
+            "choices": 81083,
+            "nll": 3.0116266576127373,
+            "top1_including_ties": 0.12259259259259261,
+            "mrr": 0.2852648665018602
+          },
+          {
+            "groups": 2638,
+            "choices": 79804,
+            "nll": 2.9821656778219423,
+            "top1_including_ties": 0.12850644427596664,
+            "mrr": 0.29164800291104276
+          },
+          {
+            "groups": 8794,
+            "choices": 264709,
+            "nll": 2.9178640675771392,
+            "top1_including_ties": 0.1421423697975893,
+            "mrr": 0.30996968853502505
+          },
+          {
+            "groups": 8856,
+            "choices": 264331,
+            "nll": 2.9394426982305237,
+            "top1_including_ties": 0.1379855465221319,
+            "mrr": 0.30620491902022784
+          }
+        ]
+      },
+      "frozen_model": {
+        "equal_group": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.6205972515283005,
+          "top1_including_ties": 0.2488762615554234,
+          "mrr": 0.4135210682259537
+        },
+        "quality_weighted": {
+          "groups": 23582,
+          "choices": 707837,
+          "nll": 2.6409485733352787,
+          "top1_including_ties": 0.24607821258385504,
+          "mrr": 0.40982644182432715
+        },
+        "by_teacher": [
+          {
+            "groups": 285,
+            "choices": 9566,
+            "nll": 2.6944563215683193,
+            "top1_including_ties": 0.25263157894736843,
+            "mrr": 0.4113615273646073
+          },
+          {
+            "groups": 309,
+            "choices": 8344,
+            "nll": 2.5198583990120653,
+            "top1_including_ties": 0.2621359223300972,
+            "mrr": 0.4314594867008816
+          },
+          {
+            "groups": 2700,
+            "choices": 81083,
+            "nll": 2.686004310073219,
+            "top1_including_ties": 0.23037037037037048,
+            "mrr": 0.39319291874299916
+          },
+          {
+            "groups": 2638,
+            "choices": 79804,
+            "nll": 2.7220281960551738,
+            "top1_including_ties": 0.2168309325246399,
+            "mrr": 0.3820204172540378
+          },
+          {
+            "groups": 8794,
+            "choices": 264709,
+            "nll": 2.5787539367391377,
+            "top1_including_ties": 0.2639299522401642,
+            "mrr": 0.4284429411617239
+          },
+          {
+            "groups": 8856,
+            "choices": 264331,
+            "nll": 2.61313052738523,
+            "top1_including_ties": 0.24853206865401992,
+            "mrr": 0.41372818973761716
+          }
+        ]
+      },
+      "quality_weighted_delta": {
+        "nll": -0.33802333024416154,
+        "top1_including_ties": 0.11637702807367947,
+        "mrr": 0.11712245873022253
+      }
+    }
+  }
+}

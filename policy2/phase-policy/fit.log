@@ -1,0 +1,38 @@
+{
+  "model_sha256": "f0d5eb0f35ed991000fc9282e7f139a3e7677c77337b5db8881bfe0b91cb97fa",
+  "external_sha256": "c57fd6e8bb478cb27b329269305e57038514dc7885f5a573543357be491c9e86",
+  "deep_sha256": "3b9f556555616713ec14a0b7e22ee623a6ca3b470e78436d98ca2e4cc1a015c4",
+  "external_fit_groups": 136102,
+  "official_fit_groups": 2810,
+  "held": {
+    "external": {
+      "deals": 252,
+      "groups": 26673,
+      "v1": {
+        "nll": 2.9101716620462166,
+        "top1": 0.14887714167885127
+      },
+      "phase": {
+        "nll": 2.853888807400137,
+        "top1": 0.17238405878603832
+      }
+    },
+    "official_65536": {
+      "deals": 8,
+      "groups": 1037,
+      "v1": {
+        "nll": 2.95685681403637,
+        "top1": 0.13886210221793635
+      },
+      "phase": {
+        "nll": 2.8893482393672394,
+        "top1": 0.16875602700096431
+      }
+    }
+  },
+  "iterations": 48,
+  "objective": 2.8556286260055677,
+  "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+  "probability_mass_official": 0.3,
+  "penalty": 0.00048
+}

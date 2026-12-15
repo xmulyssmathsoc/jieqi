@@ -1,0 +1,12 @@
+{
+  "stage": "v1 reference on the identical 32 development deals",
+  "seed": 3604297038,
+  "pairs": 32,
+  "nodes": 8192,
+  "jobs": 1,
+  "threads": 1,
+  "hash_mib": 16,
+  "candidate_sha256": "00dac8c68b7ce811254834ea8ff1591f242d01a6d629cae80c7ed8b4d8e4c5ad",
+  "reference": "../dev-8192",
+  "outcome": "paired change in raw board wins, v2 minus v1"
+}
